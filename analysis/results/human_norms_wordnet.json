@@ -1,0 +1,241 @@
+{
+  "stage": "wordnet",
+  "data": "/home/mefrill/dev/concepts/analysis/data/hyperlex-nouns.txt",
+  "min_zipf": 4.0,
+  "n_pairs_total": 2163,
+  "n_pairs_resolved": 2163,
+  "n_pairs_unresolved": 0,
+  "n_pairs_zipf": 1055,
+  "human_mean_by_hyperlex_type": {
+    "ant": {
+      "n": 68,
+      "mean_score": 0.9397058823529412
+    },
+    "cohyp": {
+      "n": 242,
+      "mean_score": 1.9754958677685952
+    },
+    "hyp-1": {
+      "n": 287,
+      "mean_score": 4.79581881533101
+    },
+    "hyp-2": {
+      "n": 241,
+      "mean_score": 4.983402489626556
+    },
+    "hyp-3": {
+      "n": 254,
+      "mean_score": 5.032165354330709
+    },
+    "hyp-4": {
+      "n": 222,
+      "mean_score": 5.17036036036036
+    },
+    "mero": {
+      "n": 241,
+      "mean_score": 1.8865560165975102
+    },
+    "no-rel": {
+      "n": 217,
+      "mean_score": 0.381705069124424
+    },
+    "r-hyp-1": {
+      "n": 73,
+      "mean_score": 2.503013698630137
+    },
+    "r-hyp-2": {
+      "n": 53,
+      "mean_score": 2.0656603773584905
+    },
+    "r-hyp-3": {
+      "n": 60,
+      "mean_score": 1.6318333333333332
+    },
+    "r-hyp-4": {
+      "n": 40,
+      "mean_score": 1.52175
+    },
+    "syn": {
+      "n": 165,
+      "mean_score": 4.016484848484849
+    }
+  },
+  "human_mean_by_wn_class": {
+    "cohyp": {
+      "n": 141,
+      "mean_score": 2.0452482269503545
+    },
+    "hyp-1": {
+      "n": 128,
+      "mean_score": 4.865078125
+    },
+    "hyp-11": {
+      "n": 1,
+      "mean_score": 6.0
+    },
+    "hyp-2": {
+      "n": 112,
+      "mean_score": 5.085357142857142
+    },
+    "hyp-3": {
+      "n": 120,
+      "mean_score": 5.06475
+    },
+    "hyp-4": {
+      "n": 73,
+      "mean_score": 5.104931506849315
+    },
+    "hyp-5": {
+      "n": 30,
+      "mean_score": 5.269666666666666
+    },
+    "hyp-6": {
+      "n": 20,
+      "mean_score": 5.404
+    },
+    "hyp-7": {
+      "n": 13,
+      "mean_score": 5.726923076923077
+    },
+    "no-rel": {
+      "n": 1460,
+      "mean_score": 2.8248150684931503
+    },
+    "syn": {
+      "n": 65,
+      "mean_score": 4.07076923076923
+    }
+  },
+  "type_vs_wn_class": {
+    "r-hyp": {
+      "no-rel": 226
+    },
+    "hyp": {
+      "no-rel": 502,
+      "hyp": 497,
+      "cohyp": 5
+    },
+    "cohyp": {
+      "no-rel": 129,
+      "cohyp": 113
+    },
+    "no-rel": {
+      "no-rel": 217
+    },
+    "mero": {
+      "no-rel": 236,
+      "cohyp": 5
+    },
+    "syn": {
+      "no-rel": 97,
+      "syn": 65,
+      "cohyp": 3
+    },
+    "ant": {
+      "cohyp": 15,
+      "no-rel": 53
+    }
+  },
+  "metrics_all": {
+    "n": 2163,
+    "human_threshold": 3.0,
+    "max_dist": 4,
+    "auc_is_a": 0.6548252116697095,
+    "auc_inv_dist": 0.6942683326010737,
+    "auc_wup": 0.6004680626860918,
+    "spearman_inv_dist": {
+      "rho": 0.44594330056622644,
+      "p": 3.4533633784133707e-106,
+      "bootstrap": {
+        "mean": 0.44541674471403553,
+        "lo": 0.4182518115408488,
+        "hi": 0.4746862237017739
+      }
+    },
+    "spearman_wup": {
+      "rho": 0.210728289237218,
+      "p": 3.906997451588126e-23,
+      "bootstrap": {
+        "mean": 0.20998509236298732,
+        "lo": 0.17033406299164572,
+        "hi": 0.25014558411665916
+      }
+    },
+    "confusion": {
+      "tp": 413,
+      "fp": 20,
+      "fn": 833,
+      "tn": 897,
+      "precision": 0.953810623556582,
+      "recall": 0.33146067415730335,
+      "false_positive_rate": 0.021810250817884406,
+      "false_negative_rate": 0.6685393258426966
+    },
+    "noise": {
+      "n_is_a": 433,
+      "n_non_is_a": 1730,
+      "false_is_a": 0.011547344110854504,
+      "false_is_a_below_3": 0.046189376443418015,
+      "missed_is_a": 0.37052023121387284,
+      "mean_human_is_a": 5.01782909930716,
+      "mean_human_non_is_a": 2.9039479768786127
+    }
+  },
+  "metrics_zipf": {
+    "n": 1055,
+    "human_threshold": 3.0,
+    "max_dist": 4,
+    "auc_is_a": 0.6384641335357492,
+    "auc_inv_dist": 0.6714593738311588,
+    "auc_wup": 0.5692210659098076,
+    "spearman_inv_dist": {
+      "rho": 0.44160334901096243,
+      "p": 1.3854751570243704e-51,
+      "bootstrap": {
+        "mean": 0.4406023319213305,
+        "lo": 0.39434593587471156,
+        "hi": 0.4838866014239917
+      }
+    },
+    "spearman_wup": {
+      "rho": 0.17058254664069106,
+      "p": 2.4754156392996627e-08,
+      "bootstrap": {
+        "mean": 0.1713872245830798,
+        "lo": 0.11321421702642111,
+        "hi": 0.2302768541665889
+      }
+    },
+    "confusion": {
+      "tp": 180,
+      "fp": 10,
+      "fn": 422,
+      "tn": 443,
+      "precision": 0.9473684210526315,
+      "recall": 0.29900332225913623,
+      "false_positive_rate": 0.02207505518763797,
+      "false_negative_rate": 0.7009966777408638
+    },
+    "noise": {
+      "n_is_a": 190,
+      "n_non_is_a": 865,
+      "false_is_a": 0.015789473684210527,
+      "false_is_a_below_3": 0.05263157894736842,
+      "missed_is_a": 0.36416184971098264,
+      "mean_human_is_a": 4.994736842105263,
+      "mean_human_non_is_a": 2.9061271676300575
+    }
+  },
+  "verdict": {
+    "passed": false,
+    "auc_ok": false,
+    "noise_ok": true,
+    "spearman_ok": false,
+    "label": "proxy_weak",
+    "thresholds": {
+      "min_auc": 0.8,
+      "max_noise": 0.15,
+      "min_rho": 0.6
+    }
+  }
+}
