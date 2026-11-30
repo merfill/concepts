@@ -215,7 +215,7 @@
 - **Критерий.** Дельта-профиль устойчив к перефразировкам; абляция топ-голов сильнее случайных —
   тогда это операционная сигнатура, а не шаблон.
 - **Артефакты.** `experiment-027-*`; `tc/head_attention.py`; `scripts/run_head_attention.py`;
-  тесты; `results/head_attention_*.json`.
+  тесты; `results/head_attention_*.json`. Подробная программа линии — `PROGRAM-heads.md`.
 
 ## 4. Каркас статьи
 
