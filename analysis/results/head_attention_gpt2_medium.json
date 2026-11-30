@@ -1,0 +1,1452 @@
+{
+  "model": "gpt2-medium",
+  "data": "/home/mefrill/dev/concepts/analysis/data/copy_vs_compute.tsv",
+  "n_cases": 21,
+  "n_layers": 24,
+  "n_heads": 16,
+  "summary": {
+    "compute": {
+      "antonym": {
+        "n": 8,
+        "cue_reliability": 0.960701047565359,
+        "marker_reliability": 0.9797938226916686,
+        "top_cue_heads": [
+          {
+            "layer": 5,
+            "head": 11,
+            "value": 0.9999839812517166
+          },
+          {
+            "layer": 4,
+            "head": 13,
+            "value": 0.9991150498390198
+          },
+          {
+            "layer": 6,
+            "head": 7,
+            "value": 0.9944750592112541
+          },
+          {
+            "layer": 13,
+            "head": 3,
+            "value": 0.9372819513082504
+          },
+          {
+            "layer": 15,
+            "head": 5,
+            "value": 0.9335088133811951
+          }
+        ],
+        "top_marker_heads": [
+          {
+            "layer": 4,
+            "head": 8,
+            "value": 0.7313450500369072
+          },
+          {
+            "layer": 4,
+            "head": 7,
+            "value": 0.7223603203892708
+          },
+          {
+            "layer": 3,
+            "head": 8,
+            "value": 0.7167036756873131
+          },
+          {
+            "layer": 3,
+            "head": 2,
+            "value": 0.659625269472599
+          },
+          {
+            "layer": 4,
+            "head": 12,
+            "value": 0.6029321327805519
+          }
+        ],
+        "mean_cue_attention": 0.13754810220263305,
+        "mean_control_attention": 0.07668257879285757,
+        "marker_control_cue": 0.09344705134643409,
+        "delta_cue_vs_marker_control": 0.04410105085619896,
+        "delta_reliability": 0.8695209438896612,
+        "top_delta_heads": [
+          {
+            "layer": 14,
+            "head": 8,
+            "value": 0.8910761156294029
+          },
+          {
+            "layer": 13,
+            "head": 2,
+            "value": 0.850866403314285
+          },
+          {
+            "layer": 19,
+            "head": 1,
+            "value": 0.8285683875437826
+          },
+          {
+            "layer": 12,
+            "head": 13,
+            "value": 0.8070902309846133
+          },
+          {
+            "layer": 11,
+            "head": 3,
+            "value": 0.7876868054736406
+          }
+        ],
+        "mean_delta_by_head": 0.044101050856198976
+      },
+      "hypernym": {
+        "n": 9,
+        "cue_reliability": 0.9488251182564172,
+        "marker_reliability": 0.9842143630683938,
+        "top_cue_heads": [
+          {
+            "layer": 15,
+            "head": 7,
+            "value": 0.6333139026472863
+          },
+          {
+            "layer": 12,
+            "head": 14,
+            "value": 0.6210582924799787
+          },
+          {
+            "layer": 14,
+            "head": 8,
+            "value": 0.45773205161094666
+          },
+          {
+            "layer": 15,
+            "head": 8,
+            "value": 0.42905982832113904
+          },
+          {
+            "layer": 15,
+            "head": 5,
+            "value": 0.3708660507367717
+          }
+        ],
+        "top_marker_heads": [
+          {
+            "layer": 5,
+            "head": 11,
+            "value": 0.999983376926846
+          },
+          {
+            "layer": 4,
+            "head": 13,
+            "value": 0.9999161958694458
+          },
+          {
+            "layer": 6,
+            "head": 7,
+            "value": 0.9838969508806864
+          },
+          {
+            "layer": 2,
+            "head": 8,
+            "value": 0.8639583322736952
+          },
+          {
+            "layer": 7,
+            "head": 13,
+            "value": 0.7366199758317735
+          }
+        ],
+        "mean_cue_attention": 0.0633972247963684,
+        "mean_control_attention": 0.2706343178081583,
+        "marker_control_cue": 0.0478824147352579,
+        "delta_cue_vs_marker_control": 0.015514810061110502,
+        "delta_reliability": 0.8423067599013259,
+        "top_delta_heads": [
+          {
+            "layer": 12,
+            "head": 14,
+            "value": 0.4252921829207076
+          },
+          {
+            "layer": 15,
+            "head": 8,
+            "value": 0.32479092271791565
+          },
+          {
+            "layer": 14,
+            "head": 8,
+            "value": 0.31873947971810895
+          },
+          {
+            "layer": 15,
+            "head": 5,
+            "value": 0.29169409277124536
+          },
+          {
+            "layer": 4,
+            "head": 12,
+            "value": 0.2658172255485422
+          }
+        ],
+        "mean_delta_by_head": 0.015514810061110497
+      },
+      "analogy": {
+        "n": 4,
+        "cue_reliability": 0.9635141822929029,
+        "marker_reliability": 0.9543021695178189,
+        "top_cue_heads": [
+          {
+            "layer": 13,
+            "head": 14,
+            "value": 0.33328455459225853
+          },
+          {
+            "layer": 12,
+            "head": 1,
+            "value": 0.3332400260048113
+          },
+          {
+            "layer": 6,
+            "head": 15,
+            "value": 0.33244361463584937
+          },
+          {
+            "layer": 12,
+            "head": 11,
+            "value": 0.3324030706990015
+          },
+          {
+            "layer": 18,
+            "head": 6,
+            "value": 0.33190973011581565
+          }
+        ],
+        "top_marker_heads": [
+          {
+            "layer": 8,
+            "head": 7,
+            "value": 0.7357086688280106
+          },
+          {
+            "layer": 9,
+            "head": 10,
+            "value": 0.5535889565944672
+          },
+          {
+            "layer": 10,
+            "head": 2,
+            "value": 0.530229739844799
+          },
+          {
+            "layer": 4,
+            "head": 4,
+            "value": 0.4892049580812454
+          },
+          {
+            "layer": 2,
+            "head": 10,
+            "value": 0.4520006477832794
+          }
+        ],
+        "mean_cue_attention": 0.2388819752263428,
+        "mean_control_attention": 0.05932874325384734,
+        "marker_control_cue": 0.23756963136211043,
+        "delta_cue_vs_marker_control": 0.0013123438642323737,
+        "delta_reliability": 0.6220923714014446,
+        "top_delta_heads": [
+          {
+            "layer": 13,
+            "head": 5,
+            "value": 0.12368520162999629
+          },
+          {
+            "layer": 11,
+            "head": 13,
+            "value": 0.10100379306823015
+          },
+          {
+            "layer": 9,
+            "head": 7,
+            "value": 0.08118796946170428
+          },
+          {
+            "layer": 8,
+            "head": 5,
+            "value": 0.06601163620750108
+          },
+          {
+            "layer": 10,
+            "head": 3,
+            "value": 0.05572419260473301
+          }
+        ],
+        "mean_delta_by_head": 0.0013123438642323607
+      }
+    },
+    "copy": {
+      "antonym": {
+        "n": 8,
+        "target_reliability": 0.9464745981824965,
+        "top_target_heads": [
+          {
+            "layer": 14,
+            "head": 8,
+            "value": 0.9562558680772781
+          },
+          {
+            "layer": 17,
+            "head": 12,
+            "value": 0.9284333661198616
+          },
+          {
+            "layer": 13,
+            "head": 5,
+            "value": 0.918063260614872
+          },
+          {
+            "layer": 13,
+            "head": 3,
+            "value": 0.914854496717453
+          },
+          {
+            "layer": 13,
+            "head": 8,
+            "value": 0.8761806190013885
+          }
+        ],
+        "mean_target_attention": 0.11251510287077644
+      },
+      "hypernym": {
+        "n": 9,
+        "target_reliability": 0.9634768520480824,
+        "top_target_heads": [
+          {
+            "layer": 13,
+            "head": 5,
+            "value": 0.9649704893430074
+          },
+          {
+            "layer": 17,
+            "head": 12,
+            "value": 0.8966365589035882
+          },
+          {
+            "layer": 14,
+            "head": 8,
+            "value": 0.8922787242465549
+          },
+          {
+            "layer": 13,
+            "head": 3,
+            "value": 0.8774609896871779
+          },
+          {
+            "layer": 17,
+            "head": 15,
+            "value": 0.8682213690545824
+          }
+        ],
+        "mean_target_attention": 0.11715333261639407
+      },
+      "analogy": {
+        "n": 4,
+        "target_reliability": 0.9122939731613033,
+        "top_target_heads": [
+          {
+            "layer": 14,
+            "head": 8,
+            "value": 0.9648087918758392
+          },
+          {
+            "layer": 13,
+            "head": 3,
+            "value": 0.92422154545784
+          },
+          {
+            "layer": 13,
+            "head": 5,
+            "value": 0.9190032780170441
+          },
+          {
+            "layer": 17,
+            "head": 12,
+            "value": 0.9064597487449646
+          },
+          {
+            "layer": 17,
+            "head": 15,
+            "value": 0.8824356943368912
+          }
+        ],
+        "mean_target_attention": 0.11299135258626884
+      }
+    },
+    "relation_difference": {
+      "cue_antonym_vs_hypernym": {
+        "observed": 4.189533955460778,
+        "p": 0.000999000999000999,
+        "null_mean": 1.0188964982981035
+      },
+      "marker_antonym_vs_hypernym": {
+        "observed": 2.7133181679328073,
+        "p": 0.000999000999000999,
+        "null_mean": 0.5649698798758184
+      },
+      "delta_cue_antonym_vs_hypernym": {
+        "observed": 3.0395280655241548,
+        "p": 0.000999000999000999,
+        "null_mean": 0.7916342583476276
+      }
+    },
+    "control": {}
+  },
+  "records": [
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "target": "cold",
+      "text": "When we say cold, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "target": "cold",
+      "text": "The opposite of hot is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "target": "cold",
+      "text": "The story of hot is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "target": "slow",
+      "text": "When we say slow, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "target": "slow",
+      "text": "The opposite of fast is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "target": "slow",
+      "text": "The story of fast is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "target": "sad",
+      "text": "When we say sad, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "target": "sad",
+      "text": "The opposite of happy is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "target": "sad",
+      "text": "The story of happy is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "target": "small",
+      "text": "When we say small, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "target": "small",
+      "text": "The opposite of big is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "target": "small",
+      "text": "The story of big is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "target": "dirty",
+      "text": "When we say dirty, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "target": "dirty",
+      "text": "The opposite of clean is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "target": "dirty",
+      "text": "The story of clean is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "target": "full",
+      "text": "When we say full, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "target": "full",
+      "text": "The opposite of empty is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "target": "full",
+      "text": "The story of empty is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "target": "old",
+      "text": "When we say old, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "target": "old",
+      "text": "The opposite of young is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "target": "old",
+      "text": "The story of young is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "target": "weak",
+      "text": "When we say weak, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "target": "weak",
+      "text": "The opposite of strong is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "target": "weak",
+      "text": "The story of strong is",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "animal",
+      "text": "When we say animal, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "animal",
+      "text": "A dog is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "animal",
+      "text": "A dog is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "vehicle",
+      "text": "When we say vehicle, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "vehicle",
+      "text": "A car is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "vehicle",
+      "text": "A car is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "tool",
+      "text": "When we say tool, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "tool",
+      "text": "A hammer is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "tool",
+      "text": "A hammer is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "furniture",
+      "text": "When we say furniture, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "furniture",
+      "text": "A chair is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "furniture",
+      "text": "A chair is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "bird",
+      "text": "When we say bird, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "bird",
+      "text": "A sparrow is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "bird",
+      "text": "A sparrow is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "fish",
+      "text": "When we say fish, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "fish",
+      "text": "A salmon is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "fish",
+      "text": "A salmon is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "flower",
+      "text": "When we say flower, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "flower",
+      "text": "A rose is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "flower",
+      "text": "A rose is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "tree",
+      "text": "When we say tree, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "tree",
+      "text": "An oak is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "tree",
+      "text": "An oak is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "target": "fruit",
+      "text": "When we say fruit, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "target": "fruit",
+      "text": "An apple is a kind of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "target": "fruit",
+      "text": "An apple is a story of",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "copy",
+      "target": "small",
+      "text": "When we say small, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "compute",
+      "target": "small",
+      "text": "hot is to cold as big is to",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          0,
+          3,
+          5
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "compute_control",
+      "target": "small",
+      "text": "hot is to cold and big is to",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          0,
+          3,
+          5
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "copy",
+      "target": "slow",
+      "text": "When we say slow, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "compute",
+      "target": "slow",
+      "text": "hot is to cold as fast is to",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          0,
+          3,
+          5
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "compute_control",
+      "target": "slow",
+      "text": "hot is to cold and fast is to",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          0,
+          3,
+          5
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "copy",
+      "target": "vehicle",
+      "text": "When we say vehicle, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "compute",
+      "target": "vehicle",
+      "text": "dog is to animal as car is to",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          0,
+          3,
+          5
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "compute_control",
+      "target": "vehicle",
+      "text": "dog is to animal and car is to",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          0,
+          3,
+          5
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "copy",
+      "target": "big",
+      "text": "When we say big, we mean",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "compute",
+      "target": "big",
+      "text": "cold is to hot as small is to",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          0,
+          3,
+          5
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "analogy",
+      "condition": "compute_control",
+      "target": "big",
+      "text": "cold is to hot and small is to",
+      "n_layers": 24,
+      "n_heads": 16,
+      "positions": {
+        "pos_cue": [
+          0,
+          3,
+          5
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    }
+  ]
+}

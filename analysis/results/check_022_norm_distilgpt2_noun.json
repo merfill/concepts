@@ -1,0 +1,12 @@
+{
+  "model": "distilgpt2",
+  "frame": "When we say {x}, we mean",
+  "pos": "noun",
+  "data": "/home/mefrill/dev/concepts/analysis/data/slot_relations.tsv",
+  "n_items": 385,
+  "hidden_states_last_is_post_norm": true,
+  "rho_post_from_pre": 0.2722998845146439,
+  "rho_hidden_last_raw": 0.27229873698805723,
+  "rho_double_norm": 0.1018509270164301,
+  "rho_pre_norm_true": 0.4015172574814569
+}

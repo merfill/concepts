@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "frame": "When we say {x}, we mean",
+  "pos": "adjective",
+  "data": "/home/mefrill/dev/concepts/analysis/data/slot_relations.tsv",
+  "n_items": 139,
+  "hidden_states_last_is_post_norm": true,
+  "rho_post_from_pre": 0.5123655469275309,
+  "rho_hidden_last_raw": 0.5123644556782465,
+  "rho_double_norm": 0.4582696674644116,
+  "rho_pre_norm_true": 0.524329023489293
+}

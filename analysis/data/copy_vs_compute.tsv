@@ -1,0 +1,22 @@
+target	relation	compute_prompt	cue	marker
+cold	antonym	The opposite of hot is	hot	opposite
+slow	antonym	The opposite of fast is	fast	opposite
+sad	antonym	The opposite of happy is	happy	opposite
+small	antonym	The opposite of big is	big	opposite
+dirty	antonym	The opposite of clean is	clean	opposite
+full	antonym	The opposite of empty is	empty	opposite
+old	antonym	The opposite of young is	young	opposite
+weak	antonym	The opposite of strong is	strong	opposite
+animal	hypernym	A dog is a kind of	dog	kind
+vehicle	hypernym	A car is a kind of	car	kind
+tool	hypernym	A hammer is a kind of	hammer	kind
+furniture	hypernym	A chair is a kind of	chair	kind
+bird	hypernym	A sparrow is a kind of	sparrow	kind
+fish	hypernym	A salmon is a kind of	salmon	kind
+flower	hypernym	A rose is a kind of	rose	kind
+tree	hypernym	An oak is a kind of	oak	kind
+fruit	hypernym	An apple is a kind of	apple	kind
+small	analogy	hot is to cold as big is to	hot,cold,big	as
+slow	analogy	hot is to cold as fast is to	hot,cold,fast	as
+vehicle	analogy	dog is to animal as car is to	dog,animal,car	as
+big	analogy	cold is to hot as small is to	cold,hot,small	as

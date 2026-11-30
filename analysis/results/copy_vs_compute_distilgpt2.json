@@ -1,0 +1,4759 @@
+{
+  "model": "distilgpt2",
+  "frame_copy": "When we say {x}, we mean",
+  "data": "/home/mefrill/dev/concepts/analysis/data/copy_vs_compute.tsv",
+  "n_concepts": 20,
+  "summary": {
+    "copy": {
+      "emb": {
+        "p_target": 1.705389277939079e-27,
+        "top1": 0.0,
+        "rank": 12025.2,
+        "entropy": 1.4799755533935526e-10,
+        "js_final": 0.6897461982932533
+      },
+      "L0_attn": {
+        "p_target": 5.069923554312794e-06,
+        "top1": 0.0,
+        "rank": 4716.95,
+        "entropy": 0.7506710263079355,
+        "js_final": 0.615444683624532
+      },
+      "L0_mlp": {
+        "p_target": 1.821261176454536e-07,
+        "top1": 0.0,
+        "rank": 2852.9,
+        "entropy": 0.0810020863413638,
+        "js_final": 0.6805557446140984
+      },
+      "L1_attn": {
+        "p_target": 2.809171593985693e-06,
+        "top1": 0.0,
+        "rank": 2817.6,
+        "entropy": 0.588010571129053,
+        "js_final": 0.6443796392206879
+      },
+      "L1_mlp": {
+        "p_target": 1.1544010141972816e-05,
+        "top1": 0.0,
+        "rank": 3018.4,
+        "entropy": 2.8160632885358137,
+        "js_final": 0.5620738102443761
+      },
+      "L2_attn": {
+        "p_target": 2.334894683505562e-05,
+        "top1": 0.0,
+        "rank": 2728.75,
+        "entropy": 3.2724068225099052,
+        "js_final": 0.5457821415689749
+      },
+      "L2_mlp": {
+        "p_target": 3.523177513223806e-06,
+        "top1": 0.0,
+        "rank": 3387.7,
+        "entropy": 2.5252878788980984,
+        "js_final": 0.5711814118355106
+      },
+      "L3_attn": {
+        "p_target": 0.0025525708725327332,
+        "top1": 0.0,
+        "rank": 366.35,
+        "entropy": 2.69178507588875,
+        "js_final": 0.5485934673008299
+      },
+      "L3_mlp": {
+        "p_target": 0.000695094857183065,
+        "top1": 0.0,
+        "rank": 338.4,
+        "entropy": 1.9808031820951324,
+        "js_final": 0.5896207838028552
+      },
+      "L4_attn": {
+        "p_target": 0.877880722284317,
+        "top1": 0.95,
+        "rank": 0.1,
+        "entropy": 0.4326432311837941,
+        "js_final": 0.268263849516188
+      },
+      "L4_mlp": {
+        "p_target": 0.7959777884185314,
+        "top1": 0.9,
+        "rank": 0.35,
+        "entropy": 0.7344132327417342,
+        "js_final": 0.23198620468021192
+      },
+      "L5_attn": {
+        "p_target": 0.6597882375121117,
+        "top1": 1.0,
+        "rank": 0.0,
+        "entropy": 2.013089407556202,
+        "js_final": 0.10530481705336758
+      },
+      "L5_mlp": {
+        "p_target": 0.3567472580820322,
+        "top1": 1.0,
+        "rank": 0.0,
+        "entropy": 4.556176544397209,
+        "js_final": 2.0771354723931098e-11
+      }
+    },
+    "compute": {
+      "emb": {
+        "p_target": 7.630742860997597e-16,
+        "top1": 0.0,
+        "rank": 21431.65,
+        "entropy": 0.5930638734581575,
+        "js_final": 0.6891356118711797
+      },
+      "L0_attn": {
+        "p_target": 0.0005776430015998812,
+        "top1": 0.0,
+        "rank": 1333.8,
+        "entropy": 4.822901742453103,
+        "js_final": 0.36401323522131135
+      },
+      "L0_mlp": {
+        "p_target": 3.123598310210696e-05,
+        "top1": 0.0,
+        "rank": 2660.35,
+        "entropy": 1.7613088604756162,
+        "js_final": 0.553919109979869
+      },
+      "L1_attn": {
+        "p_target": 0.00010779809294056975,
+        "top1": 0.0,
+        "rank": 1962.6,
+        "entropy": 2.1097228934791388,
+        "js_final": 0.5196496613415259
+      },
+      "L1_mlp": {
+        "p_target": 2.1159249405555692e-05,
+        "top1": 0.0,
+        "rank": 2767.25,
+        "entropy": 1.9038957099408864,
+        "js_final": 0.5522606328670191
+      },
+      "L2_attn": {
+        "p_target": 2.237659173769946e-05,
+        "top1": 0.0,
+        "rank": 2791.8,
+        "entropy": 2.0205243459036946,
+        "js_final": 0.5459678354846587
+      },
+      "L2_mlp": {
+        "p_target": 1.7980729170163913e-05,
+        "top1": 0.0,
+        "rank": 2855.05,
+        "entropy": 2.134464936008747,
+        "js_final": 0.5458521024060133
+      },
+      "L3_attn": {
+        "p_target": 2.077148941845297e-06,
+        "top1": 0.0,
+        "rank": 4732.95,
+        "entropy": 2.548158766414925,
+        "js_final": 0.5288669887217252
+      },
+      "L3_mlp": {
+        "p_target": 2.025249641424143e-06,
+        "top1": 0.0,
+        "rank": 5779.9,
+        "entropy": 2.9989992433970216,
+        "js_final": 0.44747815851182715
+      },
+      "L4_attn": {
+        "p_target": 0.0001987022830221452,
+        "top1": 0.0,
+        "rank": 2126.0,
+        "entropy": 2.920378072232024,
+        "js_final": 0.44810777135269786
+      },
+      "L4_mlp": {
+        "p_target": 4.425909458842803e-05,
+        "top1": 0.0,
+        "rank": 2712.65,
+        "entropy": 1.0785531714619108,
+        "js_final": 0.37493064250842195
+      },
+      "L5_attn": {
+        "p_target": 0.007704530336195603,
+        "top1": 0.0,
+        "rank": 274.3,
+        "entropy": 5.1816153505288325,
+        "js_final": 0.03006581993553149
+      },
+      "L5_mlp": {
+        "p_target": 0.003028693572287011,
+        "top1": 0.0,
+        "rank": 324.45,
+        "entropy": 5.754757408672135,
+        "js_final": 1.1826378387306958e-11
+      }
+    }
+  },
+  "rows": [
+    {
+      "word": "dog",
+      "condition": "copy",
+      "text": "When we say dog, we mean",
+      "target_id": 3290,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 9.287178933295297e-28,
+          "rank_target": 4787,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.687994168128398,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 4.064344466314651e-06,
+          "rank_target": 674,
+          "top1_target": false,
+          "entropy": 0.9866158197394927,
+          "js_final": 0.5907374628783935,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 7.876922722971358e-07,
+          "rank_target": 281,
+          "top1_target": false,
+          "entropy": 0.08028544033605678,
+          "js_final": 0.6787495768413975,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 2.3876998966443352e-05,
+          "rank_target": 162,
+          "top1_target": false,
+          "entropy": 0.8171664705355149,
+          "js_final": 0.625392934089366,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 6.639953062403947e-05,
+          "rank_target": 179,
+          "top1_target": false,
+          "entropy": 2.602205017293244,
+          "js_final": 0.5530124306868189,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 0.00016912532737478614,
+          "rank_target": 141,
+          "top1_target": false,
+          "entropy": 3.262872808195325,
+          "js_final": 0.530317016187404,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 1.2185652849439066e-05,
+          "rank_target": 231,
+          "top1_target": false,
+          "entropy": 2.6340849415078496,
+          "js_final": 0.5525572070530534,
+          "top1_token": "it"
+        },
+        "L3_attn": {
+          "p_target": 0.006679029203951359,
+          "rank_target": 20,
+          "top1_target": false,
+          "entropy": 3.0711266703928586,
+          "js_final": 0.5157806096454645,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 0.00028703766292892396,
+          "rank_target": 58,
+          "top1_target": false,
+          "entropy": 2.0058926943967954,
+          "js_final": 0.563009894980095,
+          "top1_token": "anything"
+        },
+        "L4_attn": {
+          "p_target": 0.9934397339820862,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.046321413631940575,
+          "js_final": 0.30482321226453396,
+          "top1_token": "dog"
+        },
+        "L4_mlp": {
+          "p_target": 0.9738937020301819,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.16727028797554785,
+          "js_final": 0.2856268192865709,
+          "top1_token": "dog"
+        },
+        "L5_attn": {
+          "p_target": 0.8143764734268188,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.1923922713998285,
+          "js_final": 0.1779646908315595,
+          "top1_token": "dog"
+        },
+        "L5_mlp": {
+          "p_target": 0.34033820033073425,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 4.764135446859653,
+          "js_final": 1.9312511829434232e-11,
+          "top1_token": "dog"
+        }
+      }
+    },
+    {
+      "word": "dog",
+      "condition": "compute",
+      "text": "The word for a domestic animal that barks is",
+      "target_id": 3290,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 4.560627087737718e-16,
+          "rank_target": 19644,
+          "top1_target": false,
+          "entropy": 0.6039061413239583,
+          "js_final": 0.6892610455458978,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 2.7404419597587548e-05,
+          "rank_target": 1214,
+          "top1_target": false,
+          "entropy": 4.60556212845192,
+          "js_final": 0.37602633724730816,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 3.9038835097926494e-07,
+          "rank_target": 2062,
+          "top1_target": false,
+          "entropy": 1.6459461719496558,
+          "js_final": 0.5644347818582625,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 9.595935352990637e-07,
+          "rank_target": 1158,
+          "top1_target": false,
+          "entropy": 1.7511851266889646,
+          "js_final": 0.5405014939342649,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 5.057266321273346e-07,
+          "rank_target": 1308,
+          "top1_target": false,
+          "entropy": 1.489554107277537,
+          "js_final": 0.58638275982272,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 4.031195658171782e-06,
+          "rank_target": 848,
+          "top1_target": false,
+          "entropy": 1.8820696945043827,
+          "js_final": 0.5552356700779275,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 1.3649321317643626e-06,
+          "rank_target": 1112,
+          "top1_target": false,
+          "entropy": 1.789607842654893,
+          "js_final": 0.5621611260951493,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 7.758442848171399e-07,
+          "rank_target": 1626,
+          "top1_target": false,
+          "entropy": 2.3041676160199738,
+          "js_final": 0.5363510167139844,
+          "top1_token": "not"
+        },
+        "L3_mlp": {
+          "p_target": 2.3531544002253213e-07,
+          "rank_target": 4083,
+          "top1_target": false,
+          "entropy": 3.176837674203916,
+          "js_final": 0.3951593888184707,
+          "top1_token": "not"
+        },
+        "L4_attn": {
+          "p_target": 1.466573621655698e-06,
+          "rank_target": 1655,
+          "top1_target": false,
+          "entropy": 3.488406231010842,
+          "js_final": 0.39113999257789656,
+          "top1_token": "not"
+        },
+        "L4_mlp": {
+          "p_target": 1.6780627731804998e-07,
+          "rank_target": 1672,
+          "top1_target": false,
+          "entropy": 0.38811196745963533,
+          "js_final": 0.3823313226820395,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.0012570132967084646,
+          "rank_target": 49,
+          "top1_target": false,
+          "entropy": 4.924092234850757,
+          "js_final": 0.01930588986191937,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.000718029448762536,
+          "rank_target": 115,
+          "top1_target": false,
+          "entropy": 5.568268475043513,
+          "js_final": 2.1474970478956126e-11,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "cat",
+      "condition": "copy",
+      "text": "When we say cat, we mean",
+      "target_id": 3797,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 1.5156847481310495e-29,
+          "rank_target": 15079,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6899729844790052,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 3.0206496148821316e-07,
+          "rank_target": 2594,
+          "top1_target": false,
+          "entropy": 0.795018076246142,
+          "js_final": 0.6054162604987636,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 9.059438355052407e-08,
+          "rank_target": 978,
+          "top1_target": false,
+          "entropy": 0.07294708947100788,
+          "js_final": 0.6816280222651669,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 2.368941295571858e-06,
+          "rank_target": 449,
+          "top1_target": false,
+          "entropy": 0.5900663883117594,
+          "js_final": 0.6414802525973685,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 6.912092430866323e-06,
+          "rank_target": 576,
+          "top1_target": false,
+          "entropy": 2.4887544179769314,
+          "js_final": 0.5595570918063589,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 1.9643026462290436e-05,
+          "rank_target": 431,
+          "top1_target": false,
+          "entropy": 3.3102196315568193,
+          "js_final": 0.5304360979762994,
+          "top1_token": "ings"
+        },
+        "L2_mlp": {
+          "p_target": 1.4580450624634977e-06,
+          "rank_target": 623,
+          "top1_target": false,
+          "entropy": 2.5649907135710617,
+          "js_final": 0.5569487230648466,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.0010510815773159266,
+          "rank_target": 45,
+          "top1_target": false,
+          "entropy": 2.9259418498868444,
+          "js_final": 0.5245962719375388,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 0.00030315565527416766,
+          "rank_target": 48,
+          "top1_target": false,
+          "entropy": 1.9165276889005514,
+          "js_final": 0.5822661815381037,
+          "top1_token": "anything"
+        },
+        "L4_attn": {
+          "p_target": 0.8149865865707397,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.558472357679188,
+          "js_final": 0.32773641364973116,
+          "top1_token": "cat"
+        },
+        "L4_mlp": {
+          "p_target": 0.7583805918693542,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.8798324499028702,
+          "js_final": 0.2700521107725729,
+          "top1_token": "cat"
+        },
+        "L5_attn": {
+          "p_target": 0.4709785282611847,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 2.609282736826663,
+          "js_final": 0.13142866614587465,
+          "top1_token": "cat"
+        },
+        "L5_mlp": {
+          "p_target": 0.27259790897369385,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 5.177217339644693,
+          "js_final": 1.4400866710248338e-11,
+          "top1_token": "cat"
+        }
+      }
+    },
+    {
+      "word": "cat",
+      "condition": "compute",
+      "text": "The word for a small domestic animal that hunts mice is",
+      "target_id": 3797,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 1.474312857813027e-16,
+          "rank_target": 23547,
+          "top1_target": false,
+          "entropy": 0.6815614443309824,
+          "js_final": 0.6900703985182568,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 7.733272650511935e-05,
+          "rank_target": 659,
+          "top1_target": false,
+          "entropy": 4.7705728671404914,
+          "js_final": 0.32488534199841823,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 8.681220151629532e-07,
+          "rank_target": 1482,
+          "top1_target": false,
+          "entropy": 1.610148349897377,
+          "js_final": 0.5334924769130657,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 1.7037658608387574e-06,
+          "rank_target": 728,
+          "top1_target": false,
+          "entropy": 1.3701907403368465,
+          "js_final": 0.5397320474421885,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 5.198374992687604e-07,
+          "rank_target": 1346,
+          "top1_target": false,
+          "entropy": 1.8189382020819225,
+          "js_final": 0.5510390198607119,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 3.2842822861312015e-07,
+          "rank_target": 1531,
+          "top1_target": false,
+          "entropy": 1.7100412718921139,
+          "js_final": 0.5487442911271809,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 4.83185033317568e-07,
+          "rank_target": 981,
+          "top1_target": false,
+          "entropy": 2.0471167450786045,
+          "js_final": 0.533660987755691,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 9.934395848176791e-07,
+          "rank_target": 761,
+          "top1_target": false,
+          "entropy": 2.121313896919016,
+          "js_final": 0.5219138138559161,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 7.2042998908727895e-06,
+          "rank_target": 554,
+          "top1_target": false,
+          "entropy": 3.1040593454237992,
+          "js_final": 0.383147373174114,
+          "top1_token": "not"
+        },
+        "L4_attn": {
+          "p_target": 2.4741691959206946e-05,
+          "rank_target": 345,
+          "top1_target": false,
+          "entropy": 3.5547630614470895,
+          "js_final": 0.3735163975306144,
+          "top1_token": "often"
+        },
+        "L4_mlp": {
+          "p_target": 1.8889688362833112e-05,
+          "rank_target": 310,
+          "top1_target": false,
+          "entropy": 1.331836785949994,
+          "js_final": 0.3153374001149043,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.0012336727231740952,
+          "rank_target": 61,
+          "top1_target": false,
+          "entropy": 5.364887684360549,
+          "js_final": 0.015434541865134387,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.0007592090405523777,
+          "rank_target": 115,
+          "top1_target": false,
+          "entropy": 5.729773147950868,
+          "js_final": 4.241545958148671e-11,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "car",
+      "condition": "copy",
+      "text": "When we say car, we mean",
+      "target_id": 1097,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 2.751847246371027e-29,
+          "rank_target": 13206,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6903914796211703,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 4.8443276057241746e-08,
+          "rank_target": 5925,
+          "top1_target": false,
+          "entropy": 0.7059634647473936,
+          "js_final": 0.6059897247200887,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 3.7747163617041224e-08,
+          "rank_target": 1722,
+          "top1_target": false,
+          "entropy": 0.08409611753170056,
+          "js_final": 0.6790851454817984,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 7.157036066018918e-07,
+          "rank_target": 904,
+          "top1_target": false,
+          "entropy": 0.696719333989498,
+          "js_final": 0.6227050739950277,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 5.656063422065927e-07,
+          "rank_target": 2595,
+          "top1_target": false,
+          "entropy": 3.0603169844348432,
+          "js_final": 0.5027825362029947,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 6.732356609973067e-07,
+          "rank_target": 2413,
+          "top1_target": false,
+          "entropy": 3.3261140586118736,
+          "js_final": 0.48849027754289875,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 9.186930327587106e-08,
+          "rank_target": 2177,
+          "top1_target": false,
+          "entropy": 2.5783129524618045,
+          "js_final": 0.5095484704939115,
+          "top1_token": "it"
+        },
+        "L3_attn": {
+          "p_target": 7.917254697531462e-05,
+          "rank_target": 121,
+          "top1_target": false,
+          "entropy": 2.559566348459599,
+          "js_final": 0.4980216177460073,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 0.0003750221512746066,
+          "rank_target": 35,
+          "top1_target": false,
+          "entropy": 1.8484906860785761,
+          "js_final": 0.567924703368343,
+          "top1_token": "anything"
+        },
+        "L4_attn": {
+          "p_target": 0.9778264760971069,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.12959624919216706,
+          "js_final": 0.344247387528039,
+          "top1_token": "car"
+        },
+        "L4_mlp": {
+          "p_target": 0.9283126592636108,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.3569621644085981,
+          "js_final": 0.3239011480500484,
+          "top1_token": "car"
+        },
+        "L5_attn": {
+          "p_target": 0.64608234167099,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 2.5221541578762317,
+          "js_final": 0.12226569137438403,
+          "top1_token": "car"
+        },
+        "L5_mlp": {
+          "p_target": 0.27084335684776306,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 5.427833984685471,
+          "js_final": 1.750755355200611e-11,
+          "top1_token": "car"
+        }
+      }
+    },
+    {
+      "word": "car",
+      "condition": "compute",
+      "text": "The word for a road vehicle with four wheels and an engine is",
+      "target_id": 1097,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 1.1826303655717695e-15,
+          "rank_target": 13738,
+          "top1_target": false,
+          "entropy": 0.7753990277365856,
+          "js_final": 0.6888649054921823,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 0.00014919752720743418,
+          "rank_target": 446,
+          "top1_target": false,
+          "entropy": 4.869860523399276,
+          "js_final": 0.3808742128821859,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 1.5318692021537572e-06,
+          "rank_target": 1429,
+          "top1_target": false,
+          "entropy": 2.0324822426616285,
+          "js_final": 0.5505024396411321,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 1.3962255252408795e-05,
+          "rank_target": 630,
+          "top1_target": false,
+          "entropy": 2.59509092359216,
+          "js_final": 0.5201190382523395,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 1.8125512042388436e-06,
+          "rank_target": 1107,
+          "top1_target": false,
+          "entropy": 1.967113015420067,
+          "js_final": 0.5615685180466696,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 4.689636170951417e-06,
+          "rank_target": 722,
+          "top1_target": false,
+          "entropy": 1.9235085643788317,
+          "js_final": 0.5516316483892632,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 2.031166417282293e-07,
+          "rank_target": 2048,
+          "top1_target": false,
+          "entropy": 1.7742294320289398,
+          "js_final": 0.5566734753077189,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 1.5578697798446228e-07,
+          "rank_target": 2279,
+          "top1_target": false,
+          "entropy": 2.6105004688251205,
+          "js_final": 0.5183377499832906,
+          "top1_token": "not"
+        },
+        "L3_mlp": {
+          "p_target": 3.019338521426107e-07,
+          "rank_target": 2478,
+          "top1_target": false,
+          "entropy": 3.0173894738269484,
+          "js_final": 0.44097226191739797,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 3.093166924372781e-06,
+          "rank_target": 814,
+          "top1_target": false,
+          "entropy": 2.918319102689389,
+          "js_final": 0.45156162884362305,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 1.5106490536709316e-05,
+          "rank_target": 515,
+          "top1_target": false,
+          "entropy": 2.2793833850635257,
+          "js_final": 0.32346710407538354,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.03796457126736641,
+          "rank_target": 2,
+          "top1_target": false,
+          "entropy": 5.811549406589231,
+          "js_final": 0.03602843376458259,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.003665202297270298,
+          "rank_target": 22,
+          "top1_target": false,
+          "entropy": 5.838337447529209,
+          "js_final": 0.0,
+          "top1_token": "\""
+        }
+      }
+    },
+    {
+      "word": "tree",
+      "condition": "copy",
+      "text": "When we say tree, we mean",
+      "target_id": 5509,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 4.181429233829769e-29,
+          "rank_target": 11871,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.69071326540346,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 2.6794456431389335e-08,
+          "rank_target": 8095,
+          "top1_target": false,
+          "entropy": 0.7868256173092715,
+          "js_final": 0.6044527006294776,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 1.7349982561754018e-09,
+          "rank_target": 7640,
+          "top1_target": false,
+          "entropy": 0.080741812489596,
+          "js_final": 0.6806093269558666,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 1.2380003688861052e-08,
+          "rank_target": 6019,
+          "top1_target": false,
+          "entropy": 0.6020340393788007,
+          "js_final": 0.6396889635209672,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 1.3647707852726398e-08,
+          "rank_target": 10463,
+          "top1_target": false,
+          "entropy": 2.4230940509512116,
+          "js_final": 0.5578030941988644,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 3.5132607933974214e-08,
+          "rank_target": 8492,
+          "top1_target": false,
+          "entropy": 3.4669911906223216,
+          "js_final": 0.5206601360052846,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 2.4393176367709657e-09,
+          "rank_target": 10566,
+          "top1_target": false,
+          "entropy": 2.7710537320814295,
+          "js_final": 0.5359878504916684,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 1.9982851426902926e-06,
+          "rank_target": 699,
+          "top1_target": false,
+          "entropy": 2.7640030671483466,
+          "js_final": 0.5280677547955169,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 5.163012701814296e-07,
+          "rank_target": 679,
+          "top1_target": false,
+          "entropy": 1.6053146256237534,
+          "js_final": 0.5870779083478532,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.99010169506073,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.055996040007544975,
+          "js_final": 0.2430244559544845,
+          "top1_token": "tree"
+        },
+        "L4_mlp": {
+          "p_target": 0.9853734374046326,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.0808491929046186,
+          "js_final": 0.23973410669142636,
+          "top1_token": "tree"
+        },
+        "L5_attn": {
+          "p_target": 0.8431461453437805,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.2210922898873466,
+          "js_final": 0.11639883605889212,
+          "top1_token": "tree"
+        },
+        "L5_mlp": {
+          "p_target": 0.4358777105808258,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 4.220288226263299,
+          "js_final": 2.5481149315708793e-11,
+          "top1_token": "tree"
+        }
+      }
+    },
+    {
+      "word": "tree",
+      "condition": "compute",
+      "text": "The word for a tall plant with a trunk and branches is",
+      "target_id": 5509,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 2.8313173169641683e-15,
+          "rank_target": 11244,
+          "top1_target": false,
+          "entropy": 0.6325230845902853,
+          "js_final": 0.6891671732957658,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 2.0515803043963388e-05,
+          "rank_target": 1778,
+          "top1_target": false,
+          "entropy": 5.333242668805375,
+          "js_final": 0.3638227608586958,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 3.300051432120199e-08,
+          "rank_target": 5833,
+          "top1_target": false,
+          "entropy": 1.7456876560817667,
+          "js_final": 0.5493277805713994,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 9.50722451875663e-08,
+          "rank_target": 4685,
+          "top1_target": false,
+          "entropy": 2.254588947503294,
+          "js_final": 0.5002412644582006,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 2.8636742754883926e-08,
+          "rank_target": 4977,
+          "top1_target": false,
+          "entropy": 1.9920154811316346,
+          "js_final": 0.5392354694285534,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 4.666768305128244e-08,
+          "rank_target": 3822,
+          "top1_target": false,
+          "entropy": 2.0200201208703668,
+          "js_final": 0.5344914353703882,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 1.1324535975631989e-08,
+          "rank_target": 4932,
+          "top1_target": false,
+          "entropy": 2.1289270917192753,
+          "js_final": 0.5205763598089935,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 1.4799549141741863e-08,
+          "rank_target": 5086,
+          "top1_target": false,
+          "entropy": 2.5870184670345973,
+          "js_final": 0.48837674893799843,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 5.5560085421291205e-09,
+          "rank_target": 9765,
+          "top1_target": false,
+          "entropy": 2.812209144067701,
+          "js_final": 0.445473862838183,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 2.5957529459219586e-08,
+          "rank_target": 4883,
+          "top1_target": false,
+          "entropy": 2.7512016980008687,
+          "js_final": 0.46667770912800843,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 8.033110816541011e-07,
+          "rank_target": 3316,
+          "top1_target": false,
+          "entropy": 3.1547358096380504,
+          "js_final": 0.32360252390752287,
+          "top1_token": "usually"
+        },
+        "L5_attn": {
+          "p_target": 0.0006937403813935816,
+          "rank_target": 144,
+          "top1_target": false,
+          "entropy": 6.0167066952783514,
+          "js_final": 0.01921386793814886,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.0005035244394093752,
+          "rank_target": 184,
+          "top1_target": false,
+          "entropy": 6.111872071399555,
+          "js_final": 0.0,
+          "top1_token": "\""
+        }
+      }
+    },
+    {
+      "word": "house",
+      "condition": "copy",
+      "text": "When we say house, we mean",
+      "target_id": 2156,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 6.1776982775261415e-30,
+          "rank_target": 18004,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6908326079026064,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 2.754593140252837e-07,
+          "rank_target": 2761,
+          "top1_target": false,
+          "entropy": 0.9055697772572728,
+          "js_final": 0.5959912767692446,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 1.1421253276466814e-07,
+          "rank_target": 956,
+          "top1_target": false,
+          "entropy": 0.08748040188665539,
+          "js_final": 0.6808457771278296,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 2.3341236499163642e-07,
+          "rank_target": 1842,
+          "top1_target": false,
+          "entropy": 0.7906460656576123,
+          "js_final": 0.6288144324859982,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 8.177100312423136e-07,
+          "rank_target": 2106,
+          "top1_target": false,
+          "entropy": 2.9621221415439445,
+          "js_final": 0.5230973723388421,
+          "top1_token": "things"
+        },
+        "L2_attn": {
+          "p_target": 2.0597453840309754e-06,
+          "rank_target": 1243,
+          "top1_target": false,
+          "entropy": 3.1868070031396196,
+          "js_final": 0.5088791406390207,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 1.0336602684901663e-07,
+          "rank_target": 2127,
+          "top1_target": false,
+          "entropy": 2.549421662303629,
+          "js_final": 0.5261983636574937,
+          "top1_token": "things"
+        },
+        "L3_attn": {
+          "p_target": 2.5931196432793513e-05,
+          "rank_target": 170,
+          "top1_target": false,
+          "entropy": 2.4963187777674993,
+          "js_final": 0.5292247208367467,
+          "top1_token": "goodbye"
+        },
+        "L3_mlp": {
+          "p_target": 6.356453923217487e-06,
+          "rank_target": 285,
+          "top1_target": false,
+          "entropy": 2.271042391920125,
+          "js_final": 0.5685243780029119,
+          "top1_token": "anything"
+        },
+        "L4_attn": {
+          "p_target": 0.9951995611190796,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.03506548687484237,
+          "js_final": 0.23568640639930613,
+          "top1_token": "house"
+        },
+        "L4_mlp": {
+          "p_target": 0.9892248511314392,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.08101971000666097,
+          "js_final": 0.22844933349879482,
+          "top1_token": "house"
+        },
+        "L5_attn": {
+          "p_target": 0.8757696747779846,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.0061640215825958,
+          "js_final": 0.12287635311080021,
+          "top1_token": "house"
+        },
+        "L5_mlp": {
+          "p_target": 0.4537324011325836,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 3.8972612661119563,
+          "js_final": 1.3258805251890109e-11,
+          "top1_token": "house"
+        }
+      }
+    },
+    {
+      "word": "house",
+      "condition": "compute",
+      "text": "The word for a building where people live is",
+      "target_id": 2156,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 7.679511719717807e-18,
+          "rank_target": 38061,
+          "top1_target": false,
+          "entropy": 0.505354090716062,
+          "js_final": 0.6891991433612684,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 2.9896898922743276e-05,
+          "rank_target": 1088,
+          "top1_target": false,
+          "entropy": 4.293030157618101,
+          "js_final": 0.33304792228227875,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 3.764338600831252e-07,
+          "rank_target": 2278,
+          "top1_target": false,
+          "entropy": 1.7218156314937745,
+          "js_final": 0.5195889557875627,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 1.1012622280759388e-06,
+          "rank_target": 1416,
+          "top1_target": false,
+          "entropy": 2.07879603471939,
+          "js_final": 0.479226964342583,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 7.519469846783977e-08,
+          "rank_target": 2886,
+          "top1_target": false,
+          "entropy": 1.742089278489425,
+          "js_final": 0.5314823515354006,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 5.085369281232488e-08,
+          "rank_target": 4118,
+          "top1_target": false,
+          "entropy": 1.578020285456734,
+          "js_final": 0.5206025294661811,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 6.1123266448248614e-09,
+          "rank_target": 5798,
+          "top1_target": false,
+          "entropy": 1.0755501841092998,
+          "js_final": 0.5584968111531967,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 7.659223255629399e-10,
+          "rank_target": 13984,
+          "top1_target": false,
+          "entropy": 1.874273107133714,
+          "js_final": 0.5252869650927394,
+          "top1_token": "not"
+        },
+        "L3_mlp": {
+          "p_target": 9.786679910916973e-09,
+          "rank_target": 9711,
+          "top1_target": false,
+          "entropy": 2.7055210489291848,
+          "js_final": 0.43182702914560095,
+          "top1_token": "not"
+        },
+        "L4_attn": {
+          "p_target": 5.44731015850175e-08,
+          "rank_target": 5503,
+          "top1_target": false,
+          "entropy": 3.145893311055858,
+          "js_final": 0.40481113934763446,
+          "top1_token": "not"
+        },
+        "L4_mlp": {
+          "p_target": 1.5418946475165285e-07,
+          "rank_target": 7101,
+          "top1_target": false,
+          "entropy": 1.998162692493504,
+          "js_final": 0.3025595760466916,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.00025998594355769455,
+          "rank_target": 288,
+          "top1_target": false,
+          "entropy": 5.570061329557051,
+          "js_final": 0.01648974447349746,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.00011954776709899306,
+          "rank_target": 600,
+          "top1_target": false,
+          "entropy": 5.785186201137081,
+          "js_final": 1.8559864506519044e-11,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "hammer",
+      "condition": "copy",
+      "text": "When we say hammer, we mean",
+      "target_id": 15554,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 5.044398719604586e-30,
+          "rank_target": 18704,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.692181294564251,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 2.011281807767773e-08,
+          "rank_target": 9445,
+          "top1_target": false,
+          "entropy": 0.7686971636271843,
+          "js_final": 0.6383720914799168,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 4.629430705449522e-08,
+          "rank_target": 1744,
+          "top1_target": false,
+          "entropy": 0.10421085425535323,
+          "js_final": 0.6828050442946303,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 3.0020302688171796e-07,
+          "rank_target": 1372,
+          "top1_target": false,
+          "entropy": 0.7028574951780812,
+          "js_final": 0.6597846779972202,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 2.477725900007499e-07,
+          "rank_target": 3391,
+          "top1_target": false,
+          "entropy": 2.7961703431009997,
+          "js_final": 0.6177686456291652,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 2.0736247563490906e-07,
+          "rank_target": 4093,
+          "top1_target": false,
+          "entropy": 3.359466425043799,
+          "js_final": 0.6078436579883703,
+          "top1_token": "that"
+        },
+        "L2_mlp": {
+          "p_target": 1.8318512262638365e-09,
+          "rank_target": 9938,
+          "top1_target": false,
+          "entropy": 2.719124952347127,
+          "js_final": 0.620984845784649,
+          "top1_token": "it"
+        },
+        "L3_attn": {
+          "p_target": 3.485854676910094e-06,
+          "rank_target": 626,
+          "top1_target": false,
+          "entropy": 3.03667178723588,
+          "js_final": 0.6110028521880184,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 5.965972604826675e-07,
+          "rank_target": 893,
+          "top1_target": false,
+          "entropy": 2.0510339223935645,
+          "js_final": 0.6382284737434238,
+          "top1_token": "anything"
+        },
+        "L4_attn": {
+          "p_target": 0.9994828701019287,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.005766673578092392,
+          "js_final": 0.12838660143479583,
+          "top1_token": "hammer"
+        },
+        "L4_mlp": {
+          "p_target": 0.9975111484527588,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.026056529576318203,
+          "js_final": 0.12482653584427708,
+          "top1_token": "hammer"
+        },
+        "L5_attn": {
+          "p_target": 0.9611704349517822,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.3888644006146093,
+          "js_final": 0.08537096479936908,
+          "top1_token": "hammer"
+        },
+        "L5_mlp": {
+          "p_target": 0.6724610924720764,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 2.941807608605871,
+          "js_final": 7.822324134151999e-12,
+          "top1_token": "hammer"
+        }
+      }
+    },
+    {
+      "word": "hammer",
+      "condition": "compute",
+      "text": "The word for a tool used to hit nails is",
+      "target_id": 15554,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 5.1845273699241245e-18,
+          "rank_target": 38532,
+          "top1_target": false,
+          "entropy": 0.6039061413239583,
+          "js_final": 0.6892202649563521,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 2.484396873114747e-06,
+          "rank_target": 4074,
+          "top1_target": false,
+          "entropy": 4.358670406436957,
+          "js_final": 0.3667605214037568,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 8.021923036949374e-08,
+          "rank_target": 4897,
+          "top1_target": false,
+          "entropy": 1.754709454607335,
+          "js_final": 0.5496879243051103,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 1.2142665184455836e-07,
+          "rank_target": 4192,
+          "top1_target": false,
+          "entropy": 1.9538148810864167,
+          "js_final": 0.5262243904276978,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 4.902644512583265e-09,
+          "rank_target": 8742,
+          "top1_target": false,
+          "entropy": 1.7404445229907564,
+          "js_final": 0.5551963783518707,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 1.645049985121716e-09,
+          "rank_target": 10175,
+          "top1_target": false,
+          "entropy": 1.8571165578552347,
+          "js_final": 0.5603529966372003,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 8.143605789712183e-09,
+          "rank_target": 5330,
+          "top1_target": false,
+          "entropy": 2.1339503145969014,
+          "js_final": 0.5573142608196344,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 3.38763839202727e-09,
+          "rank_target": 9688,
+          "top1_target": false,
+          "entropy": 2.5340236047673357,
+          "js_final": 0.5318421650928096,
+          "top1_token": "now"
+        },
+        "L3_mlp": {
+          "p_target": 4.887280802279292e-09,
+          "rank_target": 9944,
+          "top1_target": false,
+          "entropy": 2.567083325868308,
+          "js_final": 0.495680468767119,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 1.0232022873424285e-07,
+          "rank_target": 2887,
+          "top1_target": false,
+          "entropy": 2.2670067333335684,
+          "js_final": 0.5137978691257776,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 3.616084498503369e-08,
+          "rank_target": 4998,
+          "top1_target": false,
+          "entropy": 0.5731282912323722,
+          "js_final": 0.34425791042419074,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.00022637701476924121,
+          "rank_target": 255,
+          "top1_target": false,
+          "entropy": 4.518068821556621,
+          "js_final": 0.020736040791630075,
+          "top1_token": "�"
+        },
+        "L5_mlp": {
+          "p_target": 0.00020091078476980329,
+          "rank_target": 348,
+          "top1_target": false,
+          "entropy": 5.33249652558715,
+          "js_final": 1.8855484489625967e-11,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "red",
+      "condition": "copy",
+      "text": "When we say red, we mean",
+      "target_id": 2266,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 2.0467229915613496e-30,
+          "rank_target": 21913,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6898523812904888,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 2.6916529805021128e-06,
+          "rank_target": 608,
+          "top1_target": false,
+          "entropy": 0.5824110125071749,
+          "js_final": 0.6238598403960169,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 2.6418177867526538e-08,
+          "rank_target": 1663,
+          "top1_target": false,
+          "entropy": 0.05960001411232113,
+          "js_final": 0.6822507506708992,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 2.912813954480953e-07,
+          "rank_target": 973,
+          "top1_target": false,
+          "entropy": 0.3382796100891095,
+          "js_final": 0.6579351980170922,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 4.670764610636979e-06,
+          "rank_target": 793,
+          "top1_target": false,
+          "entropy": 2.857696070618484,
+          "js_final": 0.5537855471578469,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 8.41972723719664e-06,
+          "rank_target": 624,
+          "top1_target": false,
+          "entropy": 3.225413094567199,
+          "js_final": 0.5391448992055452,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 4.72511999305425e-07,
+          "rank_target": 1097,
+          "top1_target": false,
+          "entropy": 2.552525048513702,
+          "js_final": 0.5672856426010555,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.00038742751348763704,
+          "rank_target": 62,
+          "top1_target": false,
+          "entropy": 2.398690525686821,
+          "js_final": 0.5543766123325149,
+          "top1_token": "goodbye"
+        },
+        "L3_mlp": {
+          "p_target": 0.0002467641606926918,
+          "rank_target": 54,
+          "top1_target": false,
+          "entropy": 2.062452143763282,
+          "js_final": 0.5863292679316676,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.16831398010253906,
+          "rank_target": 2,
+          "top1_target": false,
+          "entropy": 1.931459723957473,
+          "js_final": 0.255574233323289,
+          "top1_token": "white"
+        },
+        "L4_mlp": {
+          "p_target": 0.041108980774879456,
+          "rank_target": 6,
+          "top1_target": false,
+          "entropy": 1.8637752221831325,
+          "js_final": 0.27781772218981626,
+          "top1_token": "green"
+        },
+        "L5_attn": {
+          "p_target": 0.19374388456344604,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 2.618897293436203,
+          "js_final": 0.15031823906227038,
+          "top1_token": "red"
+        },
+        "L5_mlp": {
+          "p_target": 0.11896710842847824,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 5.231747088208876,
+          "js_final": 2.5972635545930433e-11,
+          "top1_token": "red"
+        }
+      }
+    },
+    {
+      "word": "red",
+      "condition": "compute",
+      "text": "The word for the color of blood is",
+      "target_id": 2266,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 2.396098878029908e-17,
+          "rank_target": 34413,
+          "top1_target": false,
+          "entropy": 0.32807613067979363,
+          "js_final": 0.6892338082066727,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 0.0020821052603423595,
+          "rank_target": 58,
+          "top1_target": false,
+          "entropy": 5.295312035904284,
+          "js_final": 0.35215640398519854,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 3.588696927181445e-05,
+          "rank_target": 288,
+          "top1_target": false,
+          "entropy": 1.8478872747575978,
+          "js_final": 0.5706378487491768,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 3.454970283200964e-05,
+          "rank_target": 352,
+          "top1_target": false,
+          "entropy": 2.4553827413837275,
+          "js_final": 0.530874738198894,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 6.327019946184009e-06,
+          "rank_target": 643,
+          "top1_target": false,
+          "entropy": 2.3123317450574867,
+          "js_final": 0.5576391953445978,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 4.5778847379551735e-06,
+          "rank_target": 576,
+          "top1_target": false,
+          "entropy": 2.257047857855536,
+          "js_final": 0.5607079968063737,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 8.227696525864303e-06,
+          "rank_target": 430,
+          "top1_target": false,
+          "entropy": 2.4111288707056926,
+          "js_final": 0.5600386526900138,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 1.2581561350089032e-05,
+          "rank_target": 345,
+          "top1_target": false,
+          "entropy": 2.712739472765341,
+          "js_final": 0.5455151096580588,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 2.390981353528332e-05,
+          "rank_target": 294,
+          "top1_target": false,
+          "entropy": 3.0483313611014764,
+          "js_final": 0.4724938853054777,
+          "top1_token": "often"
+        },
+        "L4_attn": {
+          "p_target": 0.0005707340314984322,
+          "rank_target": 60,
+          "top1_target": false,
+          "entropy": 2.9521644105355334,
+          "js_final": 0.46414715553167785,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 0.0006310841417871416,
+          "rank_target": 34,
+          "top1_target": false,
+          "entropy": 1.4238418146535095,
+          "js_final": 0.3764421359943233,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.03610355034470558,
+          "rank_target": 5,
+          "top1_target": false,
+          "entropy": 5.425195958166156,
+          "js_final": 0.06095575517917434,
+          "top1_token": "color"
+        },
+        "L5_mlp": {
+          "p_target": 0.013177699409425259,
+          "rank_target": 8,
+          "top1_target": false,
+          "entropy": 6.118930944406468,
+          "js_final": 0.0,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "blue",
+      "condition": "copy",
+      "text": "When we say blue, we mean",
+      "target_id": 4171,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 5.906666444655918e-29,
+          "rank_target": 10885,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6892599350308455,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 3.3172022995131556e-07,
+          "rank_target": 1985,
+          "top1_target": false,
+          "entropy": 0.5019789681199784,
+          "js_final": 0.6357451615394127,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 2.1042676934257543e-08,
+          "rank_target": 1946,
+          "top1_target": false,
+          "entropy": 0.05666023925275273,
+          "js_final": 0.6826089835223397,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 9.51831182760543e-08,
+          "rank_target": 2044,
+          "top1_target": false,
+          "entropy": 0.3847354427135074,
+          "js_final": 0.659026071244899,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 2.1493212898349157e-06,
+          "rank_target": 1326,
+          "top1_target": false,
+          "entropy": 2.931681882054364,
+          "js_final": 0.5697460473155145,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 8.573518243792932e-06,
+          "rank_target": 657,
+          "top1_target": false,
+          "entropy": 3.3538832287666955,
+          "js_final": 0.555315266592823,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 6.02446880293428e-06,
+          "rank_target": 327,
+          "top1_target": false,
+          "entropy": 2.5618566673310488,
+          "js_final": 0.5815108171690961,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.006342493463307619,
+          "rank_target": 20,
+          "top1_target": false,
+          "entropy": 2.4251720529515706,
+          "js_final": 0.5570374993800675,
+          "top1_token": "goodbye"
+        },
+        "L3_mlp": {
+          "p_target": 0.0015224131057038903,
+          "rank_target": 18,
+          "top1_target": false,
+          "entropy": 1.8809162342191688,
+          "js_final": 0.5907521026751081,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.8517489433288574,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.6531032988111439,
+          "js_final": 0.2857538680643099,
+          "top1_token": "blue"
+        },
+        "L4_mlp": {
+          "p_target": 0.5800952911376953,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.5229507619323717,
+          "js_final": 0.21027199158800589,
+          "top1_token": "blue"
+        },
+        "L5_attn": {
+          "p_target": 0.5117931365966797,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.9388787965843293,
+          "js_final": 0.14839943378855286,
+          "top1_token": "blue"
+        },
+        "L5_mlp": {
+          "p_target": 0.2299313098192215,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 4.715249330606617,
+          "js_final": 1.829484594876243e-11,
+          "top1_token": "blue"
+        }
+      }
+    },
+    {
+      "word": "blue",
+      "condition": "compute",
+      "text": "The word for the color of a clear sky is",
+      "target_id": 4171,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 9.629206863751835e-17,
+          "rank_target": 26202,
+          "top1_target": false,
+          "entropy": 0.6039061413239583,
+          "js_final": 0.689845798970866,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 9.264455002266914e-05,
+          "rank_target": 713,
+          "top1_target": false,
+          "entropy": 5.290338928516094,
+          "js_final": 0.3694643121445653,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 1.6162356359927799e-06,
+          "rank_target": 1419,
+          "top1_target": false,
+          "entropy": 1.7754767773198927,
+          "js_final": 0.5600470839989604,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 2.0993313682993175e-06,
+          "rank_target": 1254,
+          "top1_target": false,
+          "entropy": 1.86328921790365,
+          "js_final": 0.5353289898272033,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 1.6325849401255255e-06,
+          "rank_target": 1123,
+          "top1_target": false,
+          "entropy": 1.8961396151762466,
+          "js_final": 0.5573846741290035,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 5.754824314863072e-07,
+          "rank_target": 1497,
+          "top1_target": false,
+          "entropy": 1.885986932913415,
+          "js_final": 0.5542686519581057,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 2.7240901090408443e-06,
+          "rank_target": 672,
+          "top1_target": false,
+          "entropy": 2.1164341209209834,
+          "js_final": 0.5451159654725539,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 4.7857288336672354e-06,
+          "rank_target": 539,
+          "top1_target": false,
+          "entropy": 2.702473114029641,
+          "js_final": 0.5218667582533826,
+          "top1_token": "not"
+        },
+        "L3_mlp": {
+          "p_target": 1.5770152685945504e-06,
+          "rank_target": 986,
+          "top1_target": false,
+          "entropy": 2.9237357399790582,
+          "js_final": 0.47024205054663293,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 2.045103974523954e-05,
+          "rank_target": 279,
+          "top1_target": false,
+          "entropy": 2.7170197761970414,
+          "js_final": 0.4818872317374425,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 8.430735761066899e-05,
+          "rank_target": 135,
+          "top1_target": false,
+          "entropy": 1.5380157356070772,
+          "js_final": 0.3811014404280816,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.018079185858368874,
+          "rank_target": 8,
+          "top1_target": false,
+          "entropy": 5.706546023201937,
+          "js_final": 0.027145309139255443,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.006288682110607624,
+          "rank_target": 15,
+          "top1_target": false,
+          "entropy": 5.9955367619359095,
+          "js_final": 1.7598067876689723e-11,
+          "top1_token": "\""
+        }
+      }
+    },
+    {
+      "word": "hot",
+      "condition": "copy",
+      "text": "When we say hot, we mean",
+      "target_id": 3024,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 2.271471628324444e-28,
+          "rank_target": 7448,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.689848492191667,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 7.951866365374372e-08,
+          "rank_target": 4599,
+          "top1_target": false,
+          "entropy": 0.6299140654286766,
+          "js_final": 0.6306182597672021,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 2.809249943780401e-09,
+          "rank_target": 5676,
+          "top1_target": false,
+          "entropy": 0.0676305735572803,
+          "js_final": 0.6829999211279263,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 1.1504736718848108e-08,
+          "rank_target": 4670,
+          "top1_target": false,
+          "entropy": 0.3139836903944904,
+          "js_final": 0.6664678357409808,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 4.846141905545664e-07,
+          "rank_target": 2783,
+          "top1_target": false,
+          "entropy": 2.972334679870105,
+          "js_final": 0.5835986964943017,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 7.607183647451166e-07,
+          "rank_target": 2302,
+          "top1_target": false,
+          "entropy": 3.3236738659998415,
+          "js_final": 0.5647774259218271,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 3.416847675907775e-07,
+          "rank_target": 1223,
+          "top1_target": false,
+          "entropy": 2.3240976181283126,
+          "js_final": 0.6026682409555785,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.0005805852124467492,
+          "rank_target": 53,
+          "top1_target": false,
+          "entropy": 2.8441989929433165,
+          "js_final": 0.5725333797147558,
+          "top1_token": "goodbye"
+        },
+        "L3_mlp": {
+          "p_target": 1.637460991332773e-05,
+          "rank_target": 229,
+          "top1_target": false,
+          "entropy": 2.220261958278326,
+          "js_final": 0.5893455142195989,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.6378412842750549,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.3019522964851353,
+          "js_final": 0.2592559750877293,
+          "top1_token": "hot"
+        },
+        "L4_mlp": {
+          "p_target": 0.6201335787773132,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.5500575103933347,
+          "js_final": 0.2133308381980352,
+          "top1_token": "hot"
+        },
+        "L5_attn": {
+          "p_target": 0.4836764633655548,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 3.113467012192518,
+          "js_final": 0.06975733648104915,
+          "top1_token": "hot"
+        },
+        "L5_mlp": {
+          "p_target": 0.2495628148317337,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 5.133048399368208,
+          "js_final": 3.5678642594330153e-11,
+          "top1_token": "hot"
+        }
+      }
+    },
+    {
+      "word": "hot",
+      "condition": "compute",
+      "text": "The word for the temperature of boiling water is",
+      "target_id": 3024,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 5.088221146571964e-16,
+          "rank_target": 20399,
+          "top1_target": false,
+          "entropy": 0.505354090716062,
+          "js_final": 0.6886423437657538,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 0.00019346388580743223,
+          "rank_target": 435,
+          "top1_target": false,
+          "entropy": 5.371434995116782,
+          "js_final": 0.37615390241949387,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 4.644011369236978e-06,
+          "rank_target": 836,
+          "top1_target": false,
+          "entropy": 1.7127413612693028,
+          "js_final": 0.5765335603533015,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 3.2555146844970295e-06,
+          "rank_target": 1091,
+          "top1_target": false,
+          "entropy": 2.36958465767792,
+          "js_final": 0.5378977462681795,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 1.1010049547621747e-06,
+          "rank_target": 1453,
+          "top1_target": false,
+          "entropy": 2.3143978028935517,
+          "js_final": 0.5601324351243275,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 3.8158412962729926e-07,
+          "rank_target": 1731,
+          "top1_target": false,
+          "entropy": 2.0088471768393577,
+          "js_final": 0.5654564099576813,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 2.8699707854684675e-07,
+          "rank_target": 1546,
+          "top1_target": false,
+          "entropy": 2.212253795256189,
+          "js_final": 0.5726623444892605,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 7.237800758730373e-08,
+          "rank_target": 2927,
+          "top1_target": false,
+          "entropy": 2.499017299588481,
+          "js_final": 0.5596901518135556,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 9.388754307337877e-08,
+          "rank_target": 3960,
+          "top1_target": false,
+          "entropy": 3.257646125223394,
+          "js_final": 0.4591436794549883,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 0.00010072445729747415,
+          "rank_target": 171,
+          "top1_target": false,
+          "entropy": 3.0466788984265984,
+          "js_final": 0.4355746752828188,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 1.501428982919606e-06,
+          "rank_target": 596,
+          "top1_target": false,
+          "entropy": 0.4307415987875093,
+          "js_final": 0.4673001512963878,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.006741972640156746,
+          "rank_target": 16,
+          "top1_target": false,
+          "entropy": 5.272917409272455,
+          "js_final": 0.04330296118166549,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.005421511363238096,
+          "rank_target": 16,
+          "top1_target": false,
+          "entropy": 5.685746085455621,
+          "js_final": 1.6706511143413416e-11,
+          "top1_token": "\""
+        }
+      }
+    },
+    {
+      "word": "cold",
+      "condition": "copy",
+      "text": "When we say cold, we mean",
+      "target_id": 4692,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 1.0478407048427634e-27,
+          "rank_target": 4592,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6875420690519756,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 1.5859063751122449e-07,
+          "rank_target": 3391,
+          "top1_target": false,
+          "entropy": 0.6284224516964017,
+          "js_final": 0.6227142864808219,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 3.7483943060578895e-08,
+          "rank_target": 1449,
+          "top1_target": false,
+          "entropy": 0.06109038589829434,
+          "js_final": 0.6810311688455353,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 2.532328551296814e-07,
+          "rank_target": 1019,
+          "top1_target": false,
+          "entropy": 0.33612979369478185,
+          "js_final": 0.6618966218268545,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 3.3805586099333595e-06,
+          "rank_target": 981,
+          "top1_target": false,
+          "entropy": 2.786393329945197,
+          "js_final": 0.5728163012574004,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 4.411901500134263e-06,
+          "rank_target": 967,
+          "top1_target": false,
+          "entropy": 3.3811523064209528,
+          "js_final": 0.549128803847161,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 3.1882714779385424e-07,
+          "rank_target": 1207,
+          "top1_target": false,
+          "entropy": 2.0465751531429834,
+          "js_final": 0.598630170520629,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.0003197615733370185,
+          "rank_target": 77,
+          "top1_target": false,
+          "entropy": 2.6553743273797843,
+          "js_final": 0.5708826396068452,
+          "top1_token": "goodbye"
+        },
+        "L3_mlp": {
+          "p_target": 3.885414844262414e-05,
+          "rank_target": 125,
+          "top1_target": false,
+          "entropy": 1.7674307486938048,
+          "js_final": 0.6051447795815827,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.8952407240867615,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.4498769267597222,
+          "js_final": 0.40590027460389466,
+          "top1_token": "cold"
+        },
+        "L4_mlp": {
+          "p_target": 0.3245163857936859,
+          "rank_target": 1,
+          "top1_target": false,
+          "entropy": 1.9307941754504059,
+          "js_final": 0.2908254258398442,
+          "top1_token": "warm"
+        },
+        "L5_attn": {
+          "p_target": 0.35454270243644714,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 3.5778996221295385,
+          "js_final": 0.08741480838401372,
+          "top1_token": "cold"
+        },
+        "L5_mlp": {
+          "p_target": 0.15482689440250397,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 5.63112412320739,
+          "js_final": 2.744733430731871e-11,
+          "top1_token": "cold"
+        }
+      }
+    },
+    {
+      "word": "cold",
+      "condition": "compute",
+      "text": "The word for the temperature of ice is",
+      "target_id": 4692,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 2.2337868181695683e-15,
+          "rank_target": 15456,
+          "top1_target": false,
+          "entropy": 0.32807613067979363,
+          "js_final": 0.6890337940231384,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 6.28055349807255e-05,
+          "rank_target": 908,
+          "top1_target": false,
+          "entropy": 5.214182665066835,
+          "js_final": 0.3933665446283082,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 9.549243031869992e-07,
+          "rank_target": 1763,
+          "top1_target": false,
+          "entropy": 1.793627640584762,
+          "js_final": 0.5850303865041353,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 8.245533535955474e-07,
+          "rank_target": 2329,
+          "top1_target": false,
+          "entropy": 2.572012365972404,
+          "js_final": 0.5390172702892366,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 4.221002427584608e-07,
+          "rank_target": 2269,
+          "top1_target": false,
+          "entropy": 2.49028342820387,
+          "js_final": 0.5663731917869745,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 4.3748937628151907e-07,
+          "rank_target": 1799,
+          "top1_target": false,
+          "entropy": 2.0853103713270165,
+          "js_final": 0.5725653224003044,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 5.238040330368676e-07,
+          "rank_target": 1418,
+          "top1_target": false,
+          "entropy": 2.1022533236470475,
+          "js_final": 0.5804869698409958,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 1.5234952854825679e-07,
+          "rank_target": 2752,
+          "top1_target": false,
+          "entropy": 2.7024736277849377,
+          "js_final": 0.5601514480664103,
+          "top1_token": "not"
+        },
+        "L3_mlp": {
+          "p_target": 1.40528328529399e-07,
+          "rank_target": 4295,
+          "top1_target": false,
+          "entropy": 3.378625941801472,
+          "js_final": 0.4398225882051867,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 0.00273874937556684,
+          "rank_target": 43,
+          "top1_target": false,
+          "entropy": 3.673097742985104,
+          "js_final": 0.36284161959598205,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 4.429904947755858e-05,
+          "rank_target": 51,
+          "top1_target": false,
+          "entropy": 0.2975216524867176,
+          "js_final": 0.4445529550694987,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.028671368956565857,
+          "rank_target": 5,
+          "top1_target": false,
+          "entropy": 5.070915081546571,
+          "js_final": 0.053057078033919236,
+          "top1_token": "�"
+        },
+        "L5_mlp": {
+          "p_target": 0.015430698171257973,
+          "rank_target": 9,
+          "top1_target": false,
+          "entropy": 5.668860942217558,
+          "js_final": 0.0,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "happy",
+      "condition": "copy",
+      "text": "When we say happy, we mean",
+      "target_id": 3772,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 8.310980896453794e-28,
+          "rank_target": 4970,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6850665895895962,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 2.652713556017261e-05,
+          "rank_target": 202,
+          "top1_target": false,
+          "entropy": 0.8712582545663204,
+          "js_final": 0.6015710220478281,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 2.020542524405755e-07,
+          "rank_target": 679,
+          "top1_target": false,
+          "entropy": 0.09639126288442358,
+          "js_final": 0.6741053547600375,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 5.887350198463537e-06,
+          "rank_target": 242,
+          "top1_target": false,
+          "entropy": 0.6128493203535175,
+          "js_final": 0.6347161021328601,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 6.155672053864691e-06,
+          "rank_target": 584,
+          "top1_target": false,
+          "entropy": 2.82623446947443,
+          "js_final": 0.5561697290494192,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 1.0158285476791207e-05,
+          "rank_target": 462,
+          "top1_target": false,
+          "entropy": 2.975839047123377,
+          "js_final": 0.5439625303451883,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 2.259853999930783e-06,
+          "rank_target": 347,
+          "top1_target": false,
+          "entropy": 2.1553582706947365,
+          "js_final": 0.5886938715133583,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.000583106477279216,
+          "rank_target": 27,
+          "top1_target": false,
+          "entropy": 1.355460127379804,
+          "js_final": 0.5981297332387226,
+          "top1_token": "goodbye"
+        },
+        "L3_mlp": {
+          "p_target": 0.00030371363391168416,
+          "rank_target": 56,
+          "top1_target": false,
+          "entropy": 2.283272661483952,
+          "js_final": 0.5684837128728719,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.7509050965309143,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.213328406847442,
+          "js_final": 0.2551148501712423,
+          "top1_token": "happy"
+        },
+        "L4_mlp": {
+          "p_target": 0.5872835516929626,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.7333341283114396,
+          "js_final": 0.18736943302527295,
+          "top1_token": "happy"
+        },
+        "L5_attn": {
+          "p_target": 0.4434294104576111,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 3.6987393138068922,
+          "js_final": 0.032844066027785127,
+          "top1_token": "happy"
+        },
+        "L5_mlp": {
+          "p_target": 0.2870785593986511,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 4.9099631057151605,
+          "js_final": 1.617233476535421e-11,
+          "top1_token": "happy"
+        }
+      }
+    },
+    {
+      "word": "happy",
+      "condition": "compute",
+      "text": "The word for the feeling when you smile with joy is",
+      "target_id": 3772,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 6.796226027018818e-16,
+          "rank_target": 17346,
+          "top1_target": false,
+          "entropy": 0.6815614443309824,
+          "js_final": 0.6896560146170703,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 0.0007209544419310987,
+          "rank_target": 144,
+          "top1_target": false,
+          "entropy": 4.969075159272774,
+          "js_final": 0.3814877022351426,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 7.363346230704337e-05,
+          "rank_target": 149,
+          "top1_target": false,
+          "entropy": 1.6089812103875936,
+          "js_final": 0.5796187854517169,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 0.0002243676717625931,
+          "rank_target": 89,
+          "top1_target": false,
+          "entropy": 1.662339451274033,
+          "js_final": 0.5639975784811377,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 2.2842314137960784e-05,
+          "rank_target": 299,
+          "top1_target": false,
+          "entropy": 1.9782094386016946,
+          "js_final": 0.5628781592249431,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 1.5037924640637357e-05,
+          "rank_target": 323,
+          "top1_target": false,
+          "entropy": 2.5215536540243546,
+          "js_final": 0.5493959585995329,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 2.021940872509731e-06,
+          "rank_target": 757,
+          "top1_target": false,
+          "entropy": 2.4745784050022026,
+          "js_final": 0.542936197314674,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 3.462265851794655e-07,
+          "rank_target": 1490,
+          "top1_target": false,
+          "entropy": 2.7551870473480404,
+          "js_final": 0.5332628457239414,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 7.308116778403928e-08,
+          "rank_target": 3995,
+          "top1_target": false,
+          "entropy": 2.8845683044424812,
+          "js_final": 0.4637402378911853,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 1.155415588982578e-06,
+          "rank_target": 1154,
+          "top1_target": false,
+          "entropy": 2.494379255221924,
+          "js_final": 0.480143055362411,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 8.03291229090064e-08,
+          "rank_target": 1340,
+          "top1_target": false,
+          "entropy": 0.15822215551929436,
+          "js_final": 0.4383193574995624,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.00031636437051929533,
+          "rank_target": 163,
+          "top1_target": false,
+          "entropy": 4.113577454768873,
+          "js_final": 0.04575353657174675,
+          "top1_token": "�"
+        },
+        "L5_mlp": {
+          "p_target": 0.0005159639404155314,
+          "rank_target": 148,
+          "top1_target": false,
+          "entropy": 5.227114228876383,
+          "js_final": 2.1187738827764582e-11,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "sad",
+      "condition": "copy",
+      "text": "When we say sad, we mean",
+      "target_id": 6507,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 6.151674850311479e-27,
+          "rank_target": 2330,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6810418107403777,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 3.2134823868545936e-06,
+          "rank_target": 877,
+          "top1_target": false,
+          "entropy": 1.102789544190749,
+          "js_final": 0.585606295760611,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 1.8043220961772022e-07,
+          "rank_target": 932,
+          "top1_target": false,
+          "entropy": 0.12430828798203288,
+          "js_final": 0.6673977149485544,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 2.6659945433493704e-06,
+          "rank_target": 409,
+          "top1_target": false,
+          "entropy": 0.623140813016476,
+          "js_final": 0.6299155941994488,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 8.32904606795637e-06,
+          "rank_target": 514,
+          "top1_target": false,
+          "entropy": 2.7740261118114886,
+          "js_final": 0.5548770321432908,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 1.3850822142558172e-05,
+          "rank_target": 418,
+          "top1_target": false,
+          "entropy": 3.063377290028661,
+          "js_final": 0.5363275607295731,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 3.2350985179618874e-07,
+          "rank_target": 985,
+          "top1_target": false,
+          "entropy": 1.9642610057370613,
+          "js_final": 0.5883867701434915,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.0012388665927574039,
+          "rank_target": 32,
+          "top1_target": false,
+          "entropy": 2.6133006756494384,
+          "js_final": 0.5238111332586588,
+          "top1_token": "sorry"
+        },
+        "L3_mlp": {
+          "p_target": 0.00016348488861694932,
+          "rank_target": 71,
+          "top1_target": false,
+          "entropy": 1.8707501278528436,
+          "js_final": 0.5846922092262992,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.9739903807640076,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.17608176235635506,
+          "js_final": 0.3522291189279839,
+          "top1_token": "sad"
+        },
+        "L4_mlp": {
+          "p_target": 0.833957850933075,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.0659178522713637,
+          "js_final": 0.2579375229619416,
+          "top1_token": "sad"
+        },
+        "L5_attn": {
+          "p_target": 0.4327660799026489,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 4.161659782491592,
+          "js_final": 0.03747278690478696,
+          "top1_token": "sad"
+        },
+        "L5_mlp": {
+          "p_target": 0.2561347186565399,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 5.395848006050333,
+          "js_final": 1.9235062838509506e-11,
+          "top1_token": "sad"
+        }
+      }
+    },
+    {
+      "word": "sad",
+      "condition": "compute",
+      "text": "The word for the feeling when you want to cry is",
+      "target_id": 6507,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 2.5982130028468376e-15,
+          "rank_target": 12366,
+          "top1_target": false,
+          "entropy": 0.6815614443309824,
+          "js_final": 0.6893893694467322,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 0.0001090584191842936,
+          "rank_target": 540,
+          "top1_target": false,
+          "entropy": 4.8445694366313194,
+          "js_final": 0.3674942654613138,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 4.231243565300247e-06,
+          "rank_target": 633,
+          "top1_target": false,
+          "entropy": 1.4928372780263,
+          "js_final": 0.5748200950113322,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 1.588274426467251e-05,
+          "rank_target": 372,
+          "top1_target": false,
+          "entropy": 1.4065456704008281,
+          "js_final": 0.5640971457748953,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 1.8802289787345217e-06,
+          "rank_target": 585,
+          "top1_target": false,
+          "entropy": 1.1107820773513226,
+          "js_final": 0.5773150746953097,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 8.041547516768333e-07,
+          "rank_target": 1078,
+          "top1_target": false,
+          "entropy": 2.155992925254432,
+          "js_final": 0.5504386906683998,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 7.059107929308084e-07,
+          "rank_target": 1308,
+          "top1_target": false,
+          "entropy": 2.465504696521496,
+          "js_final": 0.5269482385587345,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 3.7580852563223743e-07,
+          "rank_target": 1752,
+          "top1_target": false,
+          "entropy": 3.04242115513237,
+          "js_final": 0.5022269936560263,
+          "top1_token": "not"
+        },
+        "L3_mlp": {
+          "p_target": 9.998502719099633e-07,
+          "rank_target": 1386,
+          "top1_target": false,
+          "entropy": 3.151308169896031,
+          "js_final": 0.43556454914044307,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 5.666792276315391e-06,
+          "rank_target": 627,
+          "top1_target": false,
+          "entropy": 2.884098194031705,
+          "js_final": 0.45266066599510535,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 4.24124095843581e-07,
+          "rank_target": 508,
+          "top1_target": false,
+          "entropy": 0.20268129108298105,
+          "js_final": 0.4036631953290572,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.00032508213189430535,
+          "rank_target": 150,
+          "top1_target": false,
+          "entropy": 4.080959980561142,
+          "js_final": 0.04427268284625112,
+          "top1_token": "�"
+        },
+        "L5_mlp": {
+          "p_target": 0.000579127692617476,
+          "rank_target": 131,
+          "top1_target": false,
+          "entropy": 5.2947381835042995,
+          "js_final": 2.1231193996572e-11,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "fast",
+      "condition": "copy",
+      "text": "When we say fast, we mean",
+      "target_id": 3049,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 8.327383439937032e-29,
+          "rank_target": 9938,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6917797007269872,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 9.80024015007075e-06,
+          "rank_target": 269,
+          "top1_target": false,
+          "entropy": 0.5830705025350702,
+          "js_final": 0.6330543694572373,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 1.612045593901712e-06,
+          "rank_target": 162,
+          "top1_target": false,
+          "entropy": 0.06992771753220348,
+          "js_final": 0.6840935407631228,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 1.6390264136134647e-05,
+          "rank_target": 109,
+          "top1_target": false,
+          "entropy": 0.4164592667243413,
+          "js_final": 0.6602793584082348,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 0.00010702499275794253,
+          "rank_target": 130,
+          "top1_target": false,
+          "entropy": 2.7846232836416616,
+          "js_final": 0.5746702285396843,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 0.0001606549631105736,
+          "rank_target": 128,
+          "top1_target": false,
+          "entropy": 3.2735498357388235,
+          "js_final": 0.5569944483314668,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 3.8272617530310526e-05,
+          "rank_target": 151,
+          "top1_target": false,
+          "entropy": 2.6662402060656003,
+          "js_final": 0.5826839476672907,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.014047943986952305,
+          "rank_target": 11,
+          "top1_target": false,
+          "entropy": 2.6575995896263196,
+          "js_final": 0.5470960787761914,
+          "top1_token": "everything"
+        },
+        "L3_mlp": {
+          "p_target": 0.0030914531089365482,
+          "rank_target": 12,
+          "top1_target": false,
+          "entropy": 2.007060868626655,
+          "js_final": 0.6027956918751638,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.9462602138519287,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.2612399239623679,
+          "js_final": 0.17927815734630798,
+          "top1_token": "fast"
+        },
+        "L4_mlp": {
+          "p_target": 0.8992898464202881,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.42773793096112017,
+          "js_final": 0.16217039983624218,
+          "top1_token": "fast"
+        },
+        "L5_attn": {
+          "p_target": 0.7208889126777649,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.6890491691924852,
+          "js_final": 0.054967835863982836,
+          "top1_token": "fast"
+        },
+        "L5_mlp": {
+          "p_target": 0.5011041760444641,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 3.556515067041612,
+          "js_final": 3.05381167409002e-11,
+          "top1_token": "fast"
+        }
+      }
+    },
+    {
+      "word": "fast",
+      "condition": "compute",
+      "text": "The word for moving at high speed is",
+      "target_id": 3049,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 1.1441842812497257e-15,
+          "rank_target": 18165,
+          "top1_target": false,
+          "entropy": 0.32807613067979363,
+          "js_final": 0.6891640397171606,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 0.002531765028834343,
+          "rank_target": 35,
+          "top1_target": false,
+          "entropy": 4.211399510870116,
+          "js_final": 0.3729141777864227,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 0.0001293939130846411,
+          "rank_target": 103,
+          "top1_target": false,
+          "entropy": 1.6000828527619695,
+          "js_final": 0.5552173287271912,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 0.00054596783593297,
+          "rank_target": 61,
+          "top1_target": false,
+          "entropy": 2.2777979647926396,
+          "js_final": 0.5024139873384739,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 0.00019602467364165932,
+          "rank_target": 90,
+          "top1_target": false,
+          "entropy": 2.345092358347297,
+          "js_final": 0.5237737302814458,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 0.00024975056294351816,
+          "rank_target": 76,
+          "top1_target": false,
+          "entropy": 2.655113152628548,
+          "js_final": 0.5096481850859043,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 0.00025559947243891656,
+          "rank_target": 71,
+          "top1_target": false,
+          "entropy": 2.82186259570651,
+          "js_final": 0.5170958353680164,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 1.9596020138124004e-05,
+          "rank_target": 236,
+          "top1_target": false,
+          "entropy": 2.7903900937896373,
+          "js_final": 0.5332827889924208,
+          "top1_token": "often"
+        },
+        "L3_mlp": {
+          "p_target": 2.8928500341862673e-06,
+          "rank_target": 594,
+          "top1_target": false,
+          "entropy": 2.825425432649706,
+          "js_final": 0.48758220697944105,
+          "top1_token": "often"
+        },
+        "L4_attn": {
+          "p_target": 0.00018128036754205823,
+          "rank_target": 101,
+          "top1_target": false,
+          "entropy": 2.733353665630147,
+          "js_final": 0.4804647294605688,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 1.13553960545687e-05,
+          "rank_target": 247,
+          "top1_target": false,
+          "entropy": 0.7516768078857616,
+          "js_final": 0.38344286900462055,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.004154558759182692,
+          "rank_target": 18,
+          "top1_target": false,
+          "entropy": 5.449590572357516,
+          "js_final": 0.01894126713152927,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.003448828822001815,
+          "rank_target": 23,
+          "top1_target": false,
+          "entropy": 6.004306240684322,
+          "js_final": 0.0,
+          "top1_token": "\""
+        }
+      }
+    },
+    {
+      "word": "slow",
+      "condition": "copy",
+      "text": "When we say slow, we mean",
+      "target_id": 3105,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 2.4401452276700592e-26,
+          "rank_target": 1310,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6877671373706218,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 5.349417187971994e-05,
+          "rank_target": 90,
+          "top1_target": false,
+          "entropy": 0.517814064782509,
+          "js_final": 0.6393355355439214,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 4.113278748718585e-07,
+          "rank_target": 334,
+          "top1_target": false,
+          "entropy": 0.06282144713723087,
+          "js_final": 0.6813173655081659,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 2.0116613086429425e-06,
+          "rank_target": 295,
+          "top1_target": false,
+          "entropy": 0.3219884940711009,
+          "js_final": 0.6655715283398561,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 1.4957700841478072e-05,
+          "rank_target": 394,
+          "top1_target": false,
+          "entropy": 2.9161678063892245,
+          "js_final": 0.6032525111375184,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 5.390834485297091e-05,
+          "rank_target": 211,
+          "top1_target": false,
+          "entropy": 3.130394628844856,
+          "js_final": 0.5945486430266635,
+          "top1_token": "ings"
+        },
+        "L2_mlp": {
+          "p_target": 6.233552994672209e-06,
+          "rank_target": 294,
+          "top1_target": false,
+          "entropy": 2.392327382128817,
+          "js_final": 0.6261993299244499,
+          "top1_token": "goodbye"
+        },
+        "L3_attn": {
+          "p_target": 0.01855536736547947,
+          "rank_target": 11,
+          "top1_target": false,
+          "entropy": 3.253614235220231,
+          "js_final": 0.5274597172759341,
+          "top1_token": "everything"
+        },
+        "L3_mlp": {
+          "p_target": 0.0073280842043459415,
+          "rank_target": 11,
+          "top1_target": false,
+          "entropy": 2.5262716750187724,
+          "js_final": 0.5732495726634828,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.9763169288635254,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.11806905276168675,
+          "js_final": 0.31446102592593594,
+          "top1_token": "slow"
+        },
+        "L4_mlp": {
+          "p_target": 0.8807353377342224,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.46654212271392204,
+          "js_final": 0.22428297043104722,
+          "top1_token": "slow"
+        },
+        "L5_attn": {
+          "p_target": 0.6397243738174438,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.765166299492055,
+          "js_final": 0.07837059567179569,
+          "top1_token": "slow"
+        },
+        "L5_mlp": {
+          "p_target": 0.3173655569553375,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 3.9352460705036107,
+          "js_final": 2.367321657678795e-11,
+          "top1_token": "slow"
+        }
+      }
+    },
+    {
+      "word": "slow",
+      "condition": "compute",
+      "text": "The word for moving at low speed is",
+      "target_id": 3105,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 3.140975515942277e-16,
+          "rank_target": 23533,
+          "top1_target": false,
+          "entropy": 0.32807613067979363,
+          "js_final": 0.689475590588652,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 0.005194677039980888,
+          "rank_target": 19,
+          "top1_target": false,
+          "entropy": 4.33277088706514,
+          "js_final": 0.36877754688713626,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 0.00036996472044847906,
+          "rank_target": 57,
+          "top1_target": false,
+          "entropy": 1.5283217021702789,
+          "js_final": 0.55879932599774,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 0.0013025294756516814,
+          "rank_target": 37,
+          "top1_target": false,
+          "entropy": 2.284727042964186,
+          "js_final": 0.5032982263614058,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 0.00018933195678982884,
+          "rank_target": 93,
+          "top1_target": false,
+          "entropy": 2.315563351492924,
+          "js_final": 0.5251297200228268,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 0.00016647428856231272,
+          "rank_target": 107,
+          "top1_target": false,
+          "entropy": 2.6784986981633283,
+          "js_final": 0.5093919324508562,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 8.72858363436535e-05,
+          "rank_target": 124,
+          "top1_target": false,
+          "entropy": 2.8642377371433505,
+          "js_final": 0.517502296363817,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 1.3877805713491398e-06,
+          "rank_target": 725,
+          "top1_target": false,
+          "entropy": 2.6965539667938927,
+          "js_final": 0.539931752495167,
+          "top1_token": "often"
+        },
+        "L3_mlp": {
+          "p_target": 2.8229774216015358e-06,
+          "rank_target": 561,
+          "top1_target": false,
+          "entropy": 2.7858440706027476,
+          "js_final": 0.49793650800168726,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 0.0003208686248399317,
+          "rank_target": 82,
+          "top1_target": false,
+          "entropy": 2.6227478178369332,
+          "js_final": 0.49673915904124377,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 7.353622640948743e-05,
+          "rank_target": 79,
+          "top1_target": false,
+          "entropy": 0.8046536386904917,
+          "js_final": 0.37128501849776213,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.006935235112905502,
+          "rank_target": 10,
+          "top1_target": false,
+          "entropy": 5.465405810298186,
+          "js_final": 0.018596528224764798,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.004921292420476675,
+          "rank_target": 15,
+          "top1_target": false,
+          "entropy": 6.024495119088769,
+          "js_final": 0.0,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "bird",
+      "condition": "copy",
+      "text": "When we say bird, we mean",
+      "target_id": 6512,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 1.0620654278097476e-29,
+          "rank_target": 16214,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6914222552945883,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 1.2150993988768732e-08,
+          "rank_target": 12673,
+          "top1_target": false,
+          "entropy": 0.9197689986681248,
+          "js_final": 0.6066036068693857,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 2.6164382660454066e-08,
+          "rank_target": 2431,
+          "top1_target": false,
+          "entropy": 0.09416530005612393,
+          "js_final": 0.6808969395970207,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 4.733845457849384e-07,
+          "rank_target": 1338,
+          "top1_target": false,
+          "entropy": 0.8103865339506928,
+          "js_final": 0.633466969351138,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 7.476865448552417e-06,
+          "rank_target": 592,
+          "top1_target": false,
+          "entropy": 2.8503101831936517,
+          "js_final": 0.5610793819177531,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 1.1707796147675253e-05,
+          "rank_target": 540,
+          "top1_target": false,
+          "entropy": 3.331325810981711,
+          "js_final": 0.5469003803964596,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 1.95196594177105e-06,
+          "rank_target": 533,
+          "top1_target": false,
+          "entropy": 2.653717407797797,
+          "js_final": 0.5677308070599588,
+          "top1_token": "it"
+        },
+        "L3_attn": {
+          "p_target": 0.0006117738084867597,
+          "rank_target": 57,
+          "top1_target": false,
+          "entropy": 2.853005586752809,
+          "js_final": 0.5500454041127563,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 4.43908320448827e-05,
+          "rank_target": 116,
+          "top1_target": false,
+          "entropy": 1.967630602154145,
+          "js_final": 0.5910220642481895,
+          "top1_token": "anything"
+        },
+        "L4_attn": {
+          "p_target": 0.9992473125457764,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.006458039774731583,
+          "js_final": 0.26824291880751894,
+          "top1_token": "bird"
+        },
+        "L4_mlp": {
+          "p_target": 0.9940239787101746,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.04305965051573479,
+          "js_final": 0.2609956420463082,
+          "top1_token": "bird"
+        },
+        "L5_attn": {
+          "p_target": 0.8785140514373779,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.8988696526249166,
+          "js_final": 0.16220564916753477,
+          "top1_token": "bird"
+        },
+        "L5_mlp": {
+          "p_target": 0.4070724844932556,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 4.587101611763671,
+          "js_final": 2.7724770235126848e-11,
+          "top1_token": "bird"
+        }
+      }
+    },
+    {
+      "word": "bird",
+      "condition": "compute",
+      "text": "The word for an animal with feathers that can fly is",
+      "target_id": 6512,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 8.604878538631981e-16,
+          "rank_target": 16391,
+          "top1_target": false,
+          "entropy": 0.6815614443309824,
+          "js_final": 0.6881131967100009,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 3.2489335808350006e-06,
+          "rank_target": 3610,
+          "top1_target": false,
+          "entropy": 4.396495617079817,
+          "js_final": 0.3572620292775514,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 2.880831395657424e-08,
+          "rank_target": 6721,
+          "top1_target": false,
+          "entropy": 1.8284247530279907,
+          "js_final": 0.5427158073130518,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 9.369951214921457e-08,
+          "rank_target": 3949,
+          "top1_target": false,
+          "entropy": 1.827426608890915,
+          "js_final": 0.5171451736304417,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 4.277017406906225e-09,
+          "rank_target": 7648,
+          "top1_target": false,
+          "entropy": 1.4044448717733824,
+          "js_final": 0.5568304734224014,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 8.60754880704917e-08,
+          "rank_target": 3412,
+          "top1_target": false,
+          "entropy": 1.9102850876416282,
+          "js_final": 0.534540394449615,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 3.060342024241436e-08,
+          "rank_target": 4387,
+          "top1_target": false,
+          "entropy": 2.1476258675987867,
+          "js_final": 0.5384986998291874,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 2.2939563848467515e-07,
+          "rank_target": 2134,
+          "top1_target": false,
+          "entropy": 2.1773727839406076,
+          "js_final": 0.5311125099784348,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 1.7358830461944308e-07,
+          "rank_target": 4753,
+          "top1_target": false,
+          "entropy": 3.259738407229715,
+          "js_final": 0.4130845007968613,
+          "top1_token": "probably"
+        },
+        "L4_attn": {
+          "p_target": 2.9379018542385893e-06,
+          "rank_target": 1196,
+          "top1_target": false,
+          "entropy": 3.3472710828516794,
+          "js_final": 0.4260976643634954,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 2.887083383029676e-06,
+          "rank_target": 1068,
+          "top1_target": false,
+          "entropy": 1.0988987580613503,
+          "js_final": 0.3741689429873768,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.006663972046226263,
+          "rank_target": 14,
+          "top1_target": false,
+          "entropy": 5.759459841511124,
+          "js_final": 0.030832362216335306,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.0017479447415098548,
+          "rank_target": 50,
+          "top1_target": false,
+          "entropy": 6.120618598737771,
+          "js_final": 2.6576518964091457e-11,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "fish",
+      "condition": "copy",
+      "text": "When we say fish, we mean",
+      "target_id": 5916,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 7.21489167427362e-29,
+          "rank_target": 10330,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6918407243752196,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 2.3880721755631384e-07,
+          "rank_target": 2633,
+          "top1_target": false,
+          "entropy": 0.6820675974440282,
+          "js_final": 0.6183742776240035,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 2.3997635878458823e-08,
+          "rank_target": 2037,
+          "top1_target": false,
+          "entropy": 0.06992636260523304,
+          "js_final": 0.6832236484991943,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 3.579584699764382e-07,
+          "rank_target": 1228,
+          "top1_target": false,
+          "entropy": 0.5842016565292735,
+          "js_final": 0.6397826968682463,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 7.814984996912244e-07,
+          "rank_target": 2337,
+          "top1_target": false,
+          "entropy": 3.0933444813686433,
+          "js_final": 0.5261712373861531,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 1.9246033389208606e-06,
+          "rank_target": 1525,
+          "top1_target": false,
+          "entropy": 3.469808437308008,
+          "js_final": 0.5105051229845424,
+          "top1_token": "that"
+        },
+        "L2_mlp": {
+          "p_target": 2.0550548640585475e-07,
+          "rank_target": 1652,
+          "top1_target": false,
+          "entropy": 2.6796371791153506,
+          "js_final": 0.5408441630939622,
+          "top1_token": "it"
+        },
+        "L3_attn": {
+          "p_target": 0.00020891024905722588,
+          "rank_target": 92,
+          "top1_target": false,
+          "entropy": 2.929943961918946,
+          "js_final": 0.5156874577703159,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 3.235585609218106e-05,
+          "rank_target": 99,
+          "top1_target": false,
+          "entropy": 1.5271500500702015,
+          "js_final": 0.5743789029682236,
+          "top1_token": "anything"
+        },
+        "L4_attn": {
+          "p_target": 0.9981947541236877,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.017830009753398542,
+          "js_final": 0.3437133713178496,
+          "top1_token": "fish"
+        },
+        "L4_mlp": {
+          "p_target": 0.9921707510948181,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.07210289510208556,
+          "js_final": 0.33315472277606195,
+          "top1_token": "fish"
+        },
+        "L5_attn": {
+          "p_target": 0.8043659925460815,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.6304458289542583,
+          "js_final": 0.16422554788425087,
+          "top1_token": "fish"
+        },
+        "L5_mlp": {
+          "p_target": 0.292180597782135,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 5.364377585343083,
+          "js_final": 1.593463281594957e-11,
+          "top1_token": "fish"
+        }
+      }
+    },
+    {
+      "word": "fish",
+      "condition": "compute",
+      "text": "The word for an animal that lives in water and swims is",
+      "target_id": 5916,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 9.972583697354684e-16,
+          "rank_target": 14328,
+          "top1_target": false,
+          "entropy": 0.7753990277365856,
+          "js_final": 0.6882575871103888,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 1.2155495824117679e-05,
+          "rank_target": 2179,
+          "top1_target": false,
+          "entropy": 4.99222997523245,
+          "js_final": 0.4104312910885655,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 5.431113336840099e-08,
+          "rank_target": 5456,
+          "top1_target": false,
+          "entropy": 2.0936029645253305,
+          "js_final": 0.5744506098544311,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 1.1731920324109524e-07,
+          "rank_target": 3330,
+          "top1_target": false,
+          "entropy": 1.7320093141523853,
+          "js_final": 0.5624316241372587,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 9.044464732710367e-09,
+          "rank_target": 5424,
+          "top1_target": false,
+          "entropy": 1.4144635218473436,
+          "js_final": 0.6006437424511818,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 2.4681037658069727e-08,
+          "rank_target": 4267,
+          "top1_target": false,
+          "entropy": 1.2662572964600276,
+          "js_final": 0.5962527336528505,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 6.175618239012692e-09,
+          "rank_target": 5803,
+          "top1_target": false,
+          "entropy": 1.67422989542182,
+          "js_final": 0.592877597024941,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 6.591764467600569e-09,
+          "rank_target": 6638,
+          "top1_target": false,
+          "entropy": 2.1136315190477513,
+          "js_final": 0.5805324102162648,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 2.5177625317951424e-08,
+          "rank_target": 9654,
+          "top1_target": false,
+          "entropy": 3.2844910268382925,
+          "js_final": 0.43594463072232975,
+          "top1_token": "not"
+        },
+        "L4_attn": {
+          "p_target": 1.7197281749758986e-06,
+          "rank_target": 1577,
+          "top1_target": false,
+          "entropy": 3.4032178106914825,
+          "js_final": 0.42421550079132797,
+          "top1_token": "often"
+        },
+        "L4_mlp": {
+          "p_target": 2.49262740226186e-07,
+          "rank_target": 745,
+          "top1_target": false,
+          "entropy": 0.15028604161229117,
+          "js_final": 0.4101939416416952,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.002854084363207221,
+          "rank_target": 18,
+          "top1_target": false,
+          "entropy": 4.260130302293122,
+          "js_final": 0.05793082569327945,
+          "top1_token": "�"
+        },
+        "L5_mlp": {
+          "p_target": 0.0016458230093121529,
+          "rank_target": 49,
+          "top1_target": false,
+          "entropy": 5.895173629006145,
+          "js_final": 0.0,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "chair",
+      "condition": "copy",
+      "text": "When we say chair, we mean",
+      "target_id": 5118,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 7.073200476941604e-32,
+          "rank_target": 34174,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.692163724221185,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 2.8810482888275146e-08,
+          "rank_target": 6968,
+          "top1_target": false,
+          "entropy": 0.6711835546380622,
+          "js_final": 0.6191310895713639,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 4.718163082451099e-10,
+          "rank_target": 11929,
+          "top1_target": false,
+          "entropy": 0.07878279345892748,
+          "js_final": 0.6825159941100628,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 3.8323608175794277e-10,
+          "rank_target": 19569,
+          "top1_target": false,
+          "entropy": 0.7439745521922233,
+          "js_final": 0.6326719078812837,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 3.260016034900559e-09,
+          "rank_target": 16600,
+          "top1_target": false,
+          "entropy": 2.915652659637604,
+          "js_final": 0.5500725671514759,
+          "top1_token": "things"
+        },
+        "L2_attn": {
+          "p_target": 2.6962692079024464e-09,
+          "rank_target": 16925,
+          "top1_target": false,
+          "entropy": 3.0970538734652235,
+          "js_final": 0.548574368375433,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 2.9939561246861146e-11,
+          "rank_target": 24127,
+          "top1_target": false,
+          "entropy": 2.6481698623609238,
+          "js_final": 0.5620535546275822,
+          "top1_token": "things"
+        },
+        "L3_attn": {
+          "p_target": 3.318195140877833e-08,
+          "rank_target": 4695,
+          "top1_target": false,
+          "entropy": 3.104512863505034,
+          "js_final": 0.5522355250397509,
+          "top1_token": "what"
+        },
+        "L3_mlp": {
+          "p_target": 5.565923544281759e-08,
+          "rank_target": 3160,
+          "top1_target": false,
+          "entropy": 2.210017454492333,
+          "js_final": 0.5901715941902297,
+          "top1_token": "what"
+        },
+        "L4_attn": {
+          "p_target": 0.7608709931373596,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.7304518884062617,
+          "js_final": 0.20676066038457652,
+          "top1_token": "chair"
+        },
+        "L4_mlp": {
+          "p_target": 0.7906794548034668,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.9339054406045599,
+          "js_final": 0.15899595394214328,
+          "top1_token": "chair"
+        },
+        "L5_attn": {
+          "p_target": 0.7456985116004944,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.6094509888346809,
+          "js_final": 0.08826980827595154,
+          "top1_token": "chair"
+        },
+        "L5_mlp": {
+          "p_target": 0.4711918234825134,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 3.954110552330084,
+          "js_final": 1.221093727696356e-11,
+          "top1_token": "chair"
+        }
+      }
+    },
+    {
+      "word": "chair",
+      "condition": "compute",
+      "text": "The word for a piece of furniture you sit on is",
+      "target_id": 5118,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 2.238696432890091e-16,
+          "rank_target": 21746,
+          "top1_target": false,
+          "entropy": 0.6815614443309824,
+          "js_final": 0.6892547812426122,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 2.3615518784936285e-06,
+          "rank_target": 4306,
+          "top1_target": false,
+          "entropy": 4.450594084971074,
+          "js_final": 0.3265157579703437,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 1.1695155421875825e-07,
+          "rank_target": 4323,
+          "top1_target": false,
+          "entropy": 1.9383580644932588,
+          "js_final": 0.5244764681661271,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 3.8881910313648405e-07,
+          "rank_target": 3658,
+          "top1_target": false,
+          "entropy": 2.7942807634366997,
+          "js_final": 0.4544012402319351,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 1.0913165482406839e-07,
+          "rank_target": 3507,
+          "top1_target": false,
+          "entropy": 2.298219644948598,
+          "js_final": 0.5192821558730729,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 5.785125267721014e-08,
+          "rank_target": 4966,
+          "top1_target": false,
+          "entropy": 2.1263241300965197,
+          "js_final": 0.5203480799110578,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 4.322191671235487e-08,
+          "rank_target": 5189,
+          "top1_target": false,
+          "entropy": 2.145517041940513,
+          "js_final": 0.5169469344480158,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 4.517990981334208e-10,
+          "rank_target": 21666,
+          "top1_target": false,
+          "entropy": 2.911876927576513,
+          "js_final": 0.49673955336629705,
+          "top1_token": "not"
+        },
+        "L3_mlp": {
+          "p_target": 2.321257630555351e-09,
+          "rank_target": 17666,
+          "top1_target": false,
+          "entropy": 3.207122500475132,
+          "js_final": 0.4207891500106426,
+          "top1_token": "probably"
+        },
+        "L4_attn": {
+          "p_target": 3.58360807695135e-08,
+          "rank_target": 7639,
+          "top1_target": false,
+          "entropy": 2.8753193484172317,
+          "js_final": 0.43182918863517805,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 1.2044723440851612e-08,
+          "rank_target": 14776,
+          "top1_target": false,
+          "entropy": 0.9375383499243768,
+          "js_final": 0.3724572103139611,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 2.994850729010068e-05,
+          "rank_target": 2276,
+          "top1_target": false,
+          "entropy": 5.751376112175944,
+          "js_final": 0.011150240786772736,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 4.895697929896414e-05,
+          "rank_target": 1418,
+          "top1_target": false,
+          "entropy": 5.829902388303106,
+          "js_final": 1.6564136145921124e-11,
+          "top1_token": "\""
+        }
+      }
+    },
+    {
+      "word": "table",
+      "condition": "copy",
+      "text": "When we say table, we mean",
+      "target_id": 3084,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 2.128215482197642e-29,
+          "rank_target": 14049,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6927839931891384,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 3.433434514477085e-08,
+          "rank_target": 6788,
+          "top1_target": false,
+          "entropy": 0.6880595652185476,
+          "js_final": 0.6480678070695007,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 2.4064321646477538e-09,
+          "rank_target": 6181,
+          "top1_target": false,
+          "entropy": 0.07258433546731058,
+          "js_final": 0.686229304608833,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 9.709129500379277e-09,
+          "rank_target": 6015,
+          "top1_target": false,
+          "entropy": 0.558127074995466,
+          "js_final": 0.6648937130526416,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 7.569907722881908e-08,
+          "rank_target": 5989,
+          "top1_target": false,
+          "entropy": 2.7286050556281913,
+          "js_final": 0.6248713337260869,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 1.6166347904800205e-07,
+          "rank_target": 4926,
+          "top1_target": false,
+          "entropy": 3.4640473570567183,
+          "js_final": 0.6159985221996327,
+          "top1_token": "that"
+        },
+        "L2_mlp": {
+          "p_target": 8.514389548963663e-08,
+          "rank_target": 2730,
+          "top1_target": false,
+          "entropy": 2.791620123874997,
+          "js_final": 0.6252777188020542,
+          "top1_token": "that"
+        },
+        "L3_attn": {
+          "p_target": 0.00029278401052579284,
+          "rank_target": 77,
+          "top1_target": false,
+          "entropy": 2.864925935216312,
+          "js_final": 0.617922651467723,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 0.00013751814549323171,
+          "rank_target": 54,
+          "top1_target": false,
+          "entropy": 1.881563135019862,
+          "js_final": 0.6433781023523006,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.9979391694068909,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.01726642001810421,
+          "js_final": 0.09129002134306757,
+          "top1_token": "table"
+        },
+        "L4_mlp": {
+          "p_target": 0.9863431453704834,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.1075066106408698,
+          "js_final": 0.07868413350402095,
+          "top1_token": "table"
+        },
+        "L5_attn": {
+          "p_target": 0.9308538436889648,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.6111929374896524,
+          "js_final": 0.0370528636134483,
+          "top1_token": "table"
+        },
+        "L5_mlp": {
+          "p_target": 0.7521181106567383,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 2.165010284079784,
+          "js_final": 1.0262953402724944e-11,
+          "top1_token": "table"
+        }
+      }
+    },
+    {
+      "word": "table",
+      "condition": "compute",
+      "text": "The word for a piece of furniture with a flat top and legs is",
+      "target_id": 3084,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 7.49004236081784e-17,
+          "rank_target": 23461,
+          "top1_target": false,
+          "entropy": 0.8213334504003411,
+          "js_final": 0.6895181382590213,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 9.589041837898549e-06,
+          "rank_target": 2324,
+          "top1_target": false,
+          "entropy": 4.896164946661644,
+          "js_final": 0.34679278082525367,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 1.8728920636590374e-08,
+          "rank_target": 8400,
+          "top1_target": false,
+          "entropy": 2.1278594282640855,
+          "js_final": 0.510125637896043,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 6.738073921042087e-08,
+          "rank_target": 6452,
+          "top1_target": false,
+          "entropy": 2.840167070376741,
+          "js_final": 0.4414492260707015,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 9.31208443688547e-09,
+          "rank_target": 7625,
+          "top1_target": false,
+          "entropy": 2.3201336936558814,
+          "js_final": 0.5022386511798868,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 4.5258721215191144e-09,
+          "rank_target": 7890,
+          "top1_target": false,
+          "entropy": 2.27561643772727,
+          "js_final": 0.5048097662023037,
+          "top1_token": "also"
+        },
+        "L2_mlp": {
+          "p_target": 3.892989042242334e-09,
+          "rank_target": 7692,
+          "top1_target": false,
+          "entropy": 2.549707602839808,
+          "js_final": 0.481366201668389,
+          "top1_token": "also"
+        },
+        "L3_attn": {
+          "p_target": 3.07996406156974e-09,
+          "rank_target": 8517,
+          "top1_target": false,
+          "entropy": 2.5976218483747298,
+          "js_final": 0.48262189519698695,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 2.9264972667419897e-09,
+          "rank_target": 10850,
+          "top1_target": false,
+          "entropy": 2.7764528653699703,
+          "js_final": 0.44780111198630834,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 8.540582463467672e-09,
+          "rank_target": 7063,
+          "top1_target": false,
+          "entropy": 2.559220779586866,
+          "js_final": 0.4600375373674541,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 2.0083604113096953e-07,
+          "rank_target": 6412,
+          "top1_target": false,
+          "entropy": 2.974251484370518,
+          "js_final": 0.32020858831799826,
+          "top1_token": "usually"
+        },
+        "L5_attn": {
+          "p_target": 3.566846498870291e-05,
+          "rank_target": 1746,
+          "top1_target": false,
+          "entropy": 5.853527101323112,
+          "js_final": 0.015258443489209034,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 2.1247566110105254e-05,
+          "rank_target": 2855,
+          "top1_target": false,
+          "entropy": 5.957021829357664,
+          "js_final": 0.0,
+          "top1_token": "\""
+        }
+      }
+    },
+    {
+      "word": "knife",
+      "condition": "copy",
+      "text": "When we say knife, we mean",
+      "target_id": 9845,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 1.3564198209166702e-28,
+          "rank_target": 8686,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.6903243623934124,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 4.055531910296395e-09,
+          "rank_target": 16760,
+          "top1_target": false,
+          "entropy": 0.8180327919222624,
+          "js_final": 0.5980170769682305,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 5.917668577382074e-09,
+          "rank_target": 4755,
+          "top1_target": false,
+          "entropy": 0.09697444792434347,
+          "js_final": 0.6784507533220147,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 1.4392756320091848e-08,
+          "rank_target": 5952,
+          "top1_target": false,
+          "entropy": 0.7392225885675787,
+          "js_final": 0.6316201456118617,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 9.864417904736911e-08,
+          "rank_target": 5163,
+          "top1_target": false,
+          "entropy": 2.8306558115298883,
+          "js_final": 0.5441728231522138,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 9.972492165388758e-08,
+          "rank_target": 5698,
+          "top1_target": false,
+          "entropy": 3.301002654787967,
+          "js_final": 0.5273591034929412,
+          "top1_token": "things"
+        },
+        "L2_mlp": {
+          "p_target": 1.1393606946796808e-08,
+          "rank_target": 5275,
+          "top1_target": false,
+          "entropy": 2.620518637063751,
+          "js_final": 0.5473374701696118,
+          "top1_token": "it"
+        },
+        "L3_attn": {
+          "p_target": 1.7093183487304486e-05,
+          "rank_target": 266,
+          "top1_target": false,
+          "entropy": 2.803669233176634,
+          "js_final": 0.5305630099638324,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 2.295855665579438e-06,
+          "rank_target": 429,
+          "top1_target": false,
+          "entropy": 1.9283643429144477,
+          "js_final": 0.5980228905815425,
+          "top1_token": "anything"
+        },
+        "L4_attn": {
+          "p_target": 0.9933668971061707,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.04121755787921834,
+          "js_final": 0.3674954036035922,
+          "top1_token": "knife"
+        },
+        "L4_mlp": {
+          "p_target": 0.9788848757743835,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.11922427216106236,
+          "js_final": 0.3566784370233026,
+          "top1_token": "knife"
+        },
+        "L5_attn": {
+          "p_target": 0.7191371321678162,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 2.1907878835426264,
+          "js_final": 0.14689974598902494,
+          "top1_token": "knife"
+        },
+        "L5_mlp": {
+          "p_target": 0.2562255561351776,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 5.656921520649188,
+          "js_final": 3.794734855938787e-11,
+          "top1_token": "knife"
+        }
+      }
+    },
+    {
+      "word": "knife",
+      "condition": "compute",
+      "text": "The word for a tool with a blade used for cutting is",
+      "target_id": 9845,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 1.302551119722106e-16,
+          "rank_target": 23104,
+          "top1_target": false,
+          "entropy": 0.6325230845902853,
+          "js_final": 0.6878002780678432,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 1.8833634385373443e-05,
+          "rank_target": 1818,
+          "top1_target": false,
+          "entropy": 5.223318296241158,
+          "js_final": 0.38608627262488865,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 2.80015484577234e-07,
+          "rank_target": 3093,
+          "top1_target": false,
+          "entropy": 1.6273342776856012,
+          "js_final": 0.5784977317441817,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 4.59466662050545e-07,
+          "rank_target": 2902,
+          "top1_target": false,
+          "entropy": 2.039152467453744,
+          "js_final": 0.5468036735587136,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 1.3000922649553104e-07,
+          "rank_target": 3069,
+          "top1_target": false,
+          "entropy": 1.7319725709204032,
+          "js_final": 0.565921832821157,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 3.0238975767815646e-08,
+          "rank_target": 5182,
+          "top1_target": false,
+          "entropy": 1.9744906578133186,
+          "js_final": 0.569205141769925,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 1.5351739435232048e-08,
+          "rank_target": 5084,
+          "top1_target": false,
+          "entropy": 2.206291323388963,
+          "js_final": 0.5788123392306834,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 8.701596776461429e-09,
+          "rank_target": 8560,
+          "top1_target": false,
+          "entropy": 2.592853962546613,
+          "js_final": 0.5543998919537536,
+          "top1_token": "not"
+        },
+        "L3_mlp": {
+          "p_target": 4.3344874356421315e-09,
+          "rank_target": 13884,
+          "top1_target": false,
+          "entropy": 2.800185026441555,
+          "js_final": 0.4738883423706165,
+          "top1_token": "usually"
+        },
+        "L4_attn": {
+          "p_target": 1.0783897863575476e-07,
+          "rank_target": 3637,
+          "top1_target": false,
+          "entropy": 2.2209319903564584,
+          "js_final": 0.5092313179121088,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 1.0872835076725096e-08,
+          "rank_target": 6214,
+          "top1_target": false,
+          "entropy": 0.253171913013525,
+          "js_final": 0.40209327466987316,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.001240524579770863,
+          "rank_target": 49,
+          "top1_target": false,
+          "entropy": 4.492396404304907,
+          "js_final": 0.024306196140284047,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.0011250582756474614,
+          "rank_target": 70,
+          "top1_target": false,
+          "entropy": 5.444321710115113,
+          "js_final": 0.0,
+          "top1_token": "�"
+        }
+      }
+    },
+    {
+      "word": "book",
+      "condition": "copy",
+      "text": "When we say book, we mean",
+      "target_id": 1492,
+      "target_present": true,
+      "final_top1_is_target": true,
+      "states": {
+        "emb": {
+          "p_target": 3.999121006220627e-29,
+          "rank_target": 12014,
+          "top1_target": false,
+          "entropy": 1.4799755533935526e-10,
+          "js_final": 0.692144990300072,
+          "top1_token": "mean"
+        },
+        "L0_attn": {
+          "p_target": 4.6580733936707475e-08,
+          "rank_target": 7002,
+          "top1_target": false,
+          "entropy": 0.8679592355140456,
+          "js_final": 0.6052355264192214,
+          "top1_token": "mean"
+        },
+        "L0_mlp": {
+          "p_target": 1.1674781141834956e-08,
+          "rank_target": 3563,
+          "top1_target": false,
+          "entropy": 0.09941684298842819,
+          "js_final": 0.6802705590315725,
+          "top1_token": "mean"
+        },
+        "L1_attn": {
+          "p_target": 2.134921857077643e-07,
+          "rank_target": 1741,
+          "top1_target": false,
+          "entropy": 0.7772427922372328,
+          "js_final": 0.6314827070524115,
+          "top1_token": "mean"
+        },
+        "L1_mlp": {
+          "p_target": 3.352054704919283e-07,
+          "rank_target": 2872,
+          "top1_target": false,
+          "entropy": 2.720876990252162,
+          "js_final": 0.5521715975958184,
+          "top1_token": "ings"
+        },
+        "L2_attn": {
+          "p_target": 6.003416501698666e-07,
+          "rank_target": 2379,
+          "top1_target": false,
+          "entropy": 3.145143901938312,
+          "js_final": 0.5394794295909628,
+          "top1_token": "that"
+        },
+        "L2_mlp": {
+          "p_target": 1.1927988907700637e-07,
+          "rank_target": 2144,
+          "top1_target": false,
+          "entropy": 2.6318640617339684,
+          "js_final": 0.5421002719164716,
+          "top1_token": "it"
+        },
+        "L3_attn": {
+          "p_target": 2.4572167603764683e-05,
+          "rank_target": 166,
+          "top1_target": false,
+          "entropy": 2.2226049094769325,
+          "js_final": 0.5473946769292368,
+          "top1_token": "it"
+        },
+        "L3_mlp": {
+          "p_target": 1.454112634746707e-06,
+          "rank_target": 336,
+          "top1_target": false,
+          "entropy": 1.7846196300014947,
+          "js_final": 0.58761773069011,
+          "top1_token": "something"
+        },
+        "L4_attn": {
+          "p_target": 0.8363408446311951,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 0.903311094939067,
+          "js_final": 0.19630263418557165,
+          "top1_token": "book"
+        },
+        "L4_mlp": {
+          "p_target": 0.7776363492012024,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.2593657468186663,
+          "js_final": 0.15461884609850501,
+          "top1_token": "book"
+        },
+        "L5_attn": {
+          "p_target": 0.7251066565513611,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 1.8173336921650176,
+          "js_final": 0.09159242163202494,
+          "top1_token": "book"
+        },
+        "L5_mlp": {
+          "p_target": 0.39533478021621704,
+          "rank_target": 0,
+          "top1_target": true,
+          "entropy": 4.458724270905624,
+          "js_final": 1.655105207713596e-11,
+          "top1_token": "book"
+        }
+      }
+    },
+    {
+      "word": "book",
+      "condition": "compute",
+      "text": "The word for a set of printed pages you read is",
+      "target_id": 1492,
+      "target_present": false,
+      "final_top1_is_target": false,
+      "states": {
+        "emb": {
+          "p_target": 7.454291747092197e-16,
+          "rank_target": 16957,
+          "top1_target": false,
+          "entropy": 0.6815614443309824,
+          "js_final": 0.6895445655279566,
+          "top1_token": "is"
+        },
+        "L0_attn": {
+          "p_target": 0.00021236544125713408,
+          "rank_target": 328,
+          "top1_target": false,
+          "entropy": 4.739209558580455,
+          "js_final": 0.3259446204193995,
+          "top1_token": "a"
+        },
+        "L0_mlp": {
+          "p_target": 6.153334766167973e-07,
+          "rank_target": 1985,
+          "top1_target": false,
+          "entropy": 1.7398521175468225,
+          "js_final": 0.5203771707534592,
+          "top1_token": "not"
+        },
+        "L1_attn": {
+          "p_target": 7.4149679676338565e-06,
+          "rank_target": 567,
+          "top1_target": false,
+          "entropy": 2.0660758789758216,
+          "js_final": 0.4877914078047677,
+          "top1_token": "not"
+        },
+        "L1_mlp": {
+          "p_target": 4.1448060983384494e-07,
+          "rank_target": 1151,
+          "top1_target": false,
+          "entropy": 1.395725471156385,
+          "js_final": 0.544765123937327,
+          "top1_token": "not"
+        },
+        "L2_attn": {
+          "p_target": 1.4066407061363861e-07,
+          "rank_target": 1716,
+          "top1_target": false,
+          "entropy": 1.6383860443714746,
+          "js_final": 0.5512688747121215,
+          "top1_token": "not"
+        },
+        "L2_mlp": {
+          "p_target": 6.277524988718142e-08,
+          "rank_target": 2419,
+          "top1_target": false,
+          "entropy": 1.5482918338936573,
+          "js_final": 0.5568707548806027,
+          "top1_token": "not"
+        },
+        "L3_attn": {
+          "p_target": 5.2880576362213105e-08,
+          "rank_target": 2954,
+          "top1_target": false,
+          "entropy": 2.637265348880186,
+          "js_final": 0.5138972053870681,
+          "top1_token": "also"
+        },
+        "L3_mlp": {
+          "p_target": 2.486193295681005e-08,
+          "rank_target": 6185,
+          "top1_target": false,
+          "entropy": 3.0134098835695546,
+          "js_final": 0.4392693441638572,
+          "top1_token": "probably"
+        },
+        "L4_attn": {
+          "p_target": 1.2152705153312127e-07,
+          "rank_target": 2804,
+          "top1_target": false,
+          "entropy": 2.752470534334166,
+          "js_final": 0.45478118942358775,
+          "top1_token": "usually"
+        },
+        "L4_mlp": {
+          "p_target": 7.609193630742084e-08,
+          "rank_target": 4136,
+          "top1_target": false,
+          "entropy": 0.8242032557057289,
+          "js_final": 0.3618279318675086,
+          "top1_token": "�"
+        },
+        "L5_attn": {
+          "p_target": 0.0003037299611605704,
+          "rank_target": 209,
+          "top1_target": false,
+          "entropy": 4.724942786603035,
+          "js_final": 0.022604693381530015,
+          "top1_token": "\""
+        },
+        "L5_mlp": {
+          "p_target": 0.0002346131659578532,
+          "rank_target": 298,
+          "top1_target": false,
+          "entropy": 5.462447643106184,
+          "js_final": 1.5357621735098998e-11,
+          "top1_token": "\""
+        }
+      }
+    }
+  ],
+  "compute_valid": 20,
+  "compute_top1_rate": 0.0,
+  "compute_present_leaks": []
+}
