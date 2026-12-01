@@ -1,0 +1,77 @@
+relation	frame	compute_prompt	cue	marker	target
+antonym	0	The opposite of hot is	hot	opposite	cold
+antonym	1	The exact opposite of hot is	hot	opposite	cold
+antonym	2	hot — the opposite is	hot	opposite	cold
+antonym	3	Of hot, the opposite is	hot	opposite	cold
+antonym	0	The opposite of fast is	fast	opposite	slow
+antonym	1	The exact opposite of fast is	fast	opposite	slow
+antonym	2	fast — the opposite is	fast	opposite	slow
+antonym	3	Of fast, the opposite is	fast	opposite	slow
+antonym	0	The opposite of happy is	happy	opposite	sad
+antonym	1	The exact opposite of happy is	happy	opposite	sad
+antonym	2	happy — the opposite is	happy	opposite	sad
+antonym	3	Of happy, the opposite is	happy	opposite	sad
+antonym	0	The opposite of big is	big	opposite	small
+antonym	1	The exact opposite of big is	big	opposite	small
+antonym	2	big — the opposite is	big	opposite	small
+antonym	3	Of big, the opposite is	big	opposite	small
+antonym	0	The opposite of clean is	clean	opposite	dirty
+antonym	1	The exact opposite of clean is	clean	opposite	dirty
+antonym	2	clean — the opposite is	clean	opposite	dirty
+antonym	3	Of clean, the opposite is	clean	opposite	dirty
+antonym	0	The opposite of empty is	empty	opposite	full
+antonym	1	The exact opposite of empty is	empty	opposite	full
+antonym	2	empty — the opposite is	empty	opposite	full
+antonym	3	Of empty, the opposite is	empty	opposite	full
+antonym	0	The opposite of young is	young	opposite	old
+antonym	1	The exact opposite of young is	young	opposite	old
+antonym	2	young — the opposite is	young	opposite	old
+antonym	3	Of young, the opposite is	young	opposite	old
+antonym	0	The opposite of strong is	strong	opposite	weak
+antonym	1	The exact opposite of strong is	strong	opposite	weak
+antonym	2	strong — the opposite is	strong	opposite	weak
+antonym	3	Of strong, the opposite is	strong	opposite	weak
+hypernym	0	A dog is a kind of	dog	kind	animal
+hypernym	1	A dog is a certain kind of	dog	kind	animal
+hypernym	2	A dog is a particular kind of	dog	kind	animal
+hypernym	3	A dog is one kind of	dog	kind	animal
+hypernym	0	A car is a kind of	car	kind	vehicle
+hypernym	1	A car is a certain kind of	car	kind	vehicle
+hypernym	2	A car is a particular kind of	car	kind	vehicle
+hypernym	3	A car is one kind of	car	kind	vehicle
+hypernym	0	A hammer is a kind of	hammer	kind	tool
+hypernym	1	A hammer is a certain kind of	hammer	kind	tool
+hypernym	2	A hammer is a particular kind of	hammer	kind	tool
+hypernym	3	A hammer is one kind of	hammer	kind	tool
+hypernym	0	A chair is a kind of	chair	kind	furniture
+hypernym	1	A chair is a certain kind of	chair	kind	furniture
+hypernym	2	A chair is a particular kind of	chair	kind	furniture
+hypernym	3	A chair is one kind of	chair	kind	furniture
+hypernym	0	A sparrow is a kind of	sparrow	kind	bird
+hypernym	1	A sparrow is a certain kind of	sparrow	kind	bird
+hypernym	2	A sparrow is a particular kind of	sparrow	kind	bird
+hypernym	3	A sparrow is one kind of	sparrow	kind	bird
+hypernym	0	A salmon is a kind of	salmon	kind	fish
+hypernym	1	A salmon is a certain kind of	salmon	kind	fish
+hypernym	2	A salmon is a particular kind of	salmon	kind	fish
+hypernym	3	A salmon is one kind of	salmon	kind	fish
+hypernym	0	A rose is a kind of	rose	kind	flower
+hypernym	1	A rose is a certain kind of	rose	kind	flower
+hypernym	2	A rose is a particular kind of	rose	kind	flower
+hypernym	3	A rose is one kind of	rose	kind	flower
+hypernym	0	A oak is a kind of	oak	kind	tree
+hypernym	1	A oak is a certain kind of	oak	kind	tree
+hypernym	2	A oak is a particular kind of	oak	kind	tree
+hypernym	3	A oak is one kind of	oak	kind	tree
+hypernym	0	A apple is a kind of	apple	kind	fruit
+hypernym	1	A apple is a certain kind of	apple	kind	fruit
+hypernym	2	A apple is a particular kind of	apple	kind	fruit
+hypernym	3	A apple is one kind of	apple	kind	fruit
+analogy	0	hot is to cold as big is to	hot,cold,big	as	small
+analogy	1	hot is to cold just as big is to	hot,cold,big	as	small
+analogy	0	hot is to cold as fast is to	hot,cold,fast	as	slow
+analogy	1	hot is to cold just as fast is to	hot,cold,fast	as	slow
+analogy	0	dog is to animal as car is to	dog,animal,car	as	vehicle
+analogy	1	dog is to animal just as car is to	dog,animal,car	as	vehicle
+analogy	0	cold is to hot as small is to	cold,hot,small	as	big
+analogy	1	cold is to hot just as small is to	cold,hot,small	as	big

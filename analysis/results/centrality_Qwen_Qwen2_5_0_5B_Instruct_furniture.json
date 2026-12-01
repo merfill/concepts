@@ -1,0 +1,412 @@
+{
+  "category": "furniture",
+  "descriptor": "piece of furniture",
+  "frames": [
+    "Name one piece of furniture: a",
+    "One example of a piece of furniture is a",
+    "A common piece of furniture is a",
+    "A piece of furniture, such as a"
+  ],
+  "scan": {
+    "Name one piece of furniture: a": {
+      "purity": 0.5702068050282006,
+      "n_members": 10
+    },
+    "One example of a piece of furniture is a": {
+      "purity": 0.600594347194204,
+      "n_members": 13
+    },
+    "A common piece of furniture is a": {
+      "purity": 0.4897397707997187,
+      "n_members": 13
+    },
+    "A piece of furniture, such as a": {
+      "purity": 0.5836222028172493,
+      "n_members": 18
+    }
+  },
+  "chosen_frame": "A piece of furniture, such as a",
+  "purity": {
+    "window_mass": 0.8649673461914062,
+    "member_mass": 0.5048141479492188,
+    "function_mass": 0.0,
+    "other_mass": 0.3601531982421875,
+    "purity": 0.5836222028172493,
+    "members": [
+      {
+        "token": "table",
+        "lemma": "table",
+        "p": 0.1513671875
+      },
+      {
+        "token": "sofa",
+        "lemma": "sofa",
+        "p": 0.11767578125
+      },
+      {
+        "token": "bed",
+        "lemma": "bed",
+        "p": 0.05908203125
+      },
+      {
+        "token": "chair",
+        "lemma": "chair",
+        "p": 0.05224609375
+      },
+      {
+        "token": "desk",
+        "lemma": "desk",
+        "p": 0.046142578125
+      },
+      {
+        "token": "stool",
+        "lemma": "stool",
+        "p": 0.024658203125
+      },
+      {
+        "token": "couch",
+        "lemma": "couch",
+        "p": 0.01495361328125
+      },
+      {
+        "token": "dresser",
+        "lemma": "dresser",
+        "p": 0.00750732421875
+      },
+      {
+        "token": "wardrobe",
+        "lemma": "wardrobe",
+        "p": 0.006622314453125
+      },
+      {
+        "token": "lamp",
+        "lemma": "lamp",
+        "p": 0.004852294921875
+      },
+      {
+        "token": "chest",
+        "lemma": "chest",
+        "p": 0.0037841796875
+      },
+      {
+        "token": "bench",
+        "lemma": "bench",
+        "p": 0.0035552978515625
+      },
+      {
+        "token": "cabinet",
+        "lemma": "cabinet",
+        "p": 0.0031280517578125
+      },
+      {
+        "token": "console",
+        "lemma": "console",
+        "p": 0.0027618408203125
+      },
+      {
+        "token": "shelf",
+        "lemma": "shelf",
+        "p": 0.0021514892578125
+      },
+      {
+        "token": "lounge",
+        "lemma": "lounge",
+        "p": 0.0017852783203125
+      },
+      {
+        "token": "box",
+        "lemma": "box",
+        "p": 0.0013885498046875
+      },
+      {
+        "token": "board",
+        "lemma": "board",
+        "p": 0.00115203857421875
+      }
+    ],
+    "other": [
+      {
+        "token": "dining",
+        "p": 0.1708984375
+      },
+      {
+        "token": "coffee",
+        "p": 0.05224609375
+      },
+      {
+        "token": "book",
+        "p": 0.03173828125
+      },
+      {
+        "token": "rocking",
+        "p": 0.024658203125
+      },
+      {
+        "token": "bedside",
+        "p": 0.00799560546875
+      },
+      {
+        "token": "side",
+        "p": 0.0062255859375
+      },
+      {
+        "token": "piece",
+        "p": 0.005859375
+      },
+      {
+        "token": "piano",
+        "p": 0.005859375
+      },
+      {
+        "token": "set",
+        "p": 0.004852294921875
+      },
+      {
+        "token": "sewing",
+        "p": 0.004547119140625
+      },
+      {
+        "token": "folding",
+        "p": 0.0035552978515625
+      },
+      {
+        "token": "round",
+        "p": 0.0033416748046875
+      },
+      {
+        "token": "small",
+        "p": 0.0033416748046875
+      },
+      {
+        "token": "wooden",
+        "p": 0.0031280517578125
+      },
+      {
+        "token": "frame",
+        "p": 0.0031280517578125
+      },
+      {
+        "token": "work",
+        "p": 0.0027618408203125
+      },
+      {
+        "token": "rectangular",
+        "p": 0.002593994140625
+      },
+      {
+        "token": "TV",
+        "p": 0.00244140625
+      },
+      {
+        "token": "writing",
+        "p": 0.00244140625
+      },
+      {
+        "token": "single",
+        "p": 0.00244140625
+      },
+      {
+        "token": "living",
+        "p": 0.0020294189453125
+      },
+      {
+        "token": "corner",
+        "p": 0.00157928466796875
+      },
+      {
+        "token": "tabletop",
+        "p": 0.0014801025390625
+      },
+      {
+        "token": "kitchen",
+        "p": 0.0014801025390625
+      },
+      {
+        "token": "sturdy",
+        "p": 0.00130462646484375
+      },
+      {
+        "token": "computer",
+        "p": 0.00130462646484375
+      },
+      {
+        "token": "ch",
+        "p": 0.00122833251953125
+      },
+      {
+        "token": "desktop",
+        "p": 0.00115203857421875
+      },
+      {
+        "token": "flat",
+        "p": 0.00115203857421875
+      },
+      {
+        "token": "wall",
+        "p": 0.00115203857421875
+      },
+      {
+        "token": "pair",
+        "p": 0.00115203857421875
+      },
+      {
+        "token": "television",
+        "p": 0.0010833740234375
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.5807504203971758,
+      "p": 0.007252813276669789
+    },
+    "spearman": {
+      "rho": 0.7624060150375939,
+      "p": 9.311509889394969e-05
+    },
+    "partial_pearson": 0.4956707818132956,
+    "per_word": [
+      {
+        "word": "lectern",
+        "human": 0.082108,
+        "q": 4.795334579023463e-05,
+        "n_tokens": 2,
+        "zipf": 2.44
+      },
+      {
+        "word": "hammock",
+        "human": 0.178977,
+        "q": 1.4401281541928044e-05,
+        "n_tokens": 2,
+        "zipf": 3.14
+      },
+      {
+        "word": "closet",
+        "human": 0.201637,
+        "q": 9.61116520613947e-05,
+        "n_tokens": 1,
+        "zipf": 4.13
+      },
+      {
+        "word": "air mattress",
+        "human": 0.248377,
+        "q": 2.510999155743982e-08,
+        "n_tokens": 2,
+        "zipf": 3.66
+      },
+      {
+        "word": "rack",
+        "human": 0.251623,
+        "q": 0.00043074254057568753,
+        "n_tokens": 1,
+        "zipf": 3.9
+      },
+      {
+        "word": "bassinet",
+        "human": 0.25789,
+        "q": 2.014609670997261e-05,
+        "n_tokens": 2,
+        "zipf": 2.27
+      },
+      {
+        "word": "filing cabinet",
+        "human": 0.265957,
+        "q": 0.0002274291321806188,
+        "n_tokens": 2,
+        "zipf": 3.92
+      },
+      {
+        "word": "highchair",
+        "human": 0.332641,
+        "q": 2.668924186924946e-05,
+        "n_tokens": 2,
+        "zipf": 1.75
+      },
+      {
+        "word": "chest",
+        "human": 0.414418,
+        "q": 0.0038391664740261636,
+        "n_tokens": 1,
+        "zipf": 4.52
+      },
+      {
+        "word": "bunkbed",
+        "human": 0.450622,
+        "q": 1.9750538246287656e-07,
+        "n_tokens": 2,
+        "zipf": 1.22
+      },
+      {
+        "word": "ottoman",
+        "human": 0.45515,
+        "q": 0.000656884121853637,
+        "n_tokens": 2,
+        "zipf": 3.62
+      },
+      {
+        "word": "shelf",
+        "human": 0.466615,
+        "q": 0.002187491118182885,
+        "n_tokens": 1,
+        "zipf": 4.02
+      },
+      {
+        "word": "cabinet",
+        "human": 0.47335,
+        "q": 0.003182780796509667,
+        "n_tokens": 1,
+        "zipf": 4.49
+      },
+      {
+        "word": "mattress",
+        "human": 0.53125,
+        "q": 0.0005195746821548384,
+        "n_tokens": 1,
+        "zipf": 3.67
+      },
+      {
+        "word": "sofa bed",
+        "human": 0.583929,
+        "q": 0.0013904539533680367,
+        "n_tokens": 2,
+        "zipf": 3.79
+      },
+      {
+        "word": "dresser",
+        "human": 0.665653,
+        "q": 0.007635094218859962,
+        "n_tokens": 1,
+        "zipf": 3.36
+      },
+      {
+        "word": "desk",
+        "human": 0.677326,
+        "q": 0.04604551109353302,
+        "n_tokens": 1,
+        "zipf": 4.43
+      },
+      {
+        "word": "recliner",
+        "human": 0.706307,
+        "q": 0.0003831103462370196,
+        "n_tokens": 2,
+        "zipf": 2.57
+      },
+      {
+        "word": "bed",
+        "human": 0.764881,
+        "q": 0.059123606568473756,
+        "n_tokens": 1,
+        "zipf": 5.07
+      },
+      {
+        "word": "couch",
+        "human": 0.796943,
+        "q": 0.015184197956837946,
+        "n_tokens": 1,
+        "zipf": 4.17
+      }
+    ]
+  },
+  "membership": {}
+}

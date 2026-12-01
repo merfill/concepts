@@ -1,0 +1,277 @@
+{
+  "model": "gpt2-medium",
+  "family": "gpt2",
+  "n_cases": 17,
+  "n_solved": 16,
+  "summary": {
+    "gpt2_ant_L14H8": {
+      "relation": "antonym",
+      "heads": [
+        [
+          14,
+          8
+        ]
+      ],
+      "n": 8,
+      "mean_delta_logit": 0.7384212017059326,
+      "ci": [
+        -0.48430591225624087,
+        1.8690774559974648
+      ],
+      "p_emp": 0.22772277227722773,
+      "pct_vs_random": 0.78,
+      "mean_delta_rank": 0.0,
+      "top1_flip_rate": 0.0,
+      "bh_significant": false
+    },
+    "gpt2_ant_L13H2": {
+      "relation": "antonym",
+      "heads": [
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 8,
+      "mean_delta_logit": -0.0726170539855957,
+      "ci": [
+        -2.6998245477676392,
+        3.0411763191223145
+      ],
+      "p_emp": 0.8316831683168316,
+      "pct_vs_random": 0.17,
+      "mean_delta_rank": 0.25,
+      "top1_flip_rate": 0.125,
+      "bh_significant": false
+    },
+    "gpt2_ant_L19H1": {
+      "relation": "antonym",
+      "heads": [
+        [
+          19,
+          1
+        ]
+      ],
+      "n": 8,
+      "mean_delta_logit": -1.5668046474456787,
+      "ci": [
+        -5.26495760679245,
+        1.537123358249663
+      ],
+      "p_emp": 0.09900990099009901,
+      "pct_vs_random": 0.91,
+      "mean_delta_rank": 0.0,
+      "top1_flip_rate": 0.0,
+      "bh_significant": false
+    },
+    "gpt2_ant_set": {
+      "relation": "antonym",
+      "heads": [
+        [
+          14,
+          8
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 8,
+      "mean_delta_logit": 0.7484610080718994,
+      "ci": [
+        -2.5668150067329405,
+        4.687310695648193
+      ],
+      "p_emp": 0.21782178217821782,
+      "pct_vs_random": 0.79,
+      "mean_delta_rank": 0.25,
+      "top1_flip_rate": 0.125,
+      "bh_significant": false
+    },
+    "gpt2_hyp_writer_L15H7": {
+      "relation": "hypernym",
+      "heads": [
+        [
+          15,
+          7
+        ]
+      ],
+      "n": 8,
+      "mean_delta_logit": -1.8012232780456543,
+      "ci": [
+        -2.760140085220337,
+        -0.8632214903831485
+      ],
+      "p_emp": 0.04950495049504951,
+      "pct_vs_random": 0.96,
+      "mean_delta_rank": 0.0,
+      "top1_flip_rate": 0.0,
+      "bh_significant": false
+    },
+    "gpt2_hyp_writer_L19H15": {
+      "relation": "hypernym",
+      "heads": [
+        [
+          19,
+          15
+        ]
+      ],
+      "n": 8,
+      "mean_delta_logit": -0.6845793724060059,
+      "ci": [
+        -1.2842020034790038,
+        -0.17782347202301074
+      ],
+      "p_emp": 0.16831683168316833,
+      "pct_vs_random": 0.84,
+      "mean_delta_rank": 0.0,
+      "top1_flip_rate": 0.0,
+      "bh_significant": false
+    },
+    "gpt2_hyp_reader_L12H14": {
+      "relation": "hypernym",
+      "heads": [
+        [
+          12,
+          14
+        ]
+      ],
+      "n": 8,
+      "mean_delta_logit": -0.13870668411254883,
+      "ci": [
+        -0.9226876735687256,
+        0.6231690049171434
+      ],
+      "p_emp": 0.6633663366336634,
+      "pct_vs_random": 0.34,
+      "mean_delta_rank": 0.0,
+      "top1_flip_rate": 0.0,
+      "bh_significant": false
+    },
+    "gpt2_hyp_reader_L15H8": {
+      "relation": "hypernym",
+      "heads": [
+        [
+          15,
+          8
+        ]
+      ],
+      "n": 8,
+      "mean_delta_logit": 0.21758651733398438,
+      "ci": [
+        -0.13680922985076904,
+        0.5719787478446959
+      ],
+      "p_emp": 0.5247524752475248,
+      "pct_vs_random": 0.48,
+      "mean_delta_rank": 0.0,
+      "top1_flip_rate": 0.0,
+      "bh_significant": false
+    }
+  },
+  "dissociation": {
+    "gpt2_ant_L14H8": {
+      "own": 0.7384212017059326,
+      "own_n": 8,
+      "other": -0.5617518424987793,
+      "other_n": 8
+    },
+    "gpt2_ant_L13H2": {
+      "own": -0.0726170539855957,
+      "own_n": 8,
+      "other": 0.02316141128540039,
+      "other_n": 8
+    },
+    "gpt2_ant_L19H1": {
+      "own": -1.5668046474456787,
+      "own_n": 8,
+      "other": -0.026106834411621094,
+      "other_n": 8
+    },
+    "gpt2_ant_set": {
+      "own": 0.7484610080718994,
+      "own_n": 8,
+      "other": -0.5326004028320312,
+      "other_n": 8
+    },
+    "gpt2_hyp_writer_L15H7": {
+      "own": -1.8012232780456543,
+      "own_n": 8,
+      "other": 0.20516562461853027,
+      "other_n": 8
+    },
+    "gpt2_hyp_writer_L19H15": {
+      "own": -0.6845793724060059,
+      "own_n": 8,
+      "other": -0.0235288143157959,
+      "other_n": 8
+    },
+    "gpt2_hyp_reader_L12H14": {
+      "own": -0.13870668411254883,
+      "own_n": 8,
+      "other": 0.6592955589294434,
+      "other_n": 8
+    },
+    "gpt2_hyp_reader_L15H8": {
+      "own": 0.21758651733398438,
+      "own_n": 8,
+      "other": -0.009522438049316406,
+      "other_n": 8
+    }
+  },
+  "precheck": {
+    "(14, 8)": {
+      "cue_to_target": 3.7173226328266744,
+      "cue_to_cue": 4.195298245094923,
+      "copy_of_cue": true
+    },
+    "(15, 8)": {
+      "cue_to_target": -1.603574780342971,
+      "cue_to_cue": -3.774217961908919,
+      "copy_of_cue": true
+    },
+    "(19, 1)": {
+      "cue_to_target": -4.7434241015120895,
+      "cue_to_cue": -14.521334179913174,
+      "copy_of_cue": true
+    },
+    "(15, 7)": {
+      "cue_to_target": 6.133268679208006,
+      "cue_to_cue": 6.380692588262477,
+      "copy_of_cue": true
+    },
+    "(13, 2)": {
+      "cue_to_target": 4.035976620677184,
+      "cue_to_cue": -1.048317671069527,
+      "copy_of_cue": false
+    },
+    "(19, 15)": {
+      "cue_to_target": 5.031539485408102,
+      "cue_to_cue": 5.808819539998338,
+      "copy_of_cue": true
+    },
+    "(12, 14)": {
+      "cue_to_target": 0.33019714061881794,
+      "cue_to_cue": 0.17414589388545845,
+      "copy_of_cue": false
+    }
+  },
+  "a2_reader_writer": {
+    "writer": [
+      15,
+      7
+    ],
+    "readers": [
+      [
+        12,
+        14
+      ],
+      [
+        15,
+        8
+      ]
+    ],
+    "ov_baseline": 6.256261257263257,
+    "ov_after_reader_ablation": 6.0728375014362594
+  }
+}

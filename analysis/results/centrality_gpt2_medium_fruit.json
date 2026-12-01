@@ -1,0 +1,412 @@
+{
+  "category": "fruit",
+  "descriptor": "fruit",
+  "frames": [
+    "Name one fruit: a",
+    "One example of a fruit is a",
+    "A common fruit is a",
+    "A fruit, such as a"
+  ],
+  "scan": {
+    "Name one fruit: a": {
+      "purity": 0.5002614445630917,
+      "n_members": 14
+    },
+    "One example of a fruit is a": {
+      "purity": 0.5907964687849173,
+      "n_members": 17
+    },
+    "A common fruit is a": {
+      "purity": 0.27520443508583764,
+      "n_members": 13
+    },
+    "A fruit, such as a": {
+      "purity": 0.8013201037431266,
+      "n_members": 18
+    }
+  },
+  "chosen_frame": "A fruit, such as a",
+  "purity": {
+    "window_mass": 0.8098919102922082,
+    "member_mass": 0.6489826695760712,
+    "function_mass": 0.0,
+    "other_mass": 0.160909240716137,
+    "purity": 0.8013201037431266,
+    "members": [
+      {
+        "token": "banana",
+        "lemma": "banana",
+        "p": 0.15480943024158478
+      },
+      {
+        "token": "mango",
+        "lemma": "mango",
+        "p": 0.07084880769252777
+      },
+      {
+        "token": "grape",
+        "lemma": "grape",
+        "p": 0.06159021332859993
+      },
+      {
+        "token": "peach",
+        "lemma": "peach",
+        "p": 0.06052488088607788
+      },
+      {
+        "token": "pear",
+        "lemma": "pear",
+        "p": 0.04978831112384796
+      },
+      {
+        "token": "cherry",
+        "lemma": "cherry",
+        "p": 0.0491354763507843
+      },
+      {
+        "token": "strawberry",
+        "lemma": "strawberry",
+        "p": 0.04752573370933533
+      },
+      {
+        "token": "fruit",
+        "lemma": "fruit",
+        "p": 0.042614471167325974
+      },
+      {
+        "token": "pineapple",
+        "lemma": "pineapple",
+        "p": 0.03507992997765541
+      },
+      {
+        "token": "plum",
+        "lemma": "plum",
+        "p": 0.028448501601815224
+      },
+      {
+        "token": "lemon",
+        "lemma": "lemon",
+        "p": 0.01038037147372961
+      },
+      {
+        "token": "apple",
+        "lemma": "apple",
+        "p": 0.009638143703341484
+      },
+      {
+        "token": "fig",
+        "lemma": "fig",
+        "p": 0.00963505543768406
+      },
+      {
+        "token": "raspberry",
+        "lemma": "raspberry",
+        "p": 0.007145866751670837
+      },
+      {
+        "token": "citrus",
+        "lemma": "citrus",
+        "p": 0.005381200462579727
+      },
+      {
+        "token": "orange",
+        "lemma": "orange",
+        "p": 0.0027660555206239223
+      },
+      {
+        "token": "nut",
+        "lemma": "nut",
+        "p": 0.0018460375722497702
+      },
+      {
+        "token": "lime",
+        "lemma": "lime",
+        "p": 0.0018241825746372342
+      }
+    ],
+    "other": [
+      {
+        "token": "mel",
+        "p": 0.023164669051766396
+      },
+      {
+        "token": "tomato",
+        "p": 0.018008895218372345
+      },
+      {
+        "token": "ripe",
+        "p": 0.012195286341011524
+      },
+      {
+        "token": "cuc",
+        "p": 0.011662065051496029
+      },
+      {
+        "token": "blue",
+        "p": 0.0063162208534777164
+      },
+      {
+        "token": "tree",
+        "p": 0.006246302742511034
+      },
+      {
+        "token": "pe",
+        "p": 0.0061780549585819244
+      },
+      {
+        "token": "carrot",
+        "p": 0.005646897479891777
+      },
+      {
+        "token": "red",
+        "p": 0.005634030792862177
+      },
+      {
+        "token": "sweet",
+        "p": 0.005400118883699179
+      },
+      {
+        "token": "cant",
+        "p": 0.00536701362580061
+      },
+      {
+        "token": "juicy",
+        "p": 0.00515334028750658
+      },
+      {
+        "token": "p",
+        "p": 0.005151375196874142
+      },
+      {
+        "token": "mang",
+        "p": 0.004322398919612169
+      },
+      {
+        "token": "pumpkin",
+        "p": 0.0037090093828737736
+      },
+      {
+        "token": "squash",
+        "p": 0.00328928604722023
+      },
+      {
+        "token": "pl",
+        "p": 0.00304752797819674
+      },
+      {
+        "token": "green",
+        "p": 0.0027654857840389013
+      },
+      {
+        "token": "black",
+        "p": 0.002688572509214282
+      },
+      {
+        "token": "k",
+        "p": 0.0026744764763861895
+      },
+      {
+        "token": "cher",
+        "p": 0.002363028237596154
+      },
+      {
+        "token": "potato",
+        "p": 0.0022051907144486904
+      },
+      {
+        "token": "b",
+        "p": 0.0021007428877055645
+      },
+      {
+        "token": "cran",
+        "p": 0.001996514620259404
+      },
+      {
+        "token": "small",
+        "p": 0.001921069691888988
+      },
+      {
+        "token": "z",
+        "p": 0.0019096131436526775
+      },
+      {
+        "token": "piece",
+        "p": 0.0017633299576118588
+      },
+      {
+        "token": "pine",
+        "p": 0.001633727690204978
+      },
+      {
+        "token": "n",
+        "p": 0.0016260056290775537
+      },
+      {
+        "token": "rose",
+        "p": 0.0016254723304882646
+      },
+      {
+        "token": "r",
+        "p": 0.0015816519735381007
+      },
+      {
+        "token": "large",
+        "p": 0.0015618662582710385
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.5514497066435677,
+      "p": 0.01172111699514779
+    },
+    "spearman": {
+      "rho": 0.78796992481203,
+      "p": 3.699406473493859e-05
+    },
+    "partial_pearson": 0.43894876706139696,
+    "per_word": [
+      {
+        "word": "mulberry",
+        "human": 0.071429,
+        "q": 0.00021816824135855245,
+        "n_tokens": 2,
+        "zipf": 3.15
+      },
+      {
+        "word": "prune",
+        "human": 0.145,
+        "q": 0.001326177610141009,
+        "n_tokens": 2,
+        "zipf": 2.96
+      },
+      {
+        "word": "star fruit",
+        "human": 0.145833,
+        "q": 5.210495196115771e-05,
+        "n_tokens": 2,
+        "zipf": 4.48
+      },
+      {
+        "word": "raisin",
+        "human": 0.207298,
+        "q": 0.001422742496883895,
+        "n_tokens": 2,
+        "zipf": 3.01
+      },
+      {
+        "word": "pomegranate",
+        "human": 0.280556,
+        "q": 0.004226925878105158,
+        "n_tokens": 4,
+        "zipf": 2.93
+      },
+      {
+        "word": "papaya",
+        "human": 0.281359,
+        "q": 0.0007646957061675667,
+        "n_tokens": 2,
+        "zipf": 2.87
+      },
+      {
+        "word": "kiwi",
+        "human": 0.350583,
+        "q": 0.0023108443995525784,
+        "n_tokens": 3,
+        "zipf": 3.33
+      },
+      {
+        "word": "plum",
+        "human": 0.391865,
+        "q": 0.02844849675662501,
+        "n_tokens": 1,
+        "zipf": 3.55
+      },
+      {
+        "word": "cantaloupe",
+        "human": 0.413889,
+        "q": 0.005043766586998599,
+        "n_tokens": 4,
+        "zipf": 2.53
+      },
+      {
+        "word": "lemon",
+        "human": 0.448708,
+        "q": 0.010380370909158262,
+        "n_tokens": 1,
+        "zipf": 4.1
+      },
+      {
+        "word": "berry",
+        "human": 0.460792,
+        "q": 0.0020258237594528946,
+        "n_tokens": 2,
+        "zipf": 3.97
+      },
+      {
+        "word": "pear",
+        "human": 0.479349,
+        "q": 0.04978830288002725,
+        "n_tokens": 1,
+        "zipf": 3.47
+      },
+      {
+        "word": "raspberry",
+        "human": 0.530021,
+        "q": 0.00714586624384088,
+        "n_tokens": 1,
+        "zipf": 3.5
+      },
+      {
+        "word": "mango",
+        "human": 0.531374,
+        "q": 0.07084879929493376,
+        "n_tokens": 1,
+        "zipf": 3.56
+      },
+      {
+        "word": "pineapple",
+        "human": 0.592105,
+        "q": 0.03507992440263454,
+        "n_tokens": 1,
+        "zipf": 3.58
+      },
+      {
+        "word": "peach",
+        "human": 0.592593,
+        "q": 0.06052487439366218,
+        "n_tokens": 1,
+        "zipf": 3.77
+      },
+      {
+        "word": "blueberry",
+        "human": 0.606293,
+        "q": 0.006052544132869932,
+        "n_tokens": 2,
+        "zipf": 3.3
+      },
+      {
+        "word": "banana",
+        "human": 0.734929,
+        "q": 0.15480942844607118,
+        "n_tokens": 1,
+        "zipf": 4.0
+      },
+      {
+        "word": "strawberry",
+        "human": 0.737698,
+        "q": 0.047525731751735446,
+        "n_tokens": 1,
+        "zipf": 3.72
+      },
+      {
+        "word": "apple",
+        "human": 0.836111,
+        "q": 0.009638142253292747,
+        "n_tokens": 1,
+        "zipf": 4.76
+      }
+    ]
+  },
+  "membership": {}
+}

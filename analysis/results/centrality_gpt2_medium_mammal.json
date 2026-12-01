@@ -1,0 +1,412 @@
+{
+  "category": "mammal",
+  "descriptor": "mammal",
+  "frames": [
+    "A mammal, such as a",
+    "Name one mammal: a"
+  ],
+  "scan": {
+    "A mammal, such as a": {
+      "purity": 0.7632418263977596,
+      "n_members": 28
+    },
+    "Name one mammal: a": {
+      "purity": 0.5544472789644859,
+      "n_members": 22
+    }
+  },
+  "chosen_frame": "A mammal, such as a",
+  "purity": {
+    "window_mass": 0.6486994561273605,
+    "member_mass": 0.49511455767787993,
+    "function_mass": 0.0,
+    "other_mass": 0.15358489844948053,
+    "purity": 0.7632418263977596,
+    "members": [
+      {
+        "token": "dog",
+        "lemma": "dog",
+        "p": 0.07347314059734344
+      },
+      {
+        "token": "mouse",
+        "lemma": "mouse",
+        "p": 0.036393214017152786
+      },
+      {
+        "token": "cat",
+        "lemma": "cat",
+        "p": 0.03585797920823097
+      },
+      {
+        "token": "horse",
+        "lemma": "horse",
+        "p": 0.030553478747606277
+      },
+      {
+        "token": "bear",
+        "lemma": "bear",
+        "p": 0.029204420745372772
+      },
+      {
+        "token": "rat",
+        "lemma": "rat",
+        "p": 0.027477536350488663
+      },
+      {
+        "token": "human",
+        "lemma": "human",
+        "p": 0.025202689692378044
+      },
+      {
+        "token": "deer",
+        "lemma": "deer",
+        "p": 0.02305382676422596
+      },
+      {
+        "token": "rabbit",
+        "lemma": "rabbit",
+        "p": 0.021256497129797935
+      },
+      {
+        "token": "bat",
+        "lemma": "bat",
+        "p": 0.019187243655323982
+      },
+      {
+        "token": "mammal",
+        "lemma": "mammal",
+        "p": 0.017870428040623665
+      },
+      {
+        "token": "wolf",
+        "lemma": "wolf",
+        "p": 0.017243610695004463
+      },
+      {
+        "token": "squirrel",
+        "lemma": "squirrel",
+        "p": 0.01643790863454342
+      },
+      {
+        "token": "dolphin",
+        "lemma": "dolphin",
+        "p": 0.01569150574505329
+      },
+      {
+        "token": "lion",
+        "lemma": "lion",
+        "p": 0.01458230335265398
+      },
+      {
+        "token": "cow",
+        "lemma": "cow",
+        "p": 0.012466341257095337
+      },
+      {
+        "token": "whale",
+        "lemma": "whale",
+        "p": 0.011094477958977222
+      },
+      {
+        "token": "monkey",
+        "lemma": "monkey",
+        "p": 0.009384349919855595
+      },
+      {
+        "token": "tiger",
+        "lemma": "tiger",
+        "p": 0.0076246499083936214
+      },
+      {
+        "token": "fox",
+        "lemma": "fox",
+        "p": 0.007455757819116116
+      },
+      {
+        "token": "gorilla",
+        "lemma": "gorilla",
+        "p": 0.0069040292873978615
+      },
+      {
+        "token": "rodent",
+        "lemma": "rodent",
+        "p": 0.006467106752097607
+      },
+      {
+        "token": "pig",
+        "lemma": "pig",
+        "p": 0.005933781154453754
+      },
+      {
+        "token": "sheep",
+        "lemma": "sheep",
+        "p": 0.0056320670992136
+      },
+      {
+        "token": "goat",
+        "lemma": "goat",
+        "p": 0.005623265635222197
+      },
+      {
+        "token": "camel",
+        "lemma": "camel",
+        "p": 0.005276487208902836
+      },
+      {
+        "token": "seal",
+        "lemma": "seal",
+        "p": 0.004399933386594057
+      },
+      {
+        "token": "bull",
+        "lemma": "bull",
+        "p": 0.0033665269147604704
+      }
+    ],
+    "other": [
+      {
+        "token": "bird",
+        "p": 0.020673517137765884
+      },
+      {
+        "token": "snake",
+        "p": 0.014860840514302254
+      },
+      {
+        "token": "fish",
+        "p": 0.012596557848155499
+      },
+      {
+        "token": "gir",
+        "p": 0.009256708435714245
+      },
+      {
+        "token": "chimpan",
+        "p": 0.008950851857662201
+      },
+      {
+        "token": "rac",
+        "p": 0.008555440232157707
+      },
+      {
+        "token": "frog",
+        "p": 0.008199237287044525
+      },
+      {
+        "token": "rh",
+        "p": 0.0073655229061841965
+      },
+      {
+        "token": "chicken",
+        "p": 0.00718853622674942
+      },
+      {
+        "token": "duck",
+        "p": 0.006213143467903137
+      },
+      {
+        "token": "shark",
+        "p": 0.006106466054916382
+      },
+      {
+        "token": "por",
+        "p": 0.00489102303981781
+      },
+      {
+        "token": "spider",
+        "p": 0.004704511724412441
+      },
+      {
+        "token": "crocod",
+        "p": 0.004486029502004385
+      },
+      {
+        "token": "p",
+        "p": 0.004106104373931885
+      },
+      {
+        "token": "bee",
+        "p": 0.004073093645274639
+      },
+      {
+        "token": "par",
+        "p": 0.003915830980986357
+      },
+      {
+        "token": "turtle",
+        "p": 0.0037845680490136147
+      },
+      {
+        "token": "wild",
+        "p": 0.0035143885761499405
+      },
+      {
+        "token": "tort",
+        "p": 0.003433265956118703
+      },
+      {
+        "token": "ham",
+        "p": 0.0033553980756551027
+      },
+      {
+        "token": "dragon",
+        "p": 0.0033538625575602055
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.67633708356769,
+      "p": 0.0010598003448352175
+    },
+    "spearman": {
+      "rho": 0.8481203007518796,
+      "p": 2.321430364439041e-06
+    },
+    "partial_pearson": 0.17797113164974798,
+    "per_word": [
+      {
+        "word": "aardvark",
+        "human": 0.053571,
+        "q": 9.10390934482899e-06,
+        "n_tokens": 4,
+        "zipf": 2.39
+      },
+      {
+        "word": "platypus",
+        "human": 0.142045,
+        "q": 0.0009698362410092152,
+        "n_tokens": 3,
+        "zipf": 2.69
+      },
+      {
+        "word": "mole",
+        "human": 0.18373,
+        "q": 0.0014032812003962909,
+        "n_tokens": 1,
+        "zipf": 3.67
+      },
+      {
+        "word": "walrus",
+        "human": 0.236573,
+        "q": 0.0013740324803102324,
+        "n_tokens": 2,
+        "zipf": 2.98
+      },
+      {
+        "word": "hedgehog",
+        "human": 0.274206,
+        "q": 0.0013776319543884945,
+        "n_tokens": 2,
+        "zipf": 3.25
+      },
+      {
+        "word": "antelope",
+        "human": 0.304348,
+        "q": 0.0003052318123060359,
+        "n_tokens": 2,
+        "zipf": 3.08
+      },
+      {
+        "word": "seal",
+        "human": 0.330414,
+        "q": 0.004399934692641673,
+        "n_tokens": 1,
+        "zipf": 4.3
+      },
+      {
+        "word": "llama",
+        "human": 0.345819,
+        "q": 0.0005692121624643041,
+        "n_tokens": 2,
+        "zipf": 2.95
+      },
+      {
+        "word": "skunk",
+        "human": 0.384683,
+        "q": 0.0010367148487809323,
+        "n_tokens": 2,
+        "zipf": 3.1
+      },
+      {
+        "word": "guinea pig",
+        "human": 0.434211,
+        "q": 0.0015219492791314275,
+        "n_tokens": 3,
+        "zipf": 3.8
+      },
+      {
+        "word": "moose",
+        "human": 0.45,
+        "q": 0.0024530580311819695,
+        "n_tokens": 2,
+        "zipf": 3.61
+      },
+      {
+        "word": "whale",
+        "human": 0.486413,
+        "q": 0.011094481155675028,
+        "n_tokens": 1,
+        "zipf": 3.98
+      },
+      {
+        "word": "mouse",
+        "human": 0.513889,
+        "q": 0.0363932176346904,
+        "n_tokens": 1,
+        "zipf": 4.31
+      },
+      {
+        "word": "polar bear",
+        "human": 0.541944,
+        "q": 0.0027666308041562585,
+        "n_tokens": 2,
+        "zipf": 3.89
+      },
+      {
+        "word": "squirrel",
+        "human": 0.565051,
+        "q": 0.01643791393025485,
+        "n_tokens": 1,
+        "zipf": 3.69
+      },
+      {
+        "word": "sheep",
+        "human": 0.601916,
+        "q": 0.005632069197475704,
+        "n_tokens": 1,
+        "zipf": 4.19
+      },
+      {
+        "word": "wolf",
+        "human": 0.632143,
+        "q": 0.017243617140973694,
+        "n_tokens": 1,
+        "zipf": 4.35
+      },
+      {
+        "word": "pig",
+        "human": 0.698554,
+        "q": 0.00593378306872801,
+        "n_tokens": 1,
+        "zipf": 4.14
+      },
+      {
+        "word": "bear",
+        "human": 0.737179,
+        "q": 0.02920442306712671,
+        "n_tokens": 1,
+        "zipf": 4.71
+      },
+      {
+        "word": "dog",
+        "human": 0.839147,
+        "q": 0.07347314499128658,
+        "n_tokens": 1,
+        "zipf": 5.1
+      }
+    ]
+  },
+  "membership": {}
+}

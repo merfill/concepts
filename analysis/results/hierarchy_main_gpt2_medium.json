@@ -1,0 +1,107 @@
+{
+  "model": "gpt2-medium",
+  "arm": "triads",
+  "source": "/home/mefrill/dev/concepts/analysis/data/hierarchy_triads.tsv",
+  "gate": {
+    "g_auc_min": 0.8,
+    "g_margin_min": 0.05,
+    "e_auc_min": 0.8,
+    "templates_min": 2
+  },
+  "descent": {
+    "templates": {
+      "types_include": {
+        "prompt_example": "The types of cat include",
+        "auc": 0.8993055555555556,
+        "desc_mass": 0.466302121462986,
+        "top_is_desc": 0.59375,
+        "freq_auc": 0.47916666666666663,
+        "margin": 0.3784722222222222,
+        "nonce_auc": 0.41666666666666663,
+        "shuffle_auc": 0.4826388888888889,
+        "pass": true
+      },
+      "examples_include": {
+        "prompt_example": "Examples of things in the category cat include",
+        "auc": 0.7951388888888888,
+        "desc_mass": 0.3292263478002567,
+        "top_is_desc": 0.46875,
+        "freq_auc": 0.47916666666666663,
+        "margin": 0.27430555555555547,
+        "nonce_auc": 0.44791666666666663,
+        "shuffle_auc": 0.4652777777777778,
+        "pass": false
+      },
+      "such_as": {
+        "prompt_example": "Cat, such as",
+        "auc": 0.8194444444444444,
+        "desc_mass": 0.39874669037440874,
+        "top_is_desc": 0.59375,
+        "freq_auc": 0.47916666666666663,
+        "margin": 0.29861111111111105,
+        "nonce_auc": 0.4340277777777778,
+        "shuffle_auc": 0.53125,
+        "pass": true
+      },
+      "can_be": {
+        "prompt_example": "Cat can be a",
+        "auc": 0.7430555555555556,
+        "desc_mass": 0.2303648900391093,
+        "top_is_desc": 0.375,
+        "freq_auc": 0.47916666666666663,
+        "margin": 0.2222222222222222,
+        "nonce_auc": 0.5138888888888888,
+        "shuffle_auc": 0.5347222222222222,
+        "pass": false
+      },
+      "kinds_are": {
+        "prompt_example": "The kinds of cat are",
+        "auc": 0.7465277777777779,
+        "desc_mass": 0.2148822797510906,
+        "top_is_desc": 0.21875,
+        "freq_auc": 0.47916666666666663,
+        "margin": 0.22569444444444453,
+        "nonce_auc": 0.44097222222222227,
+        "shuffle_auc": 0.5243055555555556,
+        "pass": false
+      },
+      "category_includes": {
+        "prompt_example": "The category cat includes",
+        "auc": 0.8298611111111112,
+        "desc_mass": 0.3234853880782834,
+        "top_is_desc": 0.375,
+        "freq_auc": 0.47916666666666663,
+        "margin": 0.3090277777777778,
+        "nonce_auc": 0.4409722222222222,
+        "shuffle_auc": 0.4722222222222222,
+        "pass": true
+      }
+    }
+  },
+  "entailment": {
+    "templates": {
+      "is_a": {
+        "prompt_example": "Is a dog a animal? Answer Yes or No.\nAnswer:",
+        "auc": 0.5295138888888888,
+        "pass": false
+      },
+      "every_is_a": {
+        "prompt_example": "Is every dog a animal? Answer Yes or No.\nAnswer:",
+        "auc": 0.4244791666666667,
+        "pass": false
+      },
+      "kind_of": {
+        "prompt_example": "Is dog a kind of animal? Answer Yes or No.\nAnswer:",
+        "auc": 0.5125868055555556,
+        "pass": false
+      }
+    }
+  },
+  "summary": {
+    "g_pass": 3,
+    "e_pass": 0,
+    "verdict": "absent"
+  },
+  "data": "/home/mefrill/dev/concepts/analysis/data/hierarchy_triads.tsv",
+  "split": "main"
+}

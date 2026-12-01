@@ -105,3 +105,56 @@ def top_heads(profile, n_heads: int, topk: int = 5) -> list[dict]:
     order = np.argsort(-profile)[:topk]
     return [{"layer": int(i // n_heads), "head": int(i % n_heads),
              "value": float(profile[i])} for i in order]
+
+
+def topk_overlap(a, b, k: int = 5) -> float:
+    """Jaccard overlap of the top-``k`` indices of two profiles."""
+    a = np.asarray(a, dtype=np.float64)
+    b = np.asarray(b, dtype=np.float64)
+    ia = set(np.argsort(-a)[:k].tolist())
+    ib = set(np.argsort(-b)[:k].tolist())
+    union = ia | ib
+    return float(len(ia & ib) / len(union)) if union else float("nan")
+
+
+def interframe_agreement(profiles: dict, topk: int = 5) -> dict:
+    """Agreement of per-frame delta profiles (step 1, paraphrase frames).
+
+    ``profiles`` maps frame -> flattened ``(n_layers * n_heads,)`` vector.
+    Returns the Spearman matrix over frames, its mean/min off-diagonal, and the
+    analogous Jaccard overlap of top-``topk`` heads.
+    """
+    frames = list(profiles)
+    vecs = {f: np.asarray(profiles[f], dtype=np.float64) for f in frames}
+    n = len(frames)
+    rho = np.full((n, n), np.nan)
+    jac = np.full((n, n), np.nan)
+    rhos, jacs = [], []
+    for i in range(n):
+        rho[i, i] = 1.0
+        jac[i, i] = 1.0
+        for j in range(i + 1, n):
+            r = spearman(vecs[frames[i]], vecs[frames[j]])
+            o = topk_overlap(vecs[frames[i]], vecs[frames[j]], topk)
+            rho[i, j] = rho[j, i] = r
+            jac[i, j] = jac[j, i] = o
+            if np.isfinite(r):
+                rhos.append(r)
+            if np.isfinite(o):
+                jacs.append(o)
+    return {
+        "frames": frames,
+        "spearman": rho.tolist(),
+        "jaccard": jac.tolist(),
+        "mean_spearman": float(np.mean(rhos)) if rhos else float("nan"),
+        "min_spearman": float(np.min(rhos)) if rhos else float("nan"),
+        "mean_jaccard": float(np.mean(jacs)) if jacs else float("nan"),
+        "min_jaccard": float(np.min(jacs)) if jacs else float("nan"),
+    }
+
+
+def head_curve(profiles: dict, layer: int, head: int, n_heads: int) -> dict:
+    """Value of one ``(layer, head)`` across per-variant flattened profiles."""
+    idx = layer * n_heads + head
+    return {str(var): float(np.asarray(prof, dtype=np.float64)[idx])
+            for var, prof in profiles.items()}

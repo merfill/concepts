@@ -1,0 +1,408 @@
+{
+  "category": "musical instrument",
+  "descriptor": "instrument used to make music",
+  "frames": [
+    "Name one instrument used to make music: a",
+    "One example of an instrument used to make music is a",
+    "A common instrument used to make music is a",
+    "An instrument used to make music, such as a"
+  ],
+  "scan": {
+    "Name one instrument used to make music: a": {
+      "purity": 0.6899876395263603,
+      "n_members": 10
+    },
+    "One example of an instrument used to make music is a": {
+      "purity": 0.5066183882812901,
+      "n_members": 14
+    },
+    "A common instrument used to make music is a": {
+      "purity": 0.5044472579898468,
+      "n_members": 13
+    },
+    "An instrument used to make music, such as a": {
+      "purity": 0.7147009021323915,
+      "n_members": 14
+    }
+  },
+  "chosen_frame": "An instrument used to make music, such as a",
+  "purity": {
+    "window_mass": 0.8023913786746562,
+    "member_mass": 0.5734698422020301,
+    "function_mass": 0.0,
+    "other_mass": 0.22892153647262603,
+    "purity": 0.7147009021323915,
+    "members": [
+      {
+        "token": "guitar",
+        "lemma": "guitar",
+        "p": 0.23819993436336517
+      },
+      {
+        "token": "piano",
+        "lemma": "piano",
+        "p": 0.1642063707113266
+      },
+      {
+        "token": "drum",
+        "lemma": "drum",
+        "p": 0.05163436010479927
+      },
+      {
+        "token": "violin",
+        "lemma": "violin",
+        "p": 0.04922589287161827
+      },
+      {
+        "token": "trumpet",
+        "lemma": "trumpet",
+        "p": 0.019305836409330368
+      },
+      {
+        "token": "bass",
+        "lemma": "bass",
+        "p": 0.013162022456526756
+      },
+      {
+        "token": "sax",
+        "lemma": "sax",
+        "p": 0.01285741850733757
+      },
+      {
+        "token": "recorder",
+        "lemma": "recorder",
+        "p": 0.007896004244685173
+      },
+      {
+        "token": "string",
+        "lemma": "string",
+        "p": 0.006923156790435314
+      },
+      {
+        "token": "viol",
+        "lemma": "viol",
+        "p": 0.002930263988673687
+      },
+      {
+        "token": "bell",
+        "lemma": "bell",
+        "p": 0.001987622817978263
+      },
+      {
+        "token": "horn",
+        "lemma": "horn",
+        "p": 0.0017682196339592338
+      },
+      {
+        "token": "whistle",
+        "lemma": "whistle",
+        "p": 0.0016939541092142463
+      },
+      {
+        "token": "wind",
+        "lemma": "wind",
+        "p": 0.0016787851927801967
+      }
+    ],
+    "other": [
+      {
+        "token": "synthes",
+        "p": 0.04091101139783859
+      },
+      {
+        "token": "keyboard",
+        "p": 0.02825317345559597
+      },
+      {
+        "token": "cell",
+        "p": 0.02767058275640011
+      },
+      {
+        "token": "har",
+        "p": 0.017324795946478844
+      },
+      {
+        "token": "fl",
+        "p": 0.012120706029236317
+      },
+      {
+        "token": "tur",
+        "p": 0.00985120702534914
+      },
+      {
+        "token": "microphone",
+        "p": 0.008981335908174515
+      },
+      {
+        "token": "synth",
+        "p": 0.006247063633054495
+      },
+      {
+        "token": "musical",
+        "p": 0.0058974334970116615
+      },
+      {
+        "token": "s",
+        "p": 0.004490194842219353
+      },
+      {
+        "token": "t",
+        "p": 0.004358192905783653
+      },
+      {
+        "token": "percussion",
+        "p": 0.0035535001661628485
+      },
+      {
+        "token": "sam",
+        "p": 0.0035283220931887627
+      },
+      {
+        "token": "MIDI",
+        "p": 0.0034828553907573223
+      },
+      {
+        "token": "computer",
+        "p": 0.0034526947420090437
+      },
+      {
+        "token": "harmon",
+        "p": 0.0033590260427445173
+      },
+      {
+        "token": "tape",
+        "p": 0.003127232426777482
+      },
+      {
+        "token": "sequ",
+        "p": 0.0030740078072994947
+      },
+      {
+        "token": "record",
+        "p": 0.0030103912577033043
+      },
+      {
+        "token": "sn",
+        "p": 0.002899043494835496
+      },
+      {
+        "token": "cassette",
+        "p": 0.002496235305443406
+      },
+      {
+        "token": "ban",
+        "p": 0.0024657605681568384
+      },
+      {
+        "token": "vibr",
+        "p": 0.002443009288981557
+      },
+      {
+        "token": "laptop",
+        "p": 0.002441537333652377
+      },
+      {
+        "token": "digital",
+        "p": 0.002417386043816805
+      },
+      {
+        "token": "mel",
+        "p": 0.002404602011665702
+      },
+      {
+        "token": "vocal",
+        "p": 0.002000005217269063
+      },
+      {
+        "token": "mand",
+        "p": 0.001965335803106427
+      },
+      {
+        "token": "clar",
+        "p": 0.0019215233623981476
+      },
+      {
+        "token": "pian",
+        "p": 0.0019213769119232893
+      },
+      {
+        "token": "pedal",
+        "p": 0.0018938124412670732
+      },
+      {
+        "token": "portable",
+        "p": 0.0018708064453676343
+      },
+      {
+        "token": "hand",
+        "p": 0.0018115057609975338
+      },
+      {
+        "token": "sound",
+        "p": 0.001803699997253716
+      },
+      {
+        "token": "cy",
+        "p": 0.0017614872194826603
+      },
+      {
+        "token": "beat",
+        "p": 0.0017106819432228804
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.5560159094411683,
+      "p": 0.010906565967633753
+    },
+    "spearman": {
+      "rho": 0.7729323308270677,
+      "p": 6.458024083746021e-05
+    },
+    "partial_pearson": 0.38079374102266456,
+    "per_word": [
+      {
+        "word": "chime",
+        "human": 0.109524,
+        "q": 0.00020077430363263683,
+        "n_tokens": 2,
+        "zipf": 3.14
+      },
+      {
+        "word": "kazoo",
+        "human": 0.153486,
+        "q": 0.0004717870517590923,
+        "n_tokens": 3,
+        "zipf": 2.35
+      },
+      {
+        "word": "gong",
+        "human": 0.164286,
+        "q": 0.0006717597124957761,
+        "n_tokens": 2,
+        "zipf": 3.45
+      },
+      {
+        "word": "triangle",
+        "human": 0.202839,
+        "q": 0.00018146520329640945,
+        "n_tokens": 1,
+        "zipf": 3.93
+      },
+      {
+        "word": "bagpipe",
+        "human": 0.276342,
+        "q": 0.00011268916355702782,
+        "n_tokens": 2,
+        "zipf": 2.35
+      },
+      {
+        "word": "xylophone",
+        "human": 0.29828,
+        "q": 7.067926519193385e-05,
+        "n_tokens": 3,
+        "zipf": 2.37
+      },
+      {
+        "word": "recorder",
+        "human": 0.31646,
+        "q": 0.007896005825001481,
+        "n_tokens": 1,
+        "zipf": 3.71
+      },
+      {
+        "word": "harp",
+        "human": 0.335354,
+        "q": 0.015506931548156584,
+        "n_tokens": 2,
+        "zipf": 3.4
+      },
+      {
+        "word": "accordion",
+        "human": 0.34375,
+        "q": 0.0004504897602339232,
+        "n_tokens": 2,
+        "zipf": 3.09
+      },
+      {
+        "word": "ukulele",
+        "human": 0.37252,
+        "q": 0.0005877616747450152,
+        "n_tokens": 4,
+        "zipf": 3.01
+      },
+      {
+        "word": "tambourine",
+        "human": 0.430272,
+        "q": 0.0022189611058946917,
+        "n_tokens": 4,
+        "zipf": 2.64
+      },
+      {
+        "word": "cello",
+        "human": 0.449786,
+        "q": 0.02684044432739494,
+        "n_tokens": 2,
+        "zipf": 3.29
+      },
+      {
+        "word": "banjo",
+        "human": 0.455688,
+        "q": 0.0024492378919077767,
+        "n_tokens": 2,
+        "zipf": 3.27
+      },
+      {
+        "word": "harmonica",
+        "human": 0.505098,
+        "q": 0.0029812708572083436,
+        "n_tokens": 2,
+        "zipf": 2.97
+      },
+      {
+        "word": "clarinet",
+        "human": 0.598007,
+        "q": 0.0019169926798077248,
+        "n_tokens": 2,
+        "zipf": 3.12
+      },
+      {
+        "word": "saxophone",
+        "human": 0.635382,
+        "q": 0.012635758060351186,
+        "n_tokens": 2,
+        "zipf": 3.15
+      },
+      {
+        "word": "flute",
+        "human": 0.706712,
+        "q": 0.011935265648226502,
+        "n_tokens": 2,
+        "zipf": 3.52
+      },
+      {
+        "word": "trumpet",
+        "human": 0.742624,
+        "q": 0.01930583534264537,
+        "n_tokens": 1,
+        "zipf": 3.58
+      },
+      {
+        "word": "violin",
+        "human": 0.758408,
+        "q": 0.049225888180277934,
+        "n_tokens": 1,
+        "zipf": 3.74
+      },
+      {
+        "word": "guitar",
+        "human": 0.837256,
+        "q": 0.2381999248587925,
+        "n_tokens": 1,
+        "zipf": 4.48
+      }
+    ]
+  },
+  "membership": {}
+}

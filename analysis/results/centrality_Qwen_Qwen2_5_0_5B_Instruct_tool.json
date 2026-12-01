@@ -1,0 +1,407 @@
+{
+  "category": "tool",
+  "descriptor": "tool used for work",
+  "frames": [
+    "Name one tool used for work: a",
+    "One example of a tool used for work is a",
+    "A common tool used for work is a",
+    "A tool used for work, such as a"
+  ],
+  "scan": {
+    "Name one tool used for work: a": {
+      "purity": 0.04386123407715241,
+      "n_members": 3
+    },
+    "One example of a tool used for work is a": {
+      "purity": 0.0931007701766876,
+      "n_members": 4
+    },
+    "A common tool used for work is a": {
+      "purity": 0.3552245006973915,
+      "n_members": 10
+    },
+    "A tool used for work, such as a": {
+      "purity": 0.590812905680116,
+      "n_members": 13
+    }
+  },
+  "chosen_frame": "A tool used for work, such as a",
+  "purity": {
+    "window_mass": 0.6417694091796875,
+    "member_mass": 0.3791656494140625,
+    "function_mass": 0.0,
+    "other_mass": 0.262603759765625,
+    "purity": 0.590812905680116,
+    "members": [
+      {
+        "token": "hammer",
+        "lemma": "hammer",
+        "p": 0.10400390625
+      },
+      {
+        "token": "drill",
+        "lemma": "drill",
+        "p": 0.091796875
+      },
+      {
+        "token": "wrench",
+        "lemma": "wrench",
+        "p": 0.052490234375
+      },
+      {
+        "token": "saw",
+        "lemma": "saw",
+        "p": 0.046142578125
+      },
+      {
+        "token": "tool",
+        "lemma": "tool",
+        "p": 0.03173828125
+      },
+      {
+        "token": "knife",
+        "lemma": "knife",
+        "p": 0.01806640625
+      },
+      {
+        "token": "fork",
+        "lemma": "fork",
+        "p": 0.007537841796875
+      },
+      {
+        "token": "file",
+        "lemma": "file",
+        "p": 0.006256103515625
+      },
+      {
+        "token": "shovel",
+        "lemma": "shovel",
+        "p": 0.00518798828125
+      },
+      {
+        "token": "rope",
+        "lemma": "rope",
+        "p": 0.0048828125
+      },
+      {
+        "token": "scraper",
+        "lemma": "scraper",
+        "p": 0.004302978515625
+      },
+      {
+        "token": "pick",
+        "lemma": "pick",
+        "p": 0.0037994384765625
+      },
+      {
+        "token": "jack",
+        "lemma": "jack",
+        "p": 0.002960205078125
+      }
+    ],
+    "other": [
+      {
+        "token": "screw",
+        "p": 0.046142578125
+      },
+      {
+        "token": "ladder",
+        "p": 0.0233154296875
+      },
+      {
+        "token": "computer",
+        "p": 0.012451171875
+      },
+      {
+        "token": "machine",
+        "p": 0.010986328125
+      },
+      {
+        "token": "pipe",
+        "p": 0.00970458984375
+      },
+      {
+        "token": "pl",
+        "p": 0.00970458984375
+      },
+      {
+        "token": "s",
+        "p": 0.00909423828125
+      },
+      {
+        "token": "compass",
+        "p": 0.008544921875
+      },
+      {
+        "token": "crane",
+        "p": 0.008544921875
+      },
+      {
+        "token": "grinding",
+        "p": 0.008056640625
+      },
+      {
+        "token": "sewing",
+        "p": 0.008056640625
+      },
+      {
+        "token": "hand",
+        "p": 0.008056640625
+      },
+      {
+        "token": "drilling",
+        "p": 0.007080078125
+      },
+      {
+        "token": "steel",
+        "p": 0.00665283203125
+      },
+      {
+        "token": "pencil",
+        "p": 0.00665283203125
+      },
+      {
+        "token": "measuring",
+        "p": 0.006256103515625
+      },
+      {
+        "token": "cutting",
+        "p": 0.005523681640625
+      },
+      {
+        "token": "v",
+        "p": 0.0048828125
+      },
+      {
+        "token": "ruler",
+        "p": 0.00457763671875
+      },
+      {
+        "token": "pen",
+        "p": 0.004302978515625
+      },
+      {
+        "token": "power",
+        "p": 0.004302978515625
+      },
+      {
+        "token": "ch",
+        "p": 0.0040283203125
+      },
+      {
+        "token": "pair",
+        "p": 0.0037994384765625
+      },
+      {
+        "token": "fishing",
+        "p": 0.003570556640625
+      },
+      {
+        "token": "table",
+        "p": 0.00335693359375
+      },
+      {
+        "token": "carp",
+        "p": 0.00335693359375
+      },
+      {
+        "token": "car",
+        "p": 0.00335693359375
+      },
+      {
+        "token": "wire",
+        "p": 0.00335693359375
+      },
+      {
+        "token": "pry",
+        "p": 0.003143310546875
+      },
+      {
+        "token": "safety",
+        "p": 0.002960205078125
+      },
+      {
+        "token": "welding",
+        "p": 0.002777099609375
+      },
+      {
+        "token": "key",
+        "p": 0.002777099609375
+      },
+      {
+        "token": "chain",
+        "p": 0.002777099609375
+      },
+      {
+        "token": "work",
+        "p": 0.002777099609375
+      },
+      {
+        "token": "crow",
+        "p": 0.0026092529296875
+      },
+      {
+        "token": "magn",
+        "p": 0.0026092529296875
+      },
+      {
+        "token": "wheel",
+        "p": 0.0024566650390625
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.5392210840975012,
+      "p": 0.014147390044752545
+    },
+    "spearman": {
+      "rho": 0.38646616541353385,
+      "p": 0.09234164249328163
+    },
+    "partial_pearson": 0.5883260793008499,
+    "per_word": [
+      {
+        "word": "quill",
+        "human": 0.09375,
+        "q": 2.902753705203814e-05,
+        "n_tokens": 2,
+        "zipf": 3.11
+      },
+      {
+        "word": "gavel",
+        "human": 0.16616,
+        "q": 0.00010806123508405339,
+        "n_tokens": 2,
+        "zipf": 2.66
+      },
+      {
+        "word": "ladle",
+        "human": 0.243012,
+        "q": 0.00019114084371795175,
+        "n_tokens": 2,
+        "zipf": 2.66
+      },
+      {
+        "word": "metal detector",
+        "human": 0.268997,
+        "q": 0.00022346628620705983,
+        "n_tokens": 2,
+        "zipf": 3.68
+      },
+      {
+        "word": "marker",
+        "human": 0.291667,
+        "q": 0.00017956020542583297,
+        "n_tokens": 1,
+        "zipf": 3.87
+      },
+      {
+        "word": "poker",
+        "human": 0.306973,
+        "q": 1.4739199215286483e-05,
+        "n_tokens": 1,
+        "zipf": 3.97
+      },
+      {
+        "word": "rope",
+        "human": 0.319402,
+        "q": 0.004929587331545052,
+        "n_tokens": 1,
+        "zipf": 4.06
+      },
+      {
+        "word": "polisher",
+        "human": 0.331575,
+        "q": 6.6792563180270024e-06,
+        "n_tokens": 2,
+        "zipf": 2.18
+      },
+      {
+        "word": "sweeper",
+        "human": 0.349037,
+        "q": 9.028854143505791e-05,
+        "n_tokens": 2,
+        "zipf": 2.89
+      },
+      {
+        "word": "mop",
+        "human": 0.367695,
+        "q": 0.00014886063876446985,
+        "n_tokens": 1,
+        "zipf": 3.39
+      },
+      {
+        "word": "broom",
+        "human": 0.399826,
+        "q": 0.0014423177564446136,
+        "n_tokens": 2,
+        "zipf": 3.42
+      },
+      {
+        "word": "brush",
+        "human": 0.414452,
+        "q": 0.002187491118182885,
+        "n_tokens": 1,
+        "zipf": 4.23
+      },
+      {
+        "word": "air pump",
+        "human": 0.447534,
+        "q": 1.3574333187024558e-07,
+        "n_tokens": 2,
+        "zipf": 4.25
+      },
+      {
+        "word": "bottle opener",
+        "human": 0.479863,
+        "q": 0.0001055579992694658,
+        "n_tokens": 2,
+        "zipf": 3.8
+      },
+      {
+        "word": "punch",
+        "human": 0.511278,
+        "q": 0.0006267266984484576,
+        "n_tokens": 1,
+        "zipf": 4.32
+      },
+      {
+        "word": "staple gun",
+        "human": 0.565767,
+        "q": 1.9374311865014642e-05,
+        "n_tokens": 2,
+        "zipf": 3.66
+      },
+      {
+        "word": "hoe",
+        "human": 0.584077,
+        "q": 0.0023285721742377138,
+        "n_tokens": 1,
+        "zipf": 3.25
+      },
+      {
+        "word": "ratchet",
+        "human": 0.656593,
+        "q": 0.001474360046673147,
+        "n_tokens": 2,
+        "zipf": 3.15
+      },
+      {
+        "word": "tape measure",
+        "human": 0.742321,
+        "q": 0.0012660227315634282,
+        "n_tokens": 2,
+        "zipf": 4.23
+      },
+      {
+        "word": "screwdriver",
+        "human": 0.832321,
+        "q": 0.04431397990998911,
+        "n_tokens": 2,
+        "zipf": 3.13
+      }
+    ]
+  },
+  "membership": {}
+}

@@ -1,0 +1,417 @@
+{
+  "category": "vehicle",
+  "descriptor": "vehicle for transport",
+  "frames": [
+    "Name one vehicle for transport: a",
+    "One example of a vehicle for transport is a",
+    "A common vehicle for transport is a",
+    "A vehicle for transport, such as a"
+  ],
+  "scan": {
+    "Name one vehicle for transport: a": {
+      "purity": 0.6250937498062478,
+      "n_members": 16
+    },
+    "One example of a vehicle for transport is a": {
+      "purity": 0.7203774774722463,
+      "n_members": 22
+    },
+    "A common vehicle for transport is a": {
+      "purity": 0.6565334547944192,
+      "n_members": 20
+    },
+    "A vehicle for transport, such as a": {
+      "purity": 0.819732018098852,
+      "n_members": 23
+    }
+  },
+  "chosen_frame": "A vehicle for transport, such as a",
+  "purity": {
+    "window_mass": 0.7423171419650316,
+    "member_mass": 0.6085011288523674,
+    "function_mass": 0.0,
+    "other_mass": 0.13381601311266422,
+    "purity": 0.819732018098852,
+    "members": [
+      {
+        "token": "bus",
+        "lemma": "bus",
+        "p": 0.14253845810890198
+      },
+      {
+        "token": "truck",
+        "lemma": "truck",
+        "p": 0.09439779818058014
+      },
+      {
+        "token": "car",
+        "lemma": "car",
+        "p": 0.07126715779304504
+      },
+      {
+        "token": "vehicle",
+        "lemma": "vehicle",
+        "p": 0.047743313014507294
+      },
+      {
+        "token": "bicycle",
+        "lemma": "bicycle",
+        "p": 0.03869469463825226
+      },
+      {
+        "token": "motorcycle",
+        "lemma": "motorcycle",
+        "p": 0.03442680463194847
+      },
+      {
+        "token": "train",
+        "lemma": "train",
+        "p": 0.031442251056432724
+      },
+      {
+        "token": "taxi",
+        "lemma": "taxi",
+        "p": 0.026769721880555153
+      },
+      {
+        "token": "van",
+        "lemma": "van",
+        "p": 0.02578999474644661
+      },
+      {
+        "token": "bike",
+        "lemma": "bike",
+        "p": 0.01427315454930067
+      },
+      {
+        "token": "trailer",
+        "lemma": "trailer",
+        "p": 0.013906397856771946
+      },
+      {
+        "token": "pickup",
+        "lemma": "pickup",
+        "p": 0.013841933570802212
+      },
+      {
+        "token": "boat",
+        "lemma": "boat",
+        "p": 0.012840725481510162
+      },
+      {
+        "token": "coach",
+        "lemma": "coach",
+        "p": 0.008842951618134975
+      },
+      {
+        "token": "tractor",
+        "lemma": "tractor",
+        "p": 0.008087306283414364
+      },
+      {
+        "token": "helicopter",
+        "lemma": "helicopter",
+        "p": 0.003958011977374554
+      },
+      {
+        "token": "tram",
+        "lemma": "tram",
+        "p": 0.0035725755151361227
+      },
+      {
+        "token": "cab",
+        "lemma": "cab",
+        "p": 0.0032986265141516924
+      },
+      {
+        "token": "plane",
+        "lemma": "plane",
+        "p": 0.0029964528512209654
+      },
+      {
+        "token": "tank",
+        "lemma": "tank",
+        "p": 0.0028087073005735874
+      },
+      {
+        "token": "ferry",
+        "lemma": "ferry",
+        "p": 0.002533316146582365
+      },
+      {
+        "token": "streetcar",
+        "lemma": "streetcar",
+        "p": 0.0022905992809683084
+      },
+      {
+        "token": "caravan",
+        "lemma": "caravan",
+        "p": 0.002180175855755806
+      }
+    ],
+    "other": [
+      {
+        "token": "motor",
+        "p": 0.03267107531428337
+      },
+      {
+        "token": "passenger",
+        "p": 0.009369423612952232
+      },
+      {
+        "token": "school",
+        "p": 0.007868684828281403
+      },
+      {
+        "token": "horse",
+        "p": 0.006572075188159943
+      },
+      {
+        "token": "wheelchair",
+        "p": 0.006003697402775288
+      },
+      {
+        "token": "pick",
+        "p": 0.005118025001138449
+      },
+      {
+        "token": "min",
+        "p": 0.004651738330721855
+      },
+      {
+        "token": "lim",
+        "p": 0.004477322567254305
+      },
+      {
+        "token": "delivery",
+        "p": 0.0043320609256625175
+      },
+      {
+        "token": "public",
+        "p": 0.0041498602367937565
+      },
+      {
+        "token": "commercial",
+        "p": 0.0041276938281953335
+      },
+      {
+        "token": "light",
+        "p": 0.0034231794998049736
+      },
+      {
+        "token": "private",
+        "p": 0.0033818529918789864
+      },
+      {
+        "token": "je",
+        "p": 0.0033205943182110786
+      },
+      {
+        "token": "personal",
+        "p": 0.0031971384305506945
+      },
+      {
+        "token": "road",
+        "p": 0.0030797994695603848
+      },
+      {
+        "token": "large",
+        "p": 0.0028989044949412346
+      },
+      {
+        "token": "mobile",
+        "p": 0.002803761512041092
+      },
+      {
+        "token": "rail",
+        "p": 0.0027997642755508423
+      },
+      {
+        "token": "subway",
+        "p": 0.0027873388025909662
+      },
+      {
+        "token": "small",
+        "p": 0.0027708853594958782
+      },
+      {
+        "token": "freight",
+        "p": 0.0026448043063282967
+      },
+      {
+        "token": "cargo",
+        "p": 0.0024598927702754736
+      },
+      {
+        "token": "police",
+        "p": 0.0023658364079892635
+      },
+      {
+        "token": "transport",
+        "p": 0.0022921552881598473
+      },
+      {
+        "token": "fork",
+        "p": 0.002135219983756542
+      },
+      {
+        "token": "t",
+        "p": 0.002113227965310216
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.61822768160029,
+      "p": 0.003668466124218808
+    },
+    "spearman": {
+      "rho": 0.5503759398496241,
+      "p": 0.011919637001913336
+    },
+    "partial_pearson": 0.5297539544153085,
+    "per_word": [
+      {
+        "word": "rocket",
+        "human": 0.136772,
+        "q": 0.00026385662873922494,
+        "n_tokens": 1,
+        "zipf": 4.31
+      },
+      {
+        "word": "sled",
+        "human": 0.166802,
+        "q": 0.00011223652999643847,
+        "n_tokens": 1,
+        "zipf": 3.23
+      },
+      {
+        "word": "hot-air balloon",
+        "human": 0.188718,
+        "q": 1.1258630881014853e-05,
+        "n_tokens": 4,
+        "zipf": 3.86
+      },
+      {
+        "word": "kayak",
+        "human": 0.216146,
+        "q": 0.00033310445923576224,
+        "n_tokens": 2,
+        "zipf": 3.24
+      },
+      {
+        "word": "canoe",
+        "human": 0.25,
+        "q": 0.0006281385433164588,
+        "n_tokens": 1,
+        "zipf": 3.5
+      },
+      {
+        "word": "jetski",
+        "human": 0.286161,
+        "q": 1.4790022287199051e-06,
+        "n_tokens": 2,
+        "zipf": 2.1
+      },
+      {
+        "word": "seaplane",
+        "human": 0.302052,
+        "q": 0.00015658540029593701,
+        "n_tokens": 2,
+        "zipf": 2.54
+      },
+      {
+        "word": "tricycle",
+        "human": 0.335714,
+        "q": 0.001706896138425471,
+        "n_tokens": 2,
+        "zipf": 2.79
+      },
+      {
+        "word": "bulldozer",
+        "human": 0.38206,
+        "q": 0.0003243456615680774,
+        "n_tokens": 2,
+        "zipf": 2.88
+      },
+      {
+        "word": "sailboat",
+        "human": 0.400492,
+        "q": 7.487688103370925e-05,
+        "n_tokens": 2,
+        "zipf": 2.95
+      },
+      {
+        "word": "quad",
+        "human": 0.420493,
+        "q": 0.0004541084330593235,
+        "n_tokens": 1,
+        "zipf": 3.7
+      },
+      {
+        "word": "snowmobile",
+        "human": 0.465639,
+        "q": 0.0004846252066387753,
+        "n_tokens": 2,
+        "zipf": 2.75
+      },
+      {
+        "word": "helicopter",
+        "human": 0.499084,
+        "q": 0.003958011935412433,
+        "n_tokens": 1,
+        "zipf": 4.13
+      },
+      {
+        "word": "boat",
+        "human": 0.506473,
+        "q": 0.012840724803050572,
+        "n_tokens": 1,
+        "zipf": 4.71
+      },
+      {
+        "word": "humvee",
+        "human": 0.558741,
+        "q": 2.892323795703967e-05,
+        "n_tokens": 3,
+        "zipf": 2.49
+      },
+      {
+        "word": "train",
+        "human": 0.595365,
+        "q": 0.031442247368349496,
+        "n_tokens": 1,
+        "zipf": 4.96
+      },
+      {
+        "word": "firetruck",
+        "human": 0.655869,
+        "q": 3.166422540348852e-05,
+        "n_tokens": 3,
+        "zipf": 2.08
+      },
+      {
+        "word": "jeep",
+        "human": 0.737791,
+        "q": 0.0033189513800644783,
+        "n_tokens": 2,
+        "zipf": 3.72
+      },
+      {
+        "word": "bus",
+        "human": 0.786797,
+        "q": 0.1425384682604831,
+        "n_tokens": 1,
+        "zipf": 4.83
+      },
+      {
+        "word": "car",
+        "human": 0.861801,
+        "q": 0.07126715251598051,
+        "n_tokens": 1,
+        "zipf": 5.45
+      }
+    ]
+  },
+  "membership": {}
+}

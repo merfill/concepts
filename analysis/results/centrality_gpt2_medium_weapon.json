@@ -1,0 +1,414 @@
+{
+  "category": "weapon",
+  "descriptor": "weapon",
+  "frames": [
+    "Name one weapon: a",
+    "One example of a weapon is a",
+    "A common weapon is a",
+    "A weapon, such as a"
+  ],
+  "scan": {
+    "Name one weapon: a": {
+      "purity": 0.3848702860874144,
+      "n_members": 13
+    },
+    "One example of a weapon is a": {
+      "purity": 0.4422963854342407,
+      "n_members": 18
+    },
+    "A common weapon is a": {
+      "purity": 0.3378629323093863,
+      "n_members": 16
+    },
+    "A weapon, such as a": {
+      "purity": 0.7207147198455166,
+      "n_members": 20
+    }
+  },
+  "chosen_frame": "A weapon, such as a",
+  "purity": {
+    "window_mass": 0.554668165743351,
+    "member_mass": 0.39975751168094575,
+    "function_mass": 0.0,
+    "other_mass": 0.15491065406240523,
+    "purity": 0.7207147198455166,
+    "members": [
+      {
+        "token": "rifle",
+        "lemma": "rifle",
+        "p": 0.04884064570069313
+      },
+      {
+        "token": "knife",
+        "lemma": "knife",
+        "p": 0.047451335936784744
+      },
+      {
+        "token": "gun",
+        "lemma": "gun",
+        "p": 0.045918311923742294
+      },
+      {
+        "token": "shotgun",
+        "lemma": "shotgun",
+        "p": 0.0456596240401268
+      },
+      {
+        "token": "pistol",
+        "lemma": "pistol",
+        "p": 0.03878261148929596
+      },
+      {
+        "token": "sword",
+        "lemma": "sword",
+        "p": 0.030725013464689255
+      },
+      {
+        "token": "handgun",
+        "lemma": "handgun",
+        "p": 0.022945266216993332
+      },
+      {
+        "token": "weapon",
+        "lemma": "weapon",
+        "p": 0.021046122536063194
+      },
+      {
+        "token": "firearm",
+        "lemma": "firearm",
+        "p": 0.019916798919439316
+      },
+      {
+        "token": "bow",
+        "lemma": "bow",
+        "p": 0.01978873461484909
+      },
+      {
+        "token": "grenade",
+        "lemma": "grenade",
+        "p": 0.012438060715794563
+      },
+      {
+        "token": "spear",
+        "lemma": "spear",
+        "p": 0.010337036103010178
+      },
+      {
+        "token": "bullet",
+        "lemma": "bullet",
+        "p": 0.007095163222402334
+      },
+      {
+        "token": "revolver",
+        "lemma": "revolver",
+        "p": 0.005929881241172552
+      },
+      {
+        "token": "dagger",
+        "lemma": "dagger",
+        "p": 0.005203282926231623
+      },
+      {
+        "token": "missile",
+        "lemma": "missile",
+        "p": 0.005186379421502352
+      },
+      {
+        "token": "cannon",
+        "lemma": "cannon",
+        "p": 0.004068491514772177
+      },
+      {
+        "token": "blade",
+        "lemma": "blade",
+        "p": 0.0030505091417580843
+      },
+      {
+        "token": "tank",
+        "lemma": "tank",
+        "p": 0.0029264255426824093
+      },
+      {
+        "token": "whip",
+        "lemma": "whip",
+        "p": 0.0024478170089423656
+      }
+    ],
+    "other": [
+      {
+        "token": "rocket",
+        "p": 0.016523074358701706
+      },
+      {
+        "token": "hammer",
+        "p": 0.013163194991648197
+      },
+      {
+        "token": "laser",
+        "p": 0.012932402081787586
+      },
+      {
+        "token": "machine",
+        "p": 0.010330569930374622
+      },
+      {
+        "token": "sniper",
+        "p": 0.009795461781322956
+      },
+      {
+        "token": "m",
+        "p": 0.00825288612395525
+      },
+      {
+        "token": "baseball",
+        "p": 0.007435695268213749
+      },
+      {
+        "token": "fl",
+        "p": 0.005273783579468727
+      },
+      {
+        "token": "blaster",
+        "p": 0.005177661776542664
+      },
+      {
+        "token": "car",
+        "p": 0.0047017247416079044
+      },
+      {
+        "token": "cross",
+        "p": 0.004343627020716667
+      },
+      {
+        "token": "club",
+        "p": 0.004331349395215511
+      },
+      {
+        "token": "bat",
+        "p": 0.0037299415562301874
+      },
+      {
+        "token": "k",
+        "p": 0.0035094136837869883
+      },
+      {
+        "token": "stick",
+        "p": 0.0034898293670266867
+      },
+      {
+        "token": "hand",
+        "p": 0.0033542290329933167
+      },
+      {
+        "token": "stun",
+        "p": 0.003349970793351531
+      },
+      {
+        "token": "bomb",
+        "p": 0.0033363252878189087
+      },
+      {
+        "token": "shovel",
+        "p": 0.003038280177861452
+      },
+      {
+        "token": "bolt",
+        "p": 0.002874556463211775
+      },
+      {
+        "token": "crow",
+        "p": 0.0028516969177871943
+      },
+      {
+        "token": "t",
+        "p": 0.002842107554897666
+      },
+      {
+        "token": "long",
+        "p": 0.002810250036418438
+      },
+      {
+        "token": "samurai",
+        "p": 0.0027427850291132927
+      },
+      {
+        "token": "mortar",
+        "p": 0.0027174775023013353
+      },
+      {
+        "token": "pick",
+        "p": 0.0026937907095998526
+      },
+      {
+        "token": "har",
+        "p": 0.002406064188107848
+      },
+      {
+        "token": "large",
+        "p": 0.0023531538899987936
+      },
+      {
+        "token": "screw",
+        "p": 0.002324860543012619
+      },
+      {
+        "token": "plasma",
+        "p": 0.0022244902793318033
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.6983027650963732,
+      "p": 0.0006164790902907999
+    },
+    "spearman": {
+      "rho": 0.793984962406015,
+      "p": 2.9237338796840142e-05
+    },
+    "partial_pearson": 0.5914493770616562,
+    "per_word": [
+      {
+        "word": "boomerang",
+        "human": 0.140244,
+        "q": 0.0011602280377297999,
+        "n_tokens": 3,
+        "zipf": 3.06
+      },
+      {
+        "word": "whip",
+        "human": 0.241149,
+        "q": 0.0024478163512197783,
+        "n_tokens": 1,
+        "zipf": 4.01
+      },
+      {
+        "word": "blowgun",
+        "human": 0.241758,
+        "q": 0.0006023488441002509,
+        "n_tokens": 2,
+        "zipf": 1.62
+      },
+      {
+        "word": "dart",
+        "human": 0.278968,
+        "q": 0.0014783008640205549,
+        "n_tokens": 1,
+        "zipf": 3.52
+      },
+      {
+        "word": "razor blade",
+        "human": 0.31456,
+        "q": 0.0003703210106117966,
+        "n_tokens": 2,
+        "zipf": 3.59
+      },
+      {
+        "word": "dynamite",
+        "human": 0.321719,
+        "q": 0.00020888563329668052,
+        "n_tokens": 2,
+        "zipf": 3.59
+      },
+      {
+        "word": "slingshot",
+        "human": 0.367754,
+        "q": 0.0005943508371894159,
+        "n_tokens": 3,
+        "zipf": 2.95
+      },
+      {
+        "word": "flamethrower",
+        "human": 0.370323,
+        "q": 0.0036029291904834705,
+        "n_tokens": 4,
+        "zipf": 2.64
+      },
+      {
+        "word": "tank",
+        "human": 0.436335,
+        "q": 0.002926424569411756,
+        "n_tokens": 1,
+        "zipf": 4.57
+      },
+      {
+        "word": "cannon",
+        "human": 0.472826,
+        "q": 0.004068490540203873,
+        "n_tokens": 1,
+        "zipf": 4.02
+      },
+      {
+        "word": "brass knuckles",
+        "human": 0.480114,
+        "q": 7.674128489111862e-05,
+        "n_tokens": 3,
+        "zipf": 3.25
+      },
+      {
+        "word": "machete",
+        "human": 0.501612,
+        "q": 0.006084828212007124,
+        "n_tokens": 3,
+        "zipf": 3.15
+      },
+      {
+        "word": "spear",
+        "human": 0.54828,
+        "q": 0.010337032554845754,
+        "n_tokens": 1,
+        "zipf": 3.7
+      },
+      {
+        "word": "crossbow",
+        "human": 0.564829,
+        "q": 0.004320459377810052,
+        "n_tokens": 2,
+        "zipf": 3.05
+      },
+      {
+        "word": "grenade",
+        "human": 0.587302,
+        "q": 0.012438057394325672,
+        "n_tokens": 1,
+        "zipf": 3.65
+      },
+      {
+        "word": "dagger",
+        "human": 0.613222,
+        "q": 0.005203281644801524,
+        "n_tokens": 1,
+        "zipf": 3.54
+      },
+      {
+        "word": "bullet",
+        "human": 0.65132,
+        "q": 0.007095160668568884,
+        "n_tokens": 1,
+        "zipf": 4.24
+      },
+      {
+        "word": "revolver",
+        "human": 0.76664,
+        "q": 0.005929879714548114,
+        "n_tokens": 1,
+        "zipf": 3.41
+      },
+      {
+        "word": "rifle",
+        "human": 0.771351,
+        "q": 0.048840643351117076,
+        "n_tokens": 1,
+        "zipf": 4.18
+      },
+      {
+        "word": "gun",
+        "human": 0.845079,
+        "q": 0.04591830816375672,
+        "n_tokens": 1,
+        "zipf": 4.96
+      }
+    ]
+  },
+  "membership": {}
+}

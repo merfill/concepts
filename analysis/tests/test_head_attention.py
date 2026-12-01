@@ -5,11 +5,14 @@ import numpy as np
 from tc.head_attention import (
     attention_to_positions,
     find_spans,
+    head_curve,
+    interframe_agreement,
     permutation_difference,
     positions_from_offsets,
     profile_distance,
     split_half_reliability,
     top_heads,
+    topk_overlap,
 )
 
 
@@ -69,3 +72,37 @@ def test_top_heads():
     top = top_heads(profile, n_heads=2, topk=2)
     assert top[0] == {"layer": 0, "head": 1, "value": 0.5}
     assert top[1]["layer"] == 1 and top[1]["head"] == 1
+
+
+def test_topk_overlap_identical_and_disjoint():
+    a = np.asarray([0.9, 0.1, 0.8, 0.2])
+    assert np.isclose(topk_overlap(a, a, k=2), 1.0)
+    b = np.asarray([0.1, 0.9, 0.2, 0.8])
+    assert np.isclose(topk_overlap(a, b, k=2), 0.0)
+    c = np.asarray([0.9, 0.1, 0.2, 0.8])
+    assert np.isclose(topk_overlap(a, c, k=2), 1.0 / 3.0)
+
+
+def test_interframe_agreement_identical_frames():
+    base = np.random.default_rng(0).normal(size=12)
+    out = interframe_agreement({0: base, 1: base.copy(), 2: base.copy()})
+    assert np.isclose(out["mean_spearman"], 1.0)
+    assert np.isclose(out["mean_jaccard"], 1.0)
+    assert out["min_spearman"] == 1.0
+
+
+def test_interframe_agreement_independent_frames():
+    rng = np.random.default_rng(0)
+    out = interframe_agreement({0: rng.normal(size=40),
+                                1: rng.normal(size=40),
+                                2: rng.normal(size=40)})
+    assert out["mean_spearman"] < 0.3
+
+
+def test_head_curve_reads_flat_index():
+    profiles = {
+        0: np.asarray([0.0, 0.0, 0.5, 0.0]),
+        1: np.asarray([0.0, 0.0, 0.7, 0.0]),
+    }
+    curve = head_curve(profiles, layer=1, head=0, n_heads=2)
+    assert curve == {"0": 0.5, "1": 0.7}

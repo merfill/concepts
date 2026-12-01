@@ -1,0 +1,411 @@
+{
+  "category": "vegetable",
+  "descriptor": "vegetable",
+  "frames": [
+    "Name one vegetable: a",
+    "One example of a vegetable is a",
+    "A common vegetable is a",
+    "A vegetable, such as a"
+  ],
+  "scan": {
+    "Name one vegetable: a": {
+      "purity": 0.44247124021853484,
+      "n_members": 10
+    },
+    "One example of a vegetable is a": {
+      "purity": 0.5519543622041602,
+      "n_members": 17
+    },
+    "A common vegetable is a": {
+      "purity": 0.31253623285572596,
+      "n_members": 11
+    },
+    "A vegetable, such as a": {
+      "purity": 0.6529366647929653,
+      "n_members": 17
+    }
+  },
+  "chosen_frame": "A vegetable, such as a",
+  "purity": {
+    "window_mass": 0.7180453506298363,
+    "member_mass": 0.46883813641034067,
+    "function_mass": 0.0,
+    "other_mass": 0.24920721421949565,
+    "purity": 0.6529366647929653,
+    "members": [
+      {
+        "token": "carrot",
+        "lemma": "carrot",
+        "p": 0.12601657211780548
+      },
+      {
+        "token": "cabbage",
+        "lemma": "cabbage",
+        "p": 0.05320511385798454
+      },
+      {
+        "token": "tomato",
+        "lemma": "tomato",
+        "p": 0.05155085399746895
+      },
+      {
+        "token": "potato",
+        "lemma": "potato",
+        "p": 0.050335172563791275
+      },
+      {
+        "token": "squash",
+        "lemma": "squash",
+        "p": 0.03623957559466362
+      },
+      {
+        "token": "green",
+        "lemma": "green",
+        "p": 0.027985621243715286
+      },
+      {
+        "token": "vegetable",
+        "lemma": "vegetable",
+        "p": 0.022307485342025757
+      },
+      {
+        "token": "bean",
+        "lemma": "bean",
+        "p": 0.020202241837978363
+      },
+      {
+        "token": "beet",
+        "lemma": "beet",
+        "p": 0.013267869129776955
+      },
+      {
+        "token": "lettuce",
+        "lemma": "lettuce",
+        "p": 0.012505920603871346
+      },
+      {
+        "token": "broccoli",
+        "lemma": "broccoli",
+        "p": 0.012062573805451393
+      },
+      {
+        "token": "spinach",
+        "lemma": "spinach",
+        "p": 0.01091410219669342
+      },
+      {
+        "token": "kale",
+        "lemma": "kale",
+        "p": 0.009180573746562004
+      },
+      {
+        "token": "corn",
+        "lemma": "corn",
+        "p": 0.007861493155360222
+      },
+      {
+        "token": "pumpkin",
+        "lemma": "pumpkin",
+        "p": 0.007830783724784851
+      },
+      {
+        "token": "pepper",
+        "lemma": "pepper",
+        "p": 0.004299304448068142
+      },
+      {
+        "token": "onion",
+        "lemma": "onion",
+        "p": 0.003072879044339061
+      }
+    ],
+    "other": [
+      {
+        "token": "cuc",
+        "p": 0.04070734232664108
+      },
+      {
+        "token": "sweet",
+        "p": 0.02849646657705307
+      },
+      {
+        "token": "cel",
+        "p": 0.01476494874805212
+      },
+      {
+        "token": "caul",
+        "p": 0.014744797721505165
+      },
+      {
+        "token": "leaf",
+        "p": 0.011967606842517853
+      },
+      {
+        "token": "z",
+        "p": 0.010297847911715508
+      },
+      {
+        "token": "banana",
+        "p": 0.010256918147206306
+      },
+      {
+        "token": "rad",
+        "p": 0.009211654774844646
+      },
+      {
+        "token": "red",
+        "p": 0.008684104308485985
+      },
+      {
+        "token": "salad",
+        "p": 0.008117791265249252
+      },
+      {
+        "token": "turn",
+        "p": 0.007059318944811821
+      },
+      {
+        "token": "ve",
+        "p": 0.005748607683926821
+      },
+      {
+        "token": "leg",
+        "p": 0.005135279148817062
+      },
+      {
+        "token": "root",
+        "p": 0.0048017860390245914
+      },
+      {
+        "token": "cherry",
+        "p": 0.004694526549428701
+      },
+      {
+        "token": "coll",
+        "p": 0.004687511827796698
+      },
+      {
+        "token": "can",
+        "p": 0.004531660582870245
+      },
+      {
+        "token": "lent",
+        "p": 0.004150054417550564
+      },
+      {
+        "token": "br",
+        "p": 0.004037313163280487
+      },
+      {
+        "token": "cant",
+        "p": 0.003917309921234846
+      },
+      {
+        "token": "mel",
+        "p": 0.003911008592694998
+      },
+      {
+        "token": "c",
+        "p": 0.0038447086699306965
+      },
+      {
+        "token": "chick",
+        "p": 0.003814992494881153
+      },
+      {
+        "token": "pars",
+        "p": 0.003790968796238303
+      },
+      {
+        "token": "grape",
+        "p": 0.0037028687074780464
+      },
+      {
+        "token": "ch",
+        "p": 0.00363241252489388
+      },
+      {
+        "token": "Brussels",
+        "p": 0.003578553209081292
+      },
+      {
+        "token": "k",
+        "p": 0.003170567797496915
+      },
+      {
+        "token": "yellow",
+        "p": 0.003165588481351733
+      },
+      {
+        "token": "bell",
+        "p": 0.0027422443963587284
+      },
+      {
+        "token": "plant",
+        "p": 0.0026904360856860876
+      },
+      {
+        "token": "chicken",
+        "p": 0.0026132562197744846
+      },
+      {
+        "token": "da",
+        "p": 0.0025367613416165113
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.5138763169167317,
+      "p": 0.020463454944444646
+    },
+    "spearman": {
+      "rho": 0.4766917293233082,
+      "p": 0.03358407951093335
+    },
+    "partial_pearson": 0.427248567599533,
+    "per_word": [
+      {
+        "word": "rhubarb",
+        "human": 0.081395,
+        "q": 0.0012192016379694323,
+        "n_tokens": 3,
+        "zipf": 2.97
+      },
+      {
+        "word": "gourd",
+        "human": 0.151042,
+        "q": 0.00037516777002132885,
+        "n_tokens": 3,
+        "zipf": 2.82
+      },
+      {
+        "word": "chickpea",
+        "human": 0.171854,
+        "q": 0.0036729902154968154,
+        "n_tokens": 3,
+        "zipf": 2.5
+      },
+      {
+        "word": "parsley",
+        "human": 0.17663,
+        "q": 0.0008484909260214274,
+        "n_tokens": 2,
+        "zipf": 3.27
+      },
+      {
+        "word": "leek",
+        "human": 0.228659,
+        "q": 0.0014450991626236687,
+        "n_tokens": 2,
+        "zipf": 2.87
+      },
+      {
+        "word": "okra",
+        "human": 0.239067,
+        "q": 0.0002634914150886786,
+        "n_tokens": 2,
+        "zipf": 2.63
+      },
+      {
+        "word": "garlic",
+        "human": 0.279485,
+        "q": 0.0024238849133808743,
+        "n_tokens": 1,
+        "zipf": 3.92
+      },
+      {
+        "word": "artichoke",
+        "human": 0.34246,
+        "q": 5.965787599252535e-05,
+        "n_tokens": 3,
+        "zipf": 2.73
+      },
+      {
+        "word": "radish",
+        "human": 0.359578,
+        "q": 0.00854121936129492,
+        "n_tokens": 2,
+        "zipf": 2.78
+      },
+      {
+        "word": "eggplant",
+        "human": 0.376323,
+        "q": 0.0012105846964004803,
+        "n_tokens": 2,
+        "zipf": 3.01
+      },
+      {
+        "word": "squash",
+        "human": 0.48566,
+        "q": 0.03623958136234806,
+        "n_tokens": 1,
+        "zipf": 3.63
+      },
+      {
+        "word": "brussels sprouts",
+        "human": 0.501165,
+        "q": 1.9474530836557132e-05,
+        "n_tokens": 5,
+        "zipf": 3.16
+      },
+      {
+        "word": "asparagus",
+        "human": 0.51664,
+        "q": 0.00025856069501604544,
+        "n_tokens": 3,
+        "zipf": 3.25
+      },
+      {
+        "word": "zucchini",
+        "human": 0.53869,
+        "q": 0.010160532887745757,
+        "n_tokens": 3,
+        "zipf": 2.96
+      },
+      {
+        "word": "pea",
+        "human": 0.580745,
+        "q": 0.0011539732908229772,
+        "n_tokens": 2,
+        "zipf": 3.54
+      },
+      {
+        "word": "potato",
+        "human": 0.602827,
+        "q": 0.05033517693834752,
+        "n_tokens": 1,
+        "zipf": 4.11
+      },
+      {
+        "word": "onion",
+        "human": 0.643297,
+        "q": 0.003072880027189185,
+        "n_tokens": 1,
+        "zipf": 3.89
+      },
+      {
+        "word": "lettuce",
+        "human": 0.699848,
+        "q": 0.012505925634655302,
+        "n_tokens": 1,
+        "zipf": 3.56
+      },
+      {
+        "word": "corn",
+        "human": 0.719562,
+        "q": 0.007861495171334124,
+        "n_tokens": 1,
+        "zipf": 4.19
+      },
+      {
+        "word": "carrot",
+        "human": 0.779255,
+        "q": 0.12601658508854202,
+        "n_tokens": 1,
+        "zipf": 3.62
+      }
+    ]
+  },
+  "membership": {}
+}

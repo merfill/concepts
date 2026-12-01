@@ -1,0 +1,103 @@
+relation	sweep	variant	dist	compute_prompt	copy_prompt	cue	marker	target
+antonym	dist	0	0	The opposite of hot is	When we say cold, we mean	hot	opposite	cold
+antonym	dist	1	1	The opposite of hot, really, is	When we say cold, really, we mean	hot	opposite	cold
+antonym	dist	2	2	The opposite of hot, to be honest, is	When we say cold, to be honest, we mean	hot	opposite	cold
+antonym	prefix	0	0	The opposite of hot is	When we say cold, we mean	hot	opposite	cold
+antonym	prefix	1	0	Well, The opposite of hot is	Well, When we say cold, we mean	hot	opposite	cold
+antonym	prefix	2	0	Well, okay, The opposite of hot is	Well, okay, When we say cold, we mean	hot	opposite	cold
+antonym	dist	0	0	The opposite of fast is	When we say slow, we mean	fast	opposite	slow
+antonym	dist	1	1	The opposite of fast, really, is	When we say slow, really, we mean	fast	opposite	slow
+antonym	dist	2	2	The opposite of fast, to be honest, is	When we say slow, to be honest, we mean	fast	opposite	slow
+antonym	prefix	0	0	The opposite of fast is	When we say slow, we mean	fast	opposite	slow
+antonym	prefix	1	0	Well, The opposite of fast is	Well, When we say slow, we mean	fast	opposite	slow
+antonym	prefix	2	0	Well, okay, The opposite of fast is	Well, okay, When we say slow, we mean	fast	opposite	slow
+antonym	dist	0	0	The opposite of happy is	When we say sad, we mean	happy	opposite	sad
+antonym	dist	1	1	The opposite of happy, really, is	When we say sad, really, we mean	happy	opposite	sad
+antonym	dist	2	2	The opposite of happy, to be honest, is	When we say sad, to be honest, we mean	happy	opposite	sad
+antonym	prefix	0	0	The opposite of happy is	When we say sad, we mean	happy	opposite	sad
+antonym	prefix	1	0	Well, The opposite of happy is	Well, When we say sad, we mean	happy	opposite	sad
+antonym	prefix	2	0	Well, okay, The opposite of happy is	Well, okay, When we say sad, we mean	happy	opposite	sad
+antonym	dist	0	0	The opposite of big is	When we say small, we mean	big	opposite	small
+antonym	dist	1	1	The opposite of big, really, is	When we say small, really, we mean	big	opposite	small
+antonym	dist	2	2	The opposite of big, to be honest, is	When we say small, to be honest, we mean	big	opposite	small
+antonym	prefix	0	0	The opposite of big is	When we say small, we mean	big	opposite	small
+antonym	prefix	1	0	Well, The opposite of big is	Well, When we say small, we mean	big	opposite	small
+antonym	prefix	2	0	Well, okay, The opposite of big is	Well, okay, When we say small, we mean	big	opposite	small
+antonym	dist	0	0	The opposite of clean is	When we say dirty, we mean	clean	opposite	dirty
+antonym	dist	1	1	The opposite of clean, really, is	When we say dirty, really, we mean	clean	opposite	dirty
+antonym	dist	2	2	The opposite of clean, to be honest, is	When we say dirty, to be honest, we mean	clean	opposite	dirty
+antonym	prefix	0	0	The opposite of clean is	When we say dirty, we mean	clean	opposite	dirty
+antonym	prefix	1	0	Well, The opposite of clean is	Well, When we say dirty, we mean	clean	opposite	dirty
+antonym	prefix	2	0	Well, okay, The opposite of clean is	Well, okay, When we say dirty, we mean	clean	opposite	dirty
+antonym	dist	0	0	The opposite of empty is	When we say full, we mean	empty	opposite	full
+antonym	dist	1	1	The opposite of empty, really, is	When we say full, really, we mean	empty	opposite	full
+antonym	dist	2	2	The opposite of empty, to be honest, is	When we say full, to be honest, we mean	empty	opposite	full
+antonym	prefix	0	0	The opposite of empty is	When we say full, we mean	empty	opposite	full
+antonym	prefix	1	0	Well, The opposite of empty is	Well, When we say full, we mean	empty	opposite	full
+antonym	prefix	2	0	Well, okay, The opposite of empty is	Well, okay, When we say full, we mean	empty	opposite	full
+antonym	dist	0	0	The opposite of young is	When we say old, we mean	young	opposite	old
+antonym	dist	1	1	The opposite of young, really, is	When we say old, really, we mean	young	opposite	old
+antonym	dist	2	2	The opposite of young, to be honest, is	When we say old, to be honest, we mean	young	opposite	old
+antonym	prefix	0	0	The opposite of young is	When we say old, we mean	young	opposite	old
+antonym	prefix	1	0	Well, The opposite of young is	Well, When we say old, we mean	young	opposite	old
+antonym	prefix	2	0	Well, okay, The opposite of young is	Well, okay, When we say old, we mean	young	opposite	old
+antonym	dist	0	0	The opposite of strong is	When we say weak, we mean	strong	opposite	weak
+antonym	dist	1	1	The opposite of strong, really, is	When we say weak, really, we mean	strong	opposite	weak
+antonym	dist	2	2	The opposite of strong, to be honest, is	When we say weak, to be honest, we mean	strong	opposite	weak
+antonym	prefix	0	0	The opposite of strong is	When we say weak, we mean	strong	opposite	weak
+antonym	prefix	1	0	Well, The opposite of strong is	Well, When we say weak, we mean	strong	opposite	weak
+antonym	prefix	2	0	Well, okay, The opposite of strong is	Well, okay, When we say weak, we mean	strong	opposite	weak
+hypernym	dist	0	0	A dog is a kind of	When we say animal, we mean	dog	kind	animal
+hypernym	dist	1	1	A dog, really, is a kind of	When we say animal, really, we mean	dog	kind	animal
+hypernym	dist	2	2	A dog, to be honest, is a kind of	When we say animal, to be honest, we mean	dog	kind	animal
+hypernym	prefix	0	0	A dog is a kind of	When we say animal, we mean	dog	kind	animal
+hypernym	prefix	1	0	Well, A dog is a kind of	Well, When we say animal, we mean	dog	kind	animal
+hypernym	prefix	2	0	Well, okay, A dog is a kind of	Well, okay, When we say animal, we mean	dog	kind	animal
+hypernym	dist	0	0	A car is a kind of	When we say vehicle, we mean	car	kind	vehicle
+hypernym	dist	1	1	A car, really, is a kind of	When we say vehicle, really, we mean	car	kind	vehicle
+hypernym	dist	2	2	A car, to be honest, is a kind of	When we say vehicle, to be honest, we mean	car	kind	vehicle
+hypernym	prefix	0	0	A car is a kind of	When we say vehicle, we mean	car	kind	vehicle
+hypernym	prefix	1	0	Well, A car is a kind of	Well, When we say vehicle, we mean	car	kind	vehicle
+hypernym	prefix	2	0	Well, okay, A car is a kind of	Well, okay, When we say vehicle, we mean	car	kind	vehicle
+hypernym	dist	0	0	A hammer is a kind of	When we say tool, we mean	hammer	kind	tool
+hypernym	dist	1	1	A hammer, really, is a kind of	When we say tool, really, we mean	hammer	kind	tool
+hypernym	dist	2	2	A hammer, to be honest, is a kind of	When we say tool, to be honest, we mean	hammer	kind	tool
+hypernym	prefix	0	0	A hammer is a kind of	When we say tool, we mean	hammer	kind	tool
+hypernym	prefix	1	0	Well, A hammer is a kind of	Well, When we say tool, we mean	hammer	kind	tool
+hypernym	prefix	2	0	Well, okay, A hammer is a kind of	Well, okay, When we say tool, we mean	hammer	kind	tool
+hypernym	dist	0	0	A chair is a kind of	When we say furniture, we mean	chair	kind	furniture
+hypernym	dist	1	1	A chair, really, is a kind of	When we say furniture, really, we mean	chair	kind	furniture
+hypernym	dist	2	2	A chair, to be honest, is a kind of	When we say furniture, to be honest, we mean	chair	kind	furniture
+hypernym	prefix	0	0	A chair is a kind of	When we say furniture, we mean	chair	kind	furniture
+hypernym	prefix	1	0	Well, A chair is a kind of	Well, When we say furniture, we mean	chair	kind	furniture
+hypernym	prefix	2	0	Well, okay, A chair is a kind of	Well, okay, When we say furniture, we mean	chair	kind	furniture
+hypernym	dist	0	0	A sparrow is a kind of	When we say bird, we mean	sparrow	kind	bird
+hypernym	dist	1	1	A sparrow, really, is a kind of	When we say bird, really, we mean	sparrow	kind	bird
+hypernym	dist	2	2	A sparrow, to be honest, is a kind of	When we say bird, to be honest, we mean	sparrow	kind	bird
+hypernym	prefix	0	0	A sparrow is a kind of	When we say bird, we mean	sparrow	kind	bird
+hypernym	prefix	1	0	Well, A sparrow is a kind of	Well, When we say bird, we mean	sparrow	kind	bird
+hypernym	prefix	2	0	Well, okay, A sparrow is a kind of	Well, okay, When we say bird, we mean	sparrow	kind	bird
+hypernym	dist	0	0	A salmon is a kind of	When we say fish, we mean	salmon	kind	fish
+hypernym	dist	1	1	A salmon, really, is a kind of	When we say fish, really, we mean	salmon	kind	fish
+hypernym	dist	2	2	A salmon, to be honest, is a kind of	When we say fish, to be honest, we mean	salmon	kind	fish
+hypernym	prefix	0	0	A salmon is a kind of	When we say fish, we mean	salmon	kind	fish
+hypernym	prefix	1	0	Well, A salmon is a kind of	Well, When we say fish, we mean	salmon	kind	fish
+hypernym	prefix	2	0	Well, okay, A salmon is a kind of	Well, okay, When we say fish, we mean	salmon	kind	fish
+hypernym	dist	0	0	A rose is a kind of	When we say flower, we mean	rose	kind	flower
+hypernym	dist	1	1	A rose, really, is a kind of	When we say flower, really, we mean	rose	kind	flower
+hypernym	dist	2	2	A rose, to be honest, is a kind of	When we say flower, to be honest, we mean	rose	kind	flower
+hypernym	prefix	0	0	A rose is a kind of	When we say flower, we mean	rose	kind	flower
+hypernym	prefix	1	0	Well, A rose is a kind of	Well, When we say flower, we mean	rose	kind	flower
+hypernym	prefix	2	0	Well, okay, A rose is a kind of	Well, okay, When we say flower, we mean	rose	kind	flower
+hypernym	dist	0	0	An oak is a kind of	When we say tree, we mean	oak	kind	tree
+hypernym	dist	1	1	An oak, really, is a kind of	When we say tree, really, we mean	oak	kind	tree
+hypernym	dist	2	2	An oak, to be honest, is a kind of	When we say tree, to be honest, we mean	oak	kind	tree
+hypernym	prefix	0	0	An oak is a kind of	When we say tree, we mean	oak	kind	tree
+hypernym	prefix	1	0	Well, An oak is a kind of	Well, When we say tree, we mean	oak	kind	tree
+hypernym	prefix	2	0	Well, okay, An oak is a kind of	Well, okay, When we say tree, we mean	oak	kind	tree
+hypernym	dist	0	0	An apple is a kind of	When we say fruit, we mean	apple	kind	fruit
+hypernym	dist	1	1	An apple, really, is a kind of	When we say fruit, really, we mean	apple	kind	fruit
+hypernym	dist	2	2	An apple, to be honest, is a kind of	When we say fruit, to be honest, we mean	apple	kind	fruit
+hypernym	prefix	0	0	An apple is a kind of	When we say fruit, we mean	apple	kind	fruit
+hypernym	prefix	1	0	Well, An apple is a kind of	Well, When we say fruit, we mean	apple	kind	fruit
+hypernym	prefix	2	0	Well, okay, An apple is a kind of	Well, okay, When we say fruit, we mean	apple	kind	fruit

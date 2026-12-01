@@ -1,0 +1,384 @@
+{
+  "category": "bird",
+  "descriptor": "bird",
+  "frames": [
+    "Name one bird: a",
+    "One example of a bird is a",
+    "A common bird is a",
+    "A bird, such as a"
+  ],
+  "scan": {
+    "Name one bird: a": {
+      "purity": 0.2731101558768616,
+      "n_members": 10
+    },
+    "One example of a bird is a": {
+      "purity": 0.4026762694168034,
+      "n_members": 14
+    },
+    "A common bird is a": {
+      "purity": 0.35523820149503516,
+      "n_members": 1
+    },
+    "A bird, such as a": {
+      "purity": 0.23939605515796822,
+      "n_members": 11
+    }
+  },
+  "chosen_frame": "One example of a bird is a",
+  "purity": {
+    "window_mass": 0.7161102294921875,
+    "member_mass": 0.288360595703125,
+    "function_mass": 0.0410003662109375,
+    "other_mass": 0.386749267578125,
+    "purity": 0.4026762694168034,
+    "members": [
+      {
+        "token": "robin",
+        "lemma": "robin",
+        "p": 0.07568359375
+      },
+      {
+        "token": "bird",
+        "lemma": "bird",
+        "p": 0.06689453125
+      },
+      {
+        "token": "crow",
+        "lemma": "crow",
+        "p": 0.0279541015625
+      },
+      {
+        "token": "dove",
+        "lemma": "dove",
+        "p": 0.01806640625
+      },
+      {
+        "token": "pigeon",
+        "lemma": "pigeon",
+        "p": 0.0169677734375
+      },
+      {
+        "token": "chicken",
+        "lemma": "chicken",
+        "p": 0.015869140625
+      },
+      {
+        "token": "chick",
+        "lemma": "chick",
+        "p": 0.01318359375
+      },
+      {
+        "token": "hawk",
+        "lemma": "hawk",
+        "p": 0.01165771484375
+      },
+      {
+        "token": "duck",
+        "lemma": "duck",
+        "p": 0.01025390625
+      },
+      {
+        "token": "goose",
+        "lemma": "goose",
+        "p": 0.009033203125
+      },
+      {
+        "token": "swallow",
+        "lemma": "swallow",
+        "p": 0.00848388671875
+      },
+      {
+        "token": "swift",
+        "lemma": "swift",
+        "p": 0.0054931640625
+      },
+      {
+        "token": "turkey",
+        "lemma": "turkey",
+        "p": 0.0054931640625
+      },
+      {
+        "token": "crane",
+        "lemma": "crane",
+        "p": 0.003326416015625
+      }
+    ],
+    "other": [
+      {
+        "token": "p",
+        "p": 0.08056640625
+      },
+      {
+        "token": "humming",
+        "p": 0.05224609375
+      },
+      {
+        "token": "par",
+        "p": 0.0279541015625
+      },
+      {
+        "token": "pel",
+        "p": 0.024658203125
+      },
+      {
+        "token": "pe",
+        "p": 0.023193359375
+      },
+      {
+        "token": "sp",
+        "p": 0.021728515625
+      },
+      {
+        "token": "blue",
+        "p": 0.0169677734375
+      },
+      {
+        "token": "sw",
+        "p": 0.015869140625
+      },
+      {
+        "token": "wood",
+        "p": 0.01239013671875
+      },
+      {
+        "token": "c",
+        "p": 0.00848388671875
+      },
+      {
+        "token": "great",
+        "p": 0.00799560546875
+      },
+      {
+        "token": "king",
+        "p": 0.00799560546875
+      },
+      {
+        "token": "fal",
+        "p": 0.00750732421875
+      },
+      {
+        "token": "ch",
+        "p": 0.006622314453125
+      },
+      {
+        "token": "bee",
+        "p": 0.006622314453125
+      },
+      {
+        "token": "h",
+        "p": 0.005859375
+      },
+      {
+        "token": "se",
+        "p": 0.0054931640625
+      },
+      {
+        "token": "fin",
+        "p": 0.0054931640625
+      },
+      {
+        "token": "r",
+        "p": 0.004852294921875
+      },
+      {
+        "token": "flaming",
+        "p": 0.004852294921875
+      },
+      {
+        "token": "mag",
+        "p": 0.004547119140625
+      },
+      {
+        "token": "mocking",
+        "p": 0.0042724609375
+      },
+      {
+        "token": "g",
+        "p": 0.0042724609375
+      },
+      {
+        "token": "bald",
+        "p": 0.0040283203125
+      },
+      {
+        "token": "black",
+        "p": 0.0040283203125
+      },
+      {
+        "token": "ke",
+        "p": 0.0040283203125
+      },
+      {
+        "token": "ge",
+        "p": 0.0037841796875
+      },
+      {
+        "token": "red",
+        "p": 0.0035552978515625
+      },
+      {
+        "token": "cuck",
+        "p": 0.0035552978515625
+      },
+      {
+        "token": "v",
+        "p": 0.003326416015625
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.1911278547747316,
+      "p": 0.41955403359602533
+    },
+    "spearman": {
+      "rho": 0.38195488721804516,
+      "p": 0.09653857766782023
+    },
+    "partial_pearson": -0.02802149459398058,
+    "per_word": [
+      {
+        "word": "puffin",
+        "human": 0.108972,
+        "q": 0.0001648139395570745,
+        "n_tokens": 2,
+        "zipf": 2.66
+      },
+      {
+        "word": "toucan",
+        "human": 0.207386,
+        "q": 0.0003361184686085873,
+        "n_tokens": 2,
+        "zipf": 2.36
+      },
+      {
+        "word": "cockatoo",
+        "human": 0.25266,
+        "q": 0.0002602400067139782,
+        "n_tokens": 3,
+        "zipf": 2.52
+      },
+      {
+        "word": "penguin",
+        "human": 0.263587,
+        "q": 0.04047659998483431,
+        "n_tokens": 2,
+        "zipf": 3.78
+      },
+      {
+        "word": "ostrich",
+        "human": 0.285308,
+        "q": 0.0006671470977542673,
+        "n_tokens": 2,
+        "zipf": 3.05
+      },
+      {
+        "word": "vulture",
+        "human": 0.304559,
+        "q": 0.0026775540676845927,
+        "n_tokens": 2,
+        "zipf": 3.18
+      },
+      {
+        "word": "flamingo",
+        "human": 0.323413,
+        "q": 0.004929587331545052,
+        "n_tokens": 2,
+        "zipf": 3.06
+      },
+      {
+        "word": "duckling",
+        "human": 0.352614,
+        "q": 2.430083125932946e-05,
+        "n_tokens": 2,
+        "zipf": 2.66
+      },
+      {
+        "word": "swan",
+        "human": 0.404304,
+        "q": 0.014950613701992209,
+        "n_tokens": 2,
+        "zipf": 3.84
+      },
+      {
+        "word": "peacock",
+        "human": 0.416477,
+        "q": 0.021926301974730545,
+        "n_tokens": 2,
+        "zipf": 3.44
+      },
+      {
+        "word": "cardinal",
+        "human": 0.448171,
+        "q": 0.0019304541362277093,
+        "n_tokens": 1,
+        "zipf": 3.9
+      },
+      {
+        "word": "turkey",
+        "human": 0.46627,
+        "q": 0.005247518399181385,
+        "n_tokens": 1,
+        "zipf": 4.56
+      },
+      {
+        "word": "owl",
+        "human": 0.497594,
+        "q": 0.0005887552473364432,
+        "n_tokens": 1,
+        "zipf": 3.87
+      },
+      {
+        "word": "rooster",
+        "human": 0.514205,
+        "q": 0.0005115194233396561,
+        "n_tokens": 2,
+        "zipf": 3.31
+      },
+      {
+        "word": "hawk",
+        "human": 0.561545,
+        "q": 0.011825465259096618,
+        "n_tokens": 1,
+        "zipf": 3.81
+      },
+      {
+        "word": "crow",
+        "human": 0.586742,
+        "q": 0.027068759555306635,
+        "n_tokens": 1,
+        "zipf": 3.8
+      },
+      {
+        "word": "parrot",
+        "human": 0.590805,
+        "q": 0.024924736591106427,
+        "n_tokens": 2,
+        "zipf": 3.49
+      },
+      {
+        "word": "seagull",
+        "human": 0.627703,
+        "q": 0.00505018663917668,
+        "n_tokens": 3,
+        "zipf": 3.02
+      },
+      {
+        "word": "pigeon",
+        "human": 0.669767,
+        "q": 0.017205950425851383,
+        "n_tokens": 1,
+        "zipf": 3.61
+      },
+      {
+        "word": "eagle",
+        "human": 0.700166,
+        "q": 0.000488095243523415,
+        "n_tokens": 1,
+        "zipf": 4.13
+      }
+    ]
+  },
+  "membership": {}
+}

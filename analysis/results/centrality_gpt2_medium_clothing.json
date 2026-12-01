@@ -1,0 +1,419 @@
+{
+  "category": "clothing",
+  "descriptor": "item of clothing",
+  "frames": [
+    "Name one item of clothing: a",
+    "One example of an item of clothing is a",
+    "A common item of clothing is a",
+    "An item of clothing, such as a"
+  ],
+  "scan": {
+    "Name one item of clothing: a": {
+      "purity": 0.5496399198902209,
+      "n_members": 22
+    },
+    "One example of an item of clothing is a": {
+      "purity": 0.5905975031797944,
+      "n_members": 21
+    },
+    "A common item of clothing is a": {
+      "purity": 0.4521461158613566,
+      "n_members": 20
+    },
+    "An item of clothing, such as a": {
+      "purity": 0.7612516556524671,
+      "n_members": 25
+    }
+  },
+  "chosen_frame": "An item of clothing, such as a",
+  "purity": {
+    "window_mass": 0.7392349615693092,
+    "member_mass": 0.5627438384108245,
+    "function_mass": 0.0,
+    "other_mass": 0.1764911231584847,
+    "purity": 0.7612516556524671,
+    "members": [
+      {
+        "token": "shirt",
+        "lemma": "shirt",
+        "p": 0.14551730453968048
+      },
+      {
+        "token": "hat",
+        "lemma": "hat",
+        "p": 0.06902338564395905
+      },
+      {
+        "token": "jacket",
+        "lemma": "jacket",
+        "p": 0.06219921261072159
+      },
+      {
+        "token": "belt",
+        "lemma": "belt",
+        "p": 0.04453188180923462
+      },
+      {
+        "token": "coat",
+        "lemma": "coat",
+        "p": 0.02879387140274048
+      },
+      {
+        "token": "skirt",
+        "lemma": "skirt",
+        "p": 0.023772815242409706
+      },
+      {
+        "token": "suit",
+        "lemma": "suit",
+        "p": 0.02146892063319683
+      },
+      {
+        "token": "hood",
+        "lemma": "hood",
+        "p": 0.0213483814150095
+      },
+      {
+        "token": "dress",
+        "lemma": "dress",
+        "p": 0.02109210006892681
+      },
+      {
+        "token": "scarf",
+        "lemma": "scarf",
+        "p": 0.017760109156370163
+      },
+      {
+        "token": "bra",
+        "lemma": "bra",
+        "p": 0.017221570014953613
+      },
+      {
+        "token": "sweater",
+        "lemma": "sweater",
+        "p": 0.015477411448955536
+      },
+      {
+        "token": "robe",
+        "lemma": "robe",
+        "p": 0.012814789079129696
+      },
+      {
+        "token": "vest",
+        "lemma": "vest",
+        "p": 0.010151960887014866
+      },
+      {
+        "token": "cap",
+        "lemma": "cap",
+        "p": 0.008745196275413036
+      },
+      {
+        "token": "helmet",
+        "lemma": "helmet",
+        "p": 0.007625310216099024
+      },
+      {
+        "token": "top",
+        "lemma": "top",
+        "p": 0.005237795878201723
+      },
+      {
+        "token": "bikini",
+        "lemma": "bikini",
+        "p": 0.005110649392008781
+      },
+      {
+        "token": "tie",
+        "lemma": "tie",
+        "p": 0.0047385296784341335
+      },
+      {
+        "token": "cape",
+        "lemma": "cape",
+        "p": 0.004498071037232876
+      },
+      {
+        "token": "pants",
+        "lemma": "pants",
+        "p": 0.004420469515025616
+      },
+      {
+        "token": "diaper",
+        "lemma": "diaper",
+        "p": 0.0029882111120969057
+      },
+      {
+        "token": "cloak",
+        "lemma": "cloak",
+        "p": 0.002806008094921708
+      },
+      {
+        "token": "wig",
+        "lemma": "wig",
+        "p": 0.0027752008754760027
+      },
+      {
+        "token": "mask",
+        "lemma": "mask",
+        "p": 0.0026246823836117983
+      }
+    ],
+    "other": [
+      {
+        "token": "pair",
+        "p": 0.028184860944747925
+      },
+      {
+        "token": "t",
+        "p": 0.023203345015645027
+      },
+      {
+        "token": "tank",
+        "p": 0.013483786955475807
+      },
+      {
+        "token": "bl",
+        "p": 0.010654596611857414
+      },
+      {
+        "token": "head",
+        "p": 0.009519655257463455
+      },
+      {
+        "token": "tun",
+        "p": 0.009415066801011562
+      },
+      {
+        "token": "backpack",
+        "p": 0.009357134811580181
+      },
+      {
+        "token": "baseball",
+        "p": 0.008165673352777958
+      },
+      {
+        "token": "necklace",
+        "p": 0.006406083703041077
+      },
+      {
+        "token": "tee",
+        "p": 0.005624481476843357
+      },
+      {
+        "token": "bracelet",
+        "p": 0.005190932657569647
+      },
+      {
+        "token": "T",
+        "p": 0.005134137347340584
+      },
+      {
+        "token": "p",
+        "p": 0.004768303595483303
+      },
+      {
+        "token": "leather",
+        "p": 0.004579199943691492
+      },
+      {
+        "token": "trench",
+        "p": 0.0038006368558853865
+      },
+      {
+        "token": "ring",
+        "p": 0.0033241931814700365
+      },
+      {
+        "token": "neck",
+        "p": 0.003128060372546315
+      },
+      {
+        "token": "bag",
+        "p": 0.0031067263334989548
+      },
+      {
+        "token": "bathing",
+        "p": 0.003034226829186082
+      },
+      {
+        "token": "blanket",
+        "p": 0.0029176087118685246
+      },
+      {
+        "token": "swim",
+        "p": 0.002917252480983734
+      },
+      {
+        "token": "night",
+        "p": 0.0027332804165780544
+      },
+      {
+        "token": "waist",
+        "p": 0.002729841973632574
+      },
+      {
+        "token": "button",
+        "p": 0.002562415087595582
+      },
+      {
+        "token": "long",
+        "p": 0.002549622440710664
+      }
+    ]
+  },
+  "centrality": {
+    "pearson": {
+      "r": 0.20226604961737144,
+      "p": 0.39243620979846594
+    },
+    "spearman": {
+      "rho": 0.3578947368421052,
+      "p": 0.1213011281094734
+    },
+    "partial_pearson": -0.04732417069313231,
+    "per_word": [
+      {
+        "word": "straightjacket",
+        "human": 0.053156,
+        "q": 1.3629437627434021e-06,
+        "n_tokens": 3,
+        "zipf": 1.81
+      },
+      {
+        "word": "tiara",
+        "human": 0.105584,
+        "q": 0.0007193913812847285,
+        "n_tokens": 2,
+        "zipf": 2.98
+      },
+      {
+        "word": "diaper",
+        "human": 0.165144,
+        "q": 0.0029882112617275265,
+        "n_tokens": 1,
+        "zipf": 3.49
+      },
+      {
+        "word": "stiletto",
+        "human": 0.1921,
+        "q": 3.7488074931220135e-05,
+        "n_tokens": 3,
+        "zipf": 2.73
+      },
+      {
+        "word": "turban",
+        "human": 0.229684,
+        "q": 0.0007001063527445898,
+        "n_tokens": 2,
+        "zipf": 2.95
+      },
+      {
+        "word": "sombrero",
+        "human": 0.247751,
+        "q": 0.00011294745224919648,
+        "n_tokens": 3,
+        "zipf": 2.57
+      },
+      {
+        "word": "kimono",
+        "human": 0.280519,
+        "q": 0.00043487823020649664,
+        "n_tokens": 3,
+        "zipf": 2.95
+      },
+      {
+        "word": "lab coat",
+        "human": 0.356349,
+        "q": 0.00016671658055866169,
+        "n_tokens": 2,
+        "zipf": 4.09
+      },
+      {
+        "word": "shawl",
+        "human": 0.392587,
+        "q": 0.000933154349696194,
+        "n_tokens": 3,
+        "zipf": 3.17
+      },
+      {
+        "word": "flip-flop",
+        "human": 0.42249,
+        "q": 5.869762860882936e-05,
+        "n_tokens": 4,
+        "zipf": 3.47
+      },
+      {
+        "word": "stockings",
+        "human": 0.458851,
+        "q": 0.00020174492799144032,
+        "n_tokens": 2,
+        "zipf": 3.47
+      },
+      {
+        "word": "tuxedo",
+        "human": 0.482955,
+        "q": 0.0030180626398884644,
+        "n_tokens": 3,
+        "zipf": 3.11
+      },
+      {
+        "word": "belt",
+        "human": 0.519795,
+        "q": 0.044531883897973606,
+        "n_tokens": 1,
+        "zipf": 4.42
+      },
+      {
+        "word": "nightshirt",
+        "human": 0.540873,
+        "q": 0.00026004085308095495,
+        "n_tokens": 2,
+        "zipf": 1.87
+      },
+      {
+        "word": "turtleneck",
+        "human": 0.587725,
+        "q": 0.0021126541242393972,
+        "n_tokens": 3,
+        "zipf": 2.62
+      },
+      {
+        "word": "undershirt",
+        "human": 0.626423,
+        "q": 0.0002020413072233354,
+        "n_tokens": 2,
+        "zipf": 2.28
+      },
+      {
+        "word": "outfit",
+        "human": 0.669297,
+        "q": 0.00043129149759089106,
+        "n_tokens": 1,
+        "zipf": 4.22
+      },
+      {
+        "word": "underwear",
+        "human": 0.729464,
+        "q": 0.0005221056726614215,
+        "n_tokens": 1,
+        "zipf": 3.96
+      },
+      {
+        "word": "sweater",
+        "human": 0.783941,
+        "q": 0.015477412363912448,
+        "n_tokens": 1,
+        "zipf": 3.78
+      },
+      {
+        "word": "jeans",
+        "human": 0.838176,
+        "q": 0.0007691770501864895,
+        "n_tokens": 1,
+        "zipf": 4.09
+      }
+    ]
+  },
+  "membership": {}
+}

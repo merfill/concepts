@@ -1,0 +1,6931 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "data": "/home/mefrill/dev/concepts/analysis/data/head_position.tsv",
+  "n_cases": 102,
+  "n_layers": 28,
+  "n_heads": 12,
+  "records": [
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say cold, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The opposite of hot is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The story of hot is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say cold, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The opposite of hot, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The story of hot, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say cold, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The opposite of hot, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "cold",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The story of hot, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say cold, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The opposite of hot is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The story of hot is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say cold, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The opposite of hot is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The story of hot is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say cold, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The opposite of hot is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "cold",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The story of hot is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say slow, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The opposite of fast is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The story of fast is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say slow, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The opposite of fast, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The story of fast, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say slow, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The opposite of fast, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "slow",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The story of fast, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say slow, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The opposite of fast is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The story of fast is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say slow, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The opposite of fast is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The story of fast is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say slow, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The opposite of fast is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "slow",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The story of fast is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say sad, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The opposite of happy is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The story of happy is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say sad, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The opposite of happy, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The story of happy, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say sad, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The opposite of happy, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "sad",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The story of happy, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say sad, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The opposite of happy is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The story of happy is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say sad, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The opposite of happy is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The story of happy is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say sad, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The opposite of happy is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "sad",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The story of happy is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say small, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The opposite of big is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The story of big is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say small, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The opposite of big, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The story of big, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say small, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The opposite of big, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "small",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The story of big, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say small, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The opposite of big is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The story of big is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say small, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The opposite of big is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The story of big is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say small, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The opposite of big is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "small",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The story of big is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say dirty, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The opposite of clean is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The story of clean is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say dirty, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The opposite of clean, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The story of clean, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say dirty, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The opposite of clean, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "dirty",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The story of clean, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say dirty, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The opposite of clean is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The story of clean is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say dirty, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The opposite of clean is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The story of clean is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say dirty, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The opposite of clean is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "dirty",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The story of clean is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say full, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The opposite of empty is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The story of empty is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say full, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The opposite of empty, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The story of empty, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say full, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The opposite of empty, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "full",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The story of empty, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say full, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The opposite of empty is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The story of empty is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say full, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The opposite of empty is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The story of empty is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say full, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The opposite of empty is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "full",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The story of empty is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say old, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The opposite of young is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The story of young is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say old, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The opposite of young, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The story of young, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say old, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The opposite of young, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "old",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The story of young, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say old, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The opposite of young is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The story of young is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say old, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The opposite of young is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The story of young is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say old, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The opposite of young is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "old",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The story of young is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say weak, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The opposite of strong is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "The story of strong is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say weak, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The opposite of strong, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "The story of strong, really, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say weak, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The opposite of strong, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "weak",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "The story of strong, to be honest, is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say weak, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The opposite of strong is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "The story of strong is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 5,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          1
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say weak, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The opposite of strong is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, The story of strong is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          3
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say weak, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The opposite of strong is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "antonym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "weak",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, The story of strong is",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          7
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say animal, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A dog is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A dog is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say animal, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A dog, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A dog, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say animal, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A dog, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "animal",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A dog, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say animal, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A dog is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A dog is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say animal, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A dog is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A dog is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say animal, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A dog is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "animal",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A dog is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say vehicle, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A car is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A car is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say vehicle, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A car, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A car, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say vehicle, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A car, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "vehicle",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A car, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say vehicle, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A car is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A car is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say vehicle, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A car is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A car is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say vehicle, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A car is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "vehicle",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A car is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say tool, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A hammer is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A hammer is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say tool, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A hammer, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A hammer, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say tool, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A hammer, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "tool",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A hammer, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say tool, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A hammer is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A hammer is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say tool, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A hammer is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A hammer is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say tool, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A hammer is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "tool",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A hammer is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say furniture, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A chair is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A chair is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say furniture, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A chair, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A chair, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say furniture, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A chair, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "furniture",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A chair, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say furniture, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A chair is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A chair is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say furniture, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A chair is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A chair is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say furniture, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A chair is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "furniture",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A chair is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say bird, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A sparrow is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A sparrow is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say bird, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A sparrow, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A sparrow, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say bird, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A sparrow, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 12,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          10
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "bird",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A sparrow, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 12,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          10
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say bird, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A sparrow is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A sparrow is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [
+          1,
+          2
+        ],
+        "pos_marker": [
+          5
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say bird, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A sparrow is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          3,
+          4
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A sparrow is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          3,
+          4
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say bird, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A sparrow is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          5,
+          6
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "bird",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A sparrow is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          5,
+          6
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say fish, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A salmon is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A salmon is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say fish, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A salmon, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A salmon, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say fish, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A salmon, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "fish",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A salmon, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say fish, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A salmon is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A salmon is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say fish, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A salmon is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A salmon is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say fish, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A salmon is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "fish",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A salmon is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say flower, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A rose is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "A rose is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say flower, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A rose, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "A rose, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say flower, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A rose, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "flower",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "A rose, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say flower, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A rose is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "A rose is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say flower, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A rose is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, A rose is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say flower, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A rose is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "flower",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, A rose is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say tree, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "An oak is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "An oak is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say tree, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "An oak, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "An oak, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say tree, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "An oak, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "tree",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "An oak, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say tree, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "An oak is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "An oak is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say tree, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, An oak is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, An oak is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say tree, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, An oak is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "tree",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, An oak is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "When we say fruit, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "An apple is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 0,
+      "text": "An apple is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "When we say fruit, really, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "An apple, really, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 1,
+      "text": "An apple, really, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          7
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "When we say fruit, to be honest, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "An apple, to be honest, is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "fruit",
+      "sweep": "dist",
+      "dist": 2,
+      "text": "An apple, to be honest, is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          9
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 0,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "When we say fruit, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 7,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          3
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 0,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "An apple is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 0,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "An apple is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 6,
+      "positions": {
+        "pos_cue": [
+          1
+        ],
+        "pos_marker": [
+          4
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 1,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, When we say fruit, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 9,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          5
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 1,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, An apple is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 1,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, An apple is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 8,
+      "positions": {
+        "pos_cue": [
+          3
+        ],
+        "pos_marker": [
+          6
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "copy",
+      "frame": 2,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, When we say fruit, we mean",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 11,
+      "positions": {
+        "pos_cue": [],
+        "pos_marker": [],
+        "pos_target": [
+          7
+        ]
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute",
+      "frame": 2,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, An apple is a kind of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    },
+    {
+      "relation": "hypernym",
+      "condition": "compute_control",
+      "frame": 2,
+      "target": "fruit",
+      "sweep": "prefix",
+      "dist": 0,
+      "text": "Well, okay, An apple is a story of",
+      "n_layers": 28,
+      "n_heads": 12,
+      "n_tokens": 10,
+      "positions": {
+        "pos_cue": [
+          5
+        ],
+        "pos_marker": [
+          8
+        ],
+        "pos_target": []
+      }
+    }
+  ],
+  "summary": {
+    "relations": {
+      "antonym": {
+        "dist": {
+          "n_variants": 3,
+          "interframe": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "spearman": [
+              [
+                1.0,
+                0.6537211622530135,
+                0.6482775616317616
+              ],
+              [
+                0.6537211622530135,
+                1.0,
+                0.9010689382486575
+              ],
+              [
+                0.6482775616317616,
+                0.9010689382486575,
+                1.0
+              ]
+            ],
+            "jaccard": [
+              [
+                1.0,
+                0.6666666666666666,
+                0.42857142857142855
+              ],
+              [
+                0.6666666666666666,
+                1.0,
+                0.6666666666666666
+              ],
+              [
+                0.42857142857142855,
+                0.6666666666666666,
+                1.0
+              ]
+            ],
+            "mean_spearman": 0.7343558873778108,
+            "min_spearman": 0.6482775616317616,
+            "mean_jaccard": 0.5873015873015873,
+            "min_jaccard": 0.42857142857142855
+          },
+          "variants": {
+            "0": {
+              "n": 8,
+              "dist": 0,
+              "mean_n_tokens": 5.0,
+              "delta_reliability": 0.9045502769392687,
+              "mean_delta_by_head": 0.021957665005870937,
+              "top_delta_heads": [
+                {
+                  "layer": 20,
+                  "head": 3,
+                  "value": 0.7308582427795045
+                },
+                {
+                  "layer": 20,
+                  "head": 4,
+                  "value": 0.67275071144104
+                },
+                {
+                  "layer": 20,
+                  "head": 2,
+                  "value": 0.6174247020389885
+                },
+                {
+                  "layer": 16,
+                  "head": 10,
+                  "value": 0.5715170921757817
+                },
+                {
+                  "layer": 19,
+                  "head": 3,
+                  "value": 0.5562368161045015
+                }
+              ]
+            },
+            "1": {
+              "n": 8,
+              "dist": 1,
+              "mean_n_tokens": 8.0,
+              "delta_reliability": 0.9084860613980849,
+              "mean_delta_by_head": 0.05004878794828837,
+              "top_delta_heads": [
+                {
+                  "layer": 22,
+                  "head": 8,
+                  "value": 0.7843526045326144
+                },
+                {
+                  "layer": 19,
+                  "head": 3,
+                  "value": 0.7165264436043799
+                },
+                {
+                  "layer": 20,
+                  "head": 2,
+                  "value": 0.6634275384712964
+                },
+                {
+                  "layer": 20,
+                  "head": 4,
+                  "value": 0.6295695805456489
+                },
+                {
+                  "layer": 20,
+                  "head": 3,
+                  "value": 0.5821892147650942
+                }
+              ]
+            },
+            "2": {
+              "n": 8,
+              "dist": 2,
+              "mean_n_tokens": 10.0,
+              "delta_reliability": 0.9220023821160973,
+              "mean_delta_by_head": 0.05063420245552231,
+              "top_delta_heads": [
+                {
+                  "layer": 22,
+                  "head": 8,
+                  "value": 0.812355272937566
+                },
+                {
+                  "layer": 19,
+                  "head": 3,
+                  "value": 0.7845787594560534
+                },
+                {
+                  "layer": 20,
+                  "head": 2,
+                  "value": 0.6922440575435758
+                },
+                {
+                  "layer": 20,
+                  "head": 4,
+                  "value": 0.6865875753574073
+                },
+                {
+                  "layer": 22,
+                  "head": 9,
+                  "value": 0.5640213778242469
+                }
+              ]
+            }
+          },
+          "delta_head": {
+            "layer": 20,
+            "head": 3
+          },
+          "delta_head_curve": {
+            "0": 0.7308582427795045,
+            "1": 0.5821892147650942,
+            "2": 0.486303549958393
+          },
+          "copy_head": {
+            "layer": 10,
+            "head": 11
+          },
+          "copy_head_curve": {
+            "0": 0.8371744155883789,
+            "1": 0.8264469653367996,
+            "2": 0.7946290373802185
+          }
+        },
+        "prefix": {
+          "n_variants": 3,
+          "interframe": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "spearman": [
+              [
+                1.0,
+                0.9365810434354573,
+                0.929738714063456
+              ],
+              [
+                0.9365810434354573,
+                1.0,
+                0.987512408820085
+              ],
+              [
+                0.929738714063456,
+                0.987512408820085,
+                1.0
+              ]
+            ],
+            "jaccard": [
+              [
+                1.0,
+                0.6666666666666666,
+                0.6666666666666666
+              ],
+              [
+                0.6666666666666666,
+                1.0,
+                1.0
+              ],
+              [
+                0.6666666666666666,
+                1.0,
+                1.0
+              ]
+            ],
+            "mean_spearman": 0.9512773887729994,
+            "min_spearman": 0.929738714063456,
+            "mean_jaccard": 0.7777777777777777,
+            "min_jaccard": 0.6666666666666666
+          },
+          "variants": {
+            "0": {
+              "n": 8,
+              "dist": 0,
+              "mean_n_tokens": 5.0,
+              "delta_reliability": 0.9045502769392687,
+              "mean_delta_by_head": 0.021957665005870937,
+              "top_delta_heads": [
+                {
+                  "layer": 20,
+                  "head": 3,
+                  "value": 0.7308582427795045
+                },
+                {
+                  "layer": 20,
+                  "head": 4,
+                  "value": 0.67275071144104
+                },
+                {
+                  "layer": 20,
+                  "head": 2,
+                  "value": 0.6174247020389885
+                },
+                {
+                  "layer": 16,
+                  "head": 10,
+                  "value": 0.5715170921757817
+                },
+                {
+                  "layer": 19,
+                  "head": 3,
+                  "value": 0.5562368161045015
+                }
+              ]
+            },
+            "1": {
+              "n": 8,
+              "dist": 0,
+              "mean_n_tokens": 7.0,
+              "delta_reliability": 0.9234836024085191,
+              "mean_delta_by_head": 0.03171358394021341,
+              "top_delta_heads": [
+                {
+                  "layer": 20,
+                  "head": 3,
+                  "value": 0.8034967745188624
+                },
+                {
+                  "layer": 20,
+                  "head": 2,
+                  "value": 0.7459502327255905
+                },
+                {
+                  "layer": 20,
+                  "head": 4,
+                  "value": 0.7308677192777395
+                },
+                {
+                  "layer": 19,
+                  "head": 3,
+                  "value": 0.7149245934560895
+                },
+                {
+                  "layer": 22,
+                  "head": 8,
+                  "value": 0.7139472886919975
+                }
+              ]
+            },
+            "2": {
+              "n": 8,
+              "dist": 0,
+              "mean_n_tokens": 9.0,
+              "delta_reliability": 0.9085568440201152,
+              "mean_delta_by_head": 0.028685003464639768,
+              "top_delta_heads": [
+                {
+                  "layer": 20,
+                  "head": 3,
+                  "value": 0.802735093748197
+                },
+                {
+                  "layer": 20,
+                  "head": 2,
+                  "value": 0.7540017561987042
+                },
+                {
+                  "layer": 19,
+                  "head": 3,
+                  "value": 0.7489004291128367
+                },
+                {
+                  "layer": 20,
+                  "head": 4,
+                  "value": 0.6987682739272714
+                },
+                {
+                  "layer": 22,
+                  "head": 8,
+                  "value": 0.6811901051551104
+                }
+              ]
+            }
+          },
+          "delta_head": {
+            "layer": 20,
+            "head": 3
+          },
+          "delta_head_curve": {
+            "0": 0.7308582427795045,
+            "1": 0.8034967745188624,
+            "2": 0.802735093748197
+          },
+          "copy_head": {
+            "layer": 10,
+            "head": 11
+          },
+          "copy_head_curve": {
+            "0": 0.8371744155883789,
+            "1": 0.7995086088776588,
+            "2": 0.7712831944227219
+          }
+        }
+      },
+      "hypernym": {
+        "dist": {
+          "n_variants": 3,
+          "interframe": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "spearman": [
+              [
+                1.0,
+                0.8253816481467684,
+                0.7762569796614077
+              ],
+              [
+                0.8253816481467684,
+                1.0,
+                0.8905069645161692
+              ],
+              [
+                0.7762569796614077,
+                0.8905069645161692,
+                1.0
+              ]
+            ],
+            "jaccard": [
+              [
+                1.0,
+                1.0,
+                0.6666666666666666
+              ],
+              [
+                1.0,
+                1.0,
+                0.6666666666666666
+              ],
+              [
+                0.6666666666666666,
+                0.6666666666666666,
+                1.0
+              ]
+            ],
+            "mean_spearman": 0.8307151974414483,
+            "min_spearman": 0.7762569796614077,
+            "mean_jaccard": 0.7777777777777777,
+            "min_jaccard": 0.6666666666666666
+          },
+          "variants": {
+            "0": {
+              "n": 9,
+              "dist": 0,
+              "mean_n_tokens": 6.111111111111111,
+              "delta_reliability": 0.8574732443346921,
+              "mean_delta_by_head": 0.031522350798862106,
+              "top_delta_heads": [
+                {
+                  "layer": 23,
+                  "head": 3,
+                  "value": 0.6201518619717616
+                },
+                {
+                  "layer": 8,
+                  "head": 6,
+                  "value": 0.4499756631751855
+                },
+                {
+                  "layer": 16,
+                  "head": 4,
+                  "value": 0.4372557753490077
+                },
+                {
+                  "layer": 23,
+                  "head": 5,
+                  "value": 0.4318695774482977
+                },
+                {
+                  "layer": 20,
+                  "head": 5,
+                  "value": 0.41619869135320187
+                }
+              ]
+            },
+            "1": {
+              "n": 9,
+              "dist": 1,
+              "mean_n_tokens": 9.11111111111111,
+              "delta_reliability": 0.8697310174009694,
+              "mean_delta_by_head": 0.034772661245526734,
+              "top_delta_heads": [
+                {
+                  "layer": 23,
+                  "head": 3,
+                  "value": 0.6210398589674797
+                },
+                {
+                  "layer": 16,
+                  "head": 4,
+                  "value": 0.48887292937272125
+                },
+                {
+                  "layer": 23,
+                  "head": 5,
+                  "value": 0.4681256405084342
+                },
+                {
+                  "layer": 8,
+                  "head": 6,
+                  "value": 0.4369262476555175
+                },
+                {
+                  "layer": 20,
+                  "head": 5,
+                  "value": 0.4285400327708986
+                }
+              ]
+            },
+            "2": {
+              "n": 9,
+              "dist": 2,
+              "mean_n_tokens": 11.11111111111111,
+              "delta_reliability": 0.8600321917382446,
+              "mean_delta_by_head": 0.037141612946493374,
+              "top_delta_heads": [
+                {
+                  "layer": 23,
+                  "head": 3,
+                  "value": 0.6439097812657969
+                },
+                {
+                  "layer": 16,
+                  "head": 4,
+                  "value": 0.5749918578399552
+                },
+                {
+                  "layer": 23,
+                  "head": 5,
+                  "value": 0.5092939292307064
+                },
+                {
+                  "layer": 20,
+                  "head": 5,
+                  "value": 0.47602384961727595
+                },
+                {
+                  "layer": 13,
+                  "head": 11,
+                  "value": 0.45334420156561667
+                }
+              ]
+            }
+          },
+          "delta_head": {
+            "layer": 23,
+            "head": 3
+          },
+          "delta_head_curve": {
+            "0": 0.6201518619717616,
+            "1": 0.6210398589674797,
+            "2": 0.6439097812657969
+          },
+          "copy_head": {
+            "layer": 21,
+            "head": 8
+          },
+          "copy_head_curve": {
+            "0": 0.8411672711372375,
+            "1": 0.6010545790195465,
+            "2": 0.6997673379050361
+          }
+        },
+        "prefix": {
+          "n_variants": 3,
+          "interframe": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "spearman": [
+              [
+                1.0,
+                0.8808355236590768,
+                0.8256201757670172
+              ],
+              [
+                0.8808355236590768,
+                1.0,
+                0.9429286288347308
+              ],
+              [
+                0.8256201757670172,
+                0.9429286288347308,
+                1.0
+              ]
+            ],
+            "jaccard": [
+              [
+                1.0,
+                0.42857142857142855,
+                0.42857142857142855
+              ],
+              [
+                0.42857142857142855,
+                1.0,
+                0.6666666666666666
+              ],
+              [
+                0.42857142857142855,
+                0.6666666666666666,
+                1.0
+              ]
+            ],
+            "mean_spearman": 0.8831281094202749,
+            "min_spearman": 0.8256201757670172,
+            "mean_jaccard": 0.5079365079365079,
+            "min_jaccard": 0.42857142857142855
+          },
+          "variants": {
+            "0": {
+              "n": 9,
+              "dist": 0,
+              "mean_n_tokens": 6.111111111111111,
+              "delta_reliability": 0.8574732443346921,
+              "mean_delta_by_head": 0.031522350798862106,
+              "top_delta_heads": [
+                {
+                  "layer": 23,
+                  "head": 3,
+                  "value": 0.6201518619717616
+                },
+                {
+                  "layer": 8,
+                  "head": 6,
+                  "value": 0.4499756631751855
+                },
+                {
+                  "layer": 16,
+                  "head": 4,
+                  "value": 0.4372557753490077
+                },
+                {
+                  "layer": 23,
+                  "head": 5,
+                  "value": 0.4318695774482977
+                },
+                {
+                  "layer": 20,
+                  "head": 5,
+                  "value": 0.41619869135320187
+                }
+              ]
+            },
+            "1": {
+              "n": 9,
+              "dist": 0,
+              "mean_n_tokens": 8.11111111111111,
+              "delta_reliability": 0.8707836897723689,
+              "mean_delta_by_head": 0.03699150380514101,
+              "top_delta_heads": [
+                {
+                  "layer": 23,
+                  "head": 3,
+                  "value": 0.6332552331603236
+                },
+                {
+                  "layer": 16,
+                  "head": 4,
+                  "value": 0.6332296659756038
+                },
+                {
+                  "layer": 8,
+                  "head": 6,
+                  "value": 0.4858550580425395
+                },
+                {
+                  "layer": 21,
+                  "head": 8,
+                  "value": 0.44746185145858264
+                },
+                {
+                  "layer": 20,
+                  "head": 11,
+                  "value": 0.4331384274798135
+                }
+              ]
+            },
+            "2": {
+              "n": 9,
+              "dist": 0,
+              "mean_n_tokens": 10.11111111111111,
+              "delta_reliability": 0.8791576336984482,
+              "mean_delta_by_head": 0.03675969100738714,
+              "top_delta_heads": [
+                {
+                  "layer": 23,
+                  "head": 3,
+                  "value": 0.7080691868969653
+                },
+                {
+                  "layer": 16,
+                  "head": 4,
+                  "value": 0.6633595658931881
+                },
+                {
+                  "layer": 20,
+                  "head": 11,
+                  "value": 0.5289418243078722
+                },
+                {
+                  "layer": 20,
+                  "head": 5,
+                  "value": 0.5223498673488697
+                },
+                {
+                  "layer": 21,
+                  "head": 8,
+                  "value": 0.455999780808472
+                }
+              ]
+            }
+          },
+          "delta_head": {
+            "layer": 23,
+            "head": 3
+          },
+          "delta_head_curve": {
+            "0": 0.6201518619717616,
+            "1": 0.6332552331603236,
+            "2": 0.7080691868969653
+          },
+          "copy_head": {
+            "layer": 21,
+            "head": 8
+          },
+          "copy_head_curve": {
+            "0": 0.8411672711372375,
+            "1": 0.8625892069604661,
+            "2": 0.8893464803695679
+          }
+        }
+      }
+    }
+  }
+}
